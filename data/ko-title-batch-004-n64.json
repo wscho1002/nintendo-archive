@@ -1,0 +1,709 @@
+[
+  {
+    "platform": "n64",
+    "catalog_key": "n64-list-0048",
+    "title_ja": "64で発見!たまごっち みんなでたまごっちワールド",
+    "title_ko": "64에서 발견! 다마고치 모두 함께 다마고치 월드",
+    "kind": "translated"
+  },
+  {
+    "platform": "n64",
+    "catalog_key": "n64-list-0049",
+    "title_ja": "ウッチャンナンチャンの炎のチャレンジャーウルトラ電流イライラ棒",
+    "title_ko": "웃짱난짱의 불꽃 챌린저 울트라 전류 이라이라 봉",
+    "kind": "translated"
+  },
+  {
+    "platform": "n64",
+    "catalog_key": "n64-list-0050",
+    "title_ja": "エアロゲイジ",
+    "title_ko": "에어로 게이지",
+    "kind": "translated"
+  },
+  {
+    "platform": "n64",
+    "catalog_key": "n64-list-0051",
+    "title_ja": "バーチャル・プロレスリング64",
+    "title_ko": "버추얼 프로레슬링 64",
+    "kind": "translated"
+  },
+  {
+    "platform": "n64",
+    "catalog_key": "n64-list-0053",
+    "title_ja": "遥かなるオーガスタ MASTERS'98",
+    "title_ko": "머나먼 오거스타 MASTERS '98",
+    "kind": "translated"
+  },
+  {
+    "platform": "n64",
+    "catalog_key": "n64-list-0054",
+    "title_ja": "新日本プロレス 闘魂炎導 ～Brave Spirits～",
+    "title_ko": "신일본 프로레슬링 투혼염도 ~Brave Spirits~",
+    "kind": "translated"
+  },
+  {
+    "platform": "n64",
+    "catalog_key": "n64-list-0056",
+    "title_ja": "シムシティ2000",
+    "title_ko": "심시티 2000",
+    "kind": "translated"
+  },
+  {
+    "platform": "n64",
+    "catalog_key": "n64-list-0058",
+    "title_ja": "ウェイン・グレッキー 3Dホッケー",
+    "title_ko": "웨인 그레츠키 3D 하키",
+    "kind": "translated"
+  },
+  {
+    "platform": "n64",
+    "catalog_key": "n64-list-0059",
+    "title_ja": "ソニック ウィングス アサルト",
+    "title_ko": "소닉 윙스 어설트",
+    "kind": "translated"
+  },
+  {
+    "platform": "n64",
+    "catalog_key": "n64-list-0061",
+    "title_ja": "実況パワフルプロ野球5",
+    "title_ko": "실황 파워풀 프로야구 5",
+    "kind": "translated"
+  },
+  {
+    "platform": "n64",
+    "catalog_key": "n64-list-0062",
+    "title_ja": "進め!対戦ぱずるだま 闘魂!まるたま町",
+    "title_ko": "나아가라! 대전 퍼즐다마 투혼! 마루타마 마을",
+    "kind": "translated"
+  },
+  {
+    "platform": "n64",
+    "catalog_key": "n64-list-0063",
+    "title_ja": "エアーボーダー64",
+    "title_ko": "에어 보더 64",
+    "kind": "translated"
+  },
+  {
+    "platform": "n64",
+    "catalog_key": "n64-list-0064",
+    "title_ja": "スペースダイナマイツ",
+    "title_ko": "스페이스 다이너마이츠",
+    "kind": "translated"
+  },
+  {
+    "platform": "n64",
+    "catalog_key": "n64-list-0065",
+    "title_ja": "森田将棋64",
+    "title_ko": "모리타 쇼기 64",
+    "kind": "translated"
+  },
+  {
+    "platform": "n64",
+    "catalog_key": "n64-list-0066",
+    "title_ja": "FIFA Road to WORLD CUP 98 ～ワールドカップへの道～",
+    "title_ko": "FIFA Road to WORLD CUP 98 ~월드컵으로 가는 길~",
+    "kind": "translated"
+  },
+  {
+    "platform": "n64",
+    "catalog_key": "n64-list-0067",
+    "title_ja": "ボンバーマンヒーロー ～ミリアン王女を救え!～",
+    "title_ko": "봄버맨 히어로 ~미리안 공주를 구하라!~",
+    "kind": "translated"
+  },
+  {
+    "platform": "n64",
+    "catalog_key": "n64-list-0068",
+    "title_ja": "エクストリームG",
+    "title_ko": "익스트림 G",
+    "kind": "translated"
+  },
+  {
+    "platform": "n64",
+    "catalog_key": "n64-list-0069",
+    "title_ja": "スーパースピードレース64",
+    "title_ko": "슈퍼 스피드 레이스 64",
+    "kind": "translated"
+  },
+  {
+    "platform": "n64",
+    "catalog_key": "n64-list-0070",
+    "title_ja": "パチンコ365日",
+    "title_ko": "파친코 365일",
+    "kind": "translated"
+  },
+  {
+    "platform": "n64",
+    "catalog_key": "n64-list-0071",
+    "title_ja": "実況ワールドサッカー WORLD CUP FRANCE'98",
+    "title_ko": "실황 월드 사커 WORLD CUP FRANCE '98",
+    "kind": "translated"
+  },
+  {
+    "platform": "n64",
+    "catalog_key": "n64-list-0072",
+    "title_ja": "デザエモン3D",
+    "title_ko": "데자에몽 3D",
+    "kind": "translated"
+  },
+  {
+    "platform": "n64",
+    "catalog_key": "n64-list-0073",
+    "title_ja": "スターソルジャーバニシングアース",
+    "title_ko": "스타 솔저 배니싱 어스",
+    "kind": "translated"
+  },
+  {
+    "platform": "n64",
+    "catalog_key": "n64-list-0075",
+    "title_ja": "オリンピック ホッケー ナガノ98",
+    "title_ko": "올림픽 하키 나가노 98",
+    "kind": "translated"
+  },
+  {
+    "platform": "n64",
+    "catalog_key": "n64-list-0076",
+    "title_ja": "スーパーロボットスピリッツ",
+    "title_ko": "슈퍼 로봇 스피리츠",
+    "kind": "translated"
+  },
+  {
+    "platform": "n64",
+    "catalog_key": "n64-list-0077",
+    "title_ja": "チョロQ64",
+    "title_ko": "초로 Q 64",
+    "kind": "translated"
+  },
+  {
+    "platform": "n64",
+    "catalog_key": "n64-list-0079",
+    "title_ja": "スーパービーダマン バトルフェニックス64",
+    "title_ko": "슈퍼 비다맨 배틀 피닉스 64",
+    "kind": "translated"
+  },
+  {
+    "platform": "n64",
+    "catalog_key": "n64-list-0081",
+    "title_ja": "アリスのわくわくトランプワールド 64",
+    "title_ko": "앨리스의 두근두근 트럼프 월드 64",
+    "kind": "translated"
+  },
+  {
+    "platform": "n64",
+    "catalog_key": "n64-list-0082",
+    "title_ja": "イギーくんのぶらぶらぽよん",
+    "title_ko": "이기 군의 어슬렁 통통",
+    "kind": "translated"
+  },
+  {
+    "platform": "n64",
+    "catalog_key": "n64-list-0083",
+    "title_ja": "Let's スマッシュ",
+    "title_ko": "Let's 스매시",
+    "kind": "translated"
+  },
+  {
+    "platform": "n64",
+    "catalog_key": "n64-list-0084",
+    "title_ja": "キラッと解決! 64探偵団",
+    "title_ko": "번뜩이는 해결! 64 탐정단",
+    "kind": "translated"
+  },
+  {
+    "platform": "n64",
+    "catalog_key": "n64-list-0085",
+    "title_ja": "CITY TOUR GRANDPRIX ～全日本GT選手権～",
+    "title_ko": "CITY TOUR GRANDPRIX ~전일본 GT 선수권~",
+    "kind": "translated"
+  },
+  {
+    "platform": "n64",
+    "catalog_key": "n64-list-0087",
+    "title_ja": "マジカル テトリス チャレンジ featuring ミッキー",
+    "title_ko": "매지컬 테트리스 챌린지 featuring 미키",
+    "kind": "translated"
+  },
+  {
+    "platform": "n64",
+    "catalog_key": "n64-list-0089",
+    "title_ja": "ウェットリス",
+    "title_ko": "웨트리스",
+    "kind": "translated"
+  },
+  {
+    "platform": "n64",
+    "catalog_key": "n64-list-0090",
+    "title_ja": "ナイフエッジ～ノーズガンナー～",
+    "title_ko": "나이프 에지 ~노즈 거너~",
+    "kind": "translated"
+  },
+  {
+    "platform": "n64",
+    "catalog_key": "n64-list-0091",
+    "title_ja": "ぬし釣り64",
+    "title_ko": "대물 낚시 64",
+    "kind": "translated"
+  },
+  {
+    "platform": "n64",
+    "catalog_key": "n64-list-0092",
+    "title_ja": "マリオのふぉとぴー",
+    "title_ko": "마리오의 포토피",
+    "kind": "translated"
+  },
+  {
+    "platform": "n64",
+    "catalog_key": "n64-list-0093",
+    "title_ja": "ゲッターラブ!! ～ちょー恋愛パーティーゲーム～",
+    "title_ko": "겟터 러브!! ~초연애 파티 게임~",
+    "kind": "translated"
+  },
+  {
+    "platform": "n64",
+    "catalog_key": "n64-list-0095",
+    "title_ja": "ドラえもん2 のび太と光の神殿",
+    "title_ko": "도라에몽 2 노비타와 빛의 신전",
+    "kind": "translated"
+  },
+  {
+    "platform": "n64",
+    "catalog_key": "n64-list-0096",
+    "title_ja": "ファイティングカップ",
+    "title_ko": "파이팅 컵",
+    "kind": "translated"
+  },
+  {
+    "platform": "n64",
+    "catalog_key": "n64-list-0098",
+    "title_ja": "AI将棋3 NINTENDO64版",
+    "title_ko": "AI 쇼기 3 NINTENDO 64판",
+    "kind": "translated"
+  },
+  {
+    "platform": "n64",
+    "catalog_key": "n64-list-0101",
+    "title_ja": "KING HILL64 -エクストリームスノーボーディング-",
+    "title_ko": "KING HILL 64 -익스트림 스노보딩-",
+    "kind": "translated"
+  },
+  {
+    "platform": "n64",
+    "catalog_key": "n64-list-0103",
+    "title_ja": "がんばれゴエモン でろでろ道中オバケてんこ盛り",
+    "title_ko": "힘내라 고에몽 데로데로 도중 요괴 한가득",
+    "kind": "translated"
+  },
+  {
+    "platform": "n64",
+    "catalog_key": "n64-list-0104",
+    "title_ja": "爆笑人生64 めざせ!リゾート王",
+    "title_ko": "폭소 인생 64 목표는 리조트 왕!",
+    "kind": "translated"
+  },
+  {
+    "platform": "n64",
+    "catalog_key": "n64-list-0105",
+    "title_ja": "カメレオンツイスト2",
+    "title_ko": "카멜레온 트위스트 2",
+    "kind": "translated"
+  },
+  {
+    "platform": "n64",
+    "catalog_key": "n64-list-0107",
+    "title_ja": "新日本プロレスリング 闘魂炎導2 -the next generation-",
+    "title_ko": "신일본 프로레슬링 투혼염도 2 -the next generation-",
+    "kind": "translated"
+  },
+  {
+    "platform": "n64",
+    "catalog_key": "n64-list-0108",
+    "title_ja": "Jリーグ タクティクス・サッカー",
+    "title_ko": "J리그 택틱스 사커",
+    "kind": "translated"
+  },
+  {
+    "platform": "n64",
+    "catalog_key": "n64-list-0110",
+    "title_ja": "Parlor!PRO64 パチンコ実機シミュレーションゲーム",
+    "title_ko": "Parlor! PRO 64 파친코 실기 시뮬레이션 게임",
+    "kind": "translated"
+  },
+  {
+    "platform": "n64",
+    "catalog_key": "n64-list-0111",
+    "title_ja": "SD飛龍の拳伝説",
+    "title_ko": "SD 비룡의 권 전설",
+    "kind": "translated"
+  },
+  {
+    "platform": "n64",
+    "catalog_key": "n64-list-0112",
+    "title_ja": "牧場物語2",
+    "title_ko": "목장이야기 2",
+    "kind": "translated"
+  },
+  {
+    "platform": "n64",
+    "catalog_key": "n64-list-0113",
+    "title_ja": "超スノボキッズ",
+    "title_ko": "초 스노보 키즈",
+    "kind": "translated"
+  },
+  {
+    "platform": "n64",
+    "catalog_key": "n64-list-0114",
+    "title_ja": "パズルボブル64",
+    "title_ko": "퍼즐 보블 64",
+    "kind": "translated"
+  },
+  {
+    "platform": "n64",
+    "catalog_key": "n64-list-0115",
+    "title_ja": "悪魔城ドラキュラ黙示録",
+    "title_ko": "악마성 드라큘라 묵시록",
+    "kind": "translated"
+  },
+  {
+    "platform": "n64",
+    "catalog_key": "n64-list-0116",
+    "title_ja": "64大相撲2",
+    "title_ko": "64 대스모 2",
+    "kind": "translated"
+  },
+  {
+    "platform": "n64",
+    "catalog_key": "n64-list-0118",
+    "title_ja": "人生ゲーム64",
+    "title_ko": "인생 게임 64",
+    "kind": "translated"
+  },
+  {
+    "platform": "n64",
+    "catalog_key": "n64-list-0119",
+    "title_ja": "超空間ナイター プロ野球キング2",
+    "title_ko": "초공간 나이터 프로야구 킹 2",
+    "kind": "translated"
+  },
+  {
+    "platform": "n64",
+    "catalog_key": "n64-list-0121",
+    "title_ja": "実況パワフルプロ野球6",
+    "title_ko": "실황 파워풀 프로야구 6",
+    "kind": "translated"
+  },
+  {
+    "platform": "n64",
+    "catalog_key": "n64-list-0122",
+    "title_ja": "スーパーボウリング",
+    "title_ko": "슈퍼 볼링",
+    "kind": "translated"
+  },
+  {
+    "platform": "n64",
+    "catalog_key": "n64-list-0123",
+    "title_ja": "おねがいモンスター",
+    "title_ko": "부탁해 몬스터",
+    "kind": "translated"
+  },
+  {
+    "platform": "n64",
+    "catalog_key": "n64-list-0124",
+    "title_ja": "実況G1ステイブル",
+    "title_ko": "실황 G1 스테이블",
+    "kind": "translated"
+  },
+  {
+    "platform": "n64",
+    "catalog_key": "n64-list-0126",
+    "title_ja": "ラストレジオンUX",
+    "title_ko": "라스트 리전 UX",
+    "kind": "translated"
+  },
+  {
+    "platform": "n64",
+    "catalog_key": "n64-list-0128",
+    "title_ja": "ズール～魔獣使い伝説～",
+    "title_ko": "줄 ~마수 조련사 전설~",
+    "kind": "translated"
+  },
+  {
+    "platform": "n64",
+    "catalog_key": "n64-list-0130",
+    "title_ja": "バイオレンスキラー ～TUROK NEW GENERATION～",
+    "title_ko": "바이올런스 킬러 ~TUROK NEW GENERATION~",
+    "kind": "translated"
+  },
+  {
+    "platform": "n64",
+    "catalog_key": "n64-list-0131",
+    "title_ja": "新世紀エヴァンゲリオン",
+    "title_ko": "신세기 에반게리온",
+    "kind": "translated"
+  },
+  {
+    "platform": "n64",
+    "catalog_key": "n64-list-0132",
+    "title_ja": "エルテイルモンスターズ",
+    "title_ko": "엘테일 몬스터즈",
+    "kind": "translated"
+  },
+  {
+    "platform": "n64",
+    "catalog_key": "n64-list-0134",
+    "title_ja": "PDウルトラマンバトルコレクション64",
+    "title_ko": "PD 울트라맨 배틀 컬렉션 64",
+    "kind": "translated"
+  },
+  {
+    "platform": "n64",
+    "catalog_key": "n64-list-0136",
+    "title_ja": "実況Jリーグ1999 パーフェクトストライカー2",
+    "title_ko": "실황 J리그 1999 퍼펙트 스트라이커 2",
+    "kind": "translated"
+  },
+  {
+    "platform": "n64",
+    "catalog_key": "n64-list-0137",
+    "title_ja": "ロードランナー3D",
+    "title_ko": "로드 러너 3D",
+    "kind": "translated"
+  },
+  {
+    "platform": "n64",
+    "catalog_key": "n64-list-0138",
+    "title_ja": "電車でGO!64",
+    "title_ko": "전차로 GO! 64",
+    "kind": "translated"
+  },
+  {
+    "platform": "n64",
+    "catalog_key": "n64-list-0143",
+    "title_ja": "格闘伝承～F-CUP MANIAX～",
+    "title_ko": "격투전승 ~F-CUP MANIAX~",
+    "kind": "translated"
+  },
+  {
+    "platform": "n64",
+    "catalog_key": "n64-list-0144",
+    "title_ja": "爆裂無敵バンガイオー",
+    "title_ko": "폭렬무적 반가이오",
+    "kind": "translated"
+  },
+  {
+    "platform": "n64",
+    "catalog_key": "n64-list-0145",
+    "title_ja": "エクストリームG2",
+    "title_ko": "익스트림 G 2",
+    "kind": "translated"
+  },
+  {
+    "platform": "n64",
+    "catalog_key": "n64-list-0147",
+    "title_ja": "トランスフォーマー ビーストウォーズメタルス64",
+    "title_ko": "트랜스포머 비스트 워즈 메탈스 64",
+    "kind": "translated"
+  },
+  {
+    "platform": "n64",
+    "catalog_key": "n64-list-0149",
+    "title_ja": "夜光虫2～殺人行路～",
+    "title_ko": "야광충 2 ~살인 항로~",
+    "kind": "translated"
+  },
+  {
+    "platform": "n64",
+    "catalog_key": "n64-list-0150",
+    "title_ja": "スーパーロボット大戦64",
+    "title_ko": "슈퍼로봇대전 64",
+    "kind": "translated"
+  },
+  {
+    "platform": "n64",
+    "catalog_key": "n64-list-0151",
+    "title_ja": "64花札～天使の約束～",
+    "title_ko": "64 화투 ~천사의 약속~",
+    "kind": "translated"
+  },
+  {
+    "platform": "n64",
+    "catalog_key": "n64-list-0152",
+    "title_ja": "プロ麻雀 兵64 雀荘バトルに挑戦",
+    "title_ko": "프로 마작 병 64 마작장 배틀에 도전",
+    "kind": "translated"
+  },
+  {
+    "platform": "n64",
+    "catalog_key": "n64-list-0153",
+    "title_ja": "ビートルアドベンチャーレーシング",
+    "title_ko": "비틀 어드벤처 레이싱",
+    "kind": "translated"
+  },
+  {
+    "platform": "n64",
+    "catalog_key": "n64-list-0155",
+    "title_ja": "ぷよぷよ～んパーティ",
+    "title_ko": "뿌요뿌요~욘 파티",
+    "kind": "translated"
+  },
+  {
+    "platform": "n64",
+    "catalog_key": "n64-list-0156",
+    "title_ja": "爆ボンバーマン2",
+    "title_ko": "폭 봄버맨 2",
+    "kind": "translated"
+  },
+  {
+    "platform": "n64",
+    "catalog_key": "n64-list-0162",
+    "title_ja": "チョロQ64 2ハチャメチャグランプリレース",
+    "title_ko": "초로 Q 64 2 엉망진창 그랑프리 레이스",
+    "kind": "translated"
+  },
+  {
+    "platform": "n64",
+    "catalog_key": "n64-list-0163",
+    "title_ja": "ロボットポンコッツ64七つの海のカラメル",
+    "title_ko": "로봇 폰코츠 64 일곱 바다의 카라멜",
+    "kind": "translated"
+  },
+  {
+    "platform": "n64",
+    "catalog_key": "n64-list-0164",
+    "title_ja": "ゴエモンもののけ双六",
+    "title_ko": "고에몽 모노노케 스고로쿠",
+    "kind": "translated"
+  },
+  {
+    "platform": "n64",
+    "catalog_key": "n64-list-0165",
+    "title_ja": "悪魔城ドラキュラ黙示録外伝～レジェンド オブ コーネル～",
+    "title_ko": "악마성 드라큘라 묵시록 외전 ~레전드 오브 코넬~",
+    "kind": "translated"
+  },
+  {
+    "platform": "n64",
+    "catalog_key": "n64-list-0166",
+    "title_ja": "バーチャル・プロレス２ ～王道継承～",
+    "title_ko": "버추얼 프로레슬링 2 ~왕도 계승~",
+    "kind": "translated"
+  },
+  {
+    "platform": "n64",
+    "catalog_key": "n64-list-0167",
+    "title_ja": "バイオハザード２",
+    "title_ko": "바이오하자드 2",
+    "kind": "translated"
+  },
+  {
+    "platform": "n64",
+    "catalog_key": "n64-list-0168",
+    "title_ja": "トップギア・ラリー２",
+    "title_ko": "탑 기어 랠리 2",
+    "kind": "translated"
+  },
+  {
+    "platform": "n64",
+    "catalog_key": "n64-list-0174",
+    "title_ja": "ガントレットレジェンド",
+    "title_ko": "건틀릿 레전드",
+    "kind": "translated"
+  },
+  {
+    "platform": "n64",
+    "catalog_key": "n64-list-0175",
+    "title_ja": "大刀 ～ＤＡＩＫＡＴＡＮＡ～",
+    "title_ko": "대도 ~DAIKATANA~",
+    "kind": "translated"
+  },
+  {
+    "platform": "n64",
+    "catalog_key": "n64-list-0177",
+    "title_ja": "井出洋介の麻雀塾",
+    "title_ko": "이데 요스케의 마작 교실",
+    "kind": "translated"
+  },
+  {
+    "platform": "n64",
+    "catalog_key": "n64-list-0178",
+    "title_ja": "忍たま乱太郎64ゲームギャラリー",
+    "title_ko": "닌타마 란타로 64 게임 갤러리",
+    "kind": "translated"
+  },
+  {
+    "platform": "n64",
+    "catalog_key": "n64-list-0181",
+    "title_ja": "実況パワフルプロ野球2000",
+    "title_ko": "실황 파워풀 프로야구 2000",
+    "kind": "translated"
+  },
+  {
+    "platform": "n64",
+    "catalog_key": "n64-list-0184",
+    "title_ja": "ぬし釣り64～潮風にのって～",
+    "title_ko": "대물 낚시 64 ~바닷바람을 타고~",
+    "kind": "translated"
+  },
+  {
+    "platform": "n64",
+    "catalog_key": "n64-list-0187",
+    "title_ja": "がんばれ！ニッポン！オリンピック2000",
+    "title_ko": "힘내라! 일본! 올림픽 2000",
+    "kind": "translated"
+  },
+  {
+    "platform": "n64",
+    "catalog_key": "n64-list-0189",
+    "title_ja": "ドラえもん3 のび太の町SOS!",
+    "title_ko": "도라에몽 3 노비타의 마을 SOS!",
+    "kind": "translated"
+  },
+  {
+    "platform": "n64",
+    "catalog_key": "n64-list-0192",
+    "title_ja": "WWFレッスルマニア2000",
+    "title_ko": "WWF 레슬매니아 2000",
+    "kind": "translated"
+  },
+  {
+    "platform": "n64",
+    "catalog_key": "n64-list-0193",
+    "title_ja": "不思議ダンジョン風来のシレン2～鬼襲来シレン城～",
+    "title_ko": "불가사의 던전 풍래의 시렌 2 ~귀신 습격 시렌성~",
+    "kind": "translated"
+  },
+  {
+    "platform": "n64",
+    "catalog_key": "n64-list-0197",
+    "title_ja": "ロックマンDASH　鋼の冒険心",
+    "title_ko": "록맨 DASH 강철의 모험심",
+    "kind": "translated"
+  },
+  {
+    "platform": "n64",
+    "catalog_key": "n64-list-0199",
+    "title_ja": "Dance Dance Revolution ディズニーダンシングミュージアム",
+    "title_ko": "Dance Dance Revolution 디즈니 댄싱 뮤지엄",
+    "kind": "translated"
+  },
+  {
+    "platform": "n64",
+    "catalog_key": "n64-list-0203",
+    "title_ja": "実況パワフルプロ野球Basic版２００１",
+    "title_ko": "실황 파워풀 프로야구 Basic판 2001",
+    "kind": "translated"
+  },
+  {
+    "platform": "n64",
+    "catalog_key": "n64-list-0204",
+    "title_ja": "ハムスター物語64",
+    "title_ko": "햄스터 이야기 64",
+    "kind": "translated"
+  },
+  {
+    "platform": "n64",
+    "catalog_key": "n64-list-0206",
+    "title_ja": "ダービースタリオン64",
+    "title_ko": "더비 스탤리온 64",
+    "kind": "translated"
+  }
+]
