@@ -135,3 +135,10 @@ button:focus-visible{outline-offset:3px}
  .section-hero{min-height:150px}
 }
 @media(max-width:360px){#mobile-nav button{font-size:8px}.dashboard-link b{font-size:14px}.dashboard-link span:not(.link-arrow){font-size:10px}}
+
+/* Read-only image preview */
+#image-preview{width:min(1000px,calc(100vw - 24px));max-height:94dvh;padding:12px;background:var(--bg)}
+#image-preview .dialog-head{margin-bottom:8px}
+#preview-image{display:block;max-height:78dvh;width:100%;object-fit:contain}
+.achievement-art-img,.ach-img,.photo{cursor:zoom-in}
+.achievement-art-empty{padding:10px;text-align:center}
