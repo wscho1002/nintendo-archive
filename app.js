@@ -62,16 +62,16 @@ async function restoreForm(){modal('V2 백업 안전 복원','<p class="muted">�
 function imageImportPlan(list,existing,replaceExisting=false){
   if(!Array.isArray(list)||!list.length||list.length>5000)throw Error('1~5,000개 이미지 항목 배열이 필요합니다.');
   const out=[],seen=new Set();let skipped=0,ambiguous=0;
-  for(const x of list){if(!x||typeof x!=='object')throw Error('잘못된 이미지 항목입니다.');const url=x.image_url||x.image||x.url;if(typeof url!=='string'||!/^https?:\/\/[^\s]+$/i.test(url)||url.length>4000)throw Error('HTTP(S) 이미지 URL만 지원합니다.');
+  for(const x of list){if(!x||typeof x!=='object')throw Error('잘못된 이미지 항목입니다.');const url=x.image_url||x.image||x.url;if(!url){skipped++;continue}if(typeof url!=='string'||!/^https?:\/\/[^\s]+$/i.test(url)||url.length>4000)throw Error('HTTP(S) 이미지 URL만 지원합니다.');
     const candidates=x.id?existing.filter(a=>a.id===x.id):existing.filter(a=>a.title===x.title&&(!x.category||a.category===x.category));
     if(candidates.length!==1){ambiguous++;continue}const a=candidates[0];if(seen.has(a.id))throw Error('한 업적에 이미지가 중복 지정되었습니다.');seen.add(a.id);
     if(a.image_path||(!replaceExisting&&a.image_url)||a.image_url===url){skipped++;continue}out.push({id:a.id,title:a.title,url,previous:a.image_url||null})}
   return {out,skipped,ambiguous};
 }
 function imageBatchForm(){const id=selected?.id;modal('업적 이미지 일괄 연결','<p class="muted">현재 게임에만 적용합니다. 정확히 일치하는 업적 ID 또는 제목·카테고리로 매칭합니다. 개인 업로드 파일은 교체하지 않습니다. 외부 이미지의 지역·내용은 직접 확인하세요.</p>'+area('json','JSON 배열 (title, category, image_url 또는 id, image_url)','')+checkbox('replace','기존 외부 URL도 교체 허용',false),async f=>{
- const j=JSON.parse(str(f,'json')),p=imageImportPlan(Array.isArray(j)?j:j.achievements,related('achievements',id),f.has('replace'));if(!p.out.length){toast('변경 없음 · 보류 '+p.ambiguous+' · 건너뜀 '+p.skipped);return}
+ const uid=user.id;const j=JSON.parse(str(f,'json')),p=imageImportPlan(Array.isArray(j)?j:j.achievements,related('achievements',id),f.has('replace'));if(!p.out.length){toast('변경 없음 · 보류 '+p.ambiguous+' · 건너뜀 '+p.skipped);return}
  if(!confirm(p.out.length+'개 이미지 연결 / 보류 '+p.ambiguous+' / 건너뜀 '+p.skipped+'\n'+p.out.slice(0,8).map(x=>x.title).join('\n')+'\n적용할까요?'))throw Error('이미지 연결을 취소했습니다.');
- let n=0;try{for(const x of p.out){let q=db.from('achievements').update({image_url:x.url}).eq('id',x.id).eq('user_id',user.id).eq('user_game_id',id).is('image_path',null);q=x.previous?q.eq('image_url',x.previous):q.is('image_url',null);const saved=check(await q.select('id'));n+=saved.length}}catch(e){await refresh(false).catch(()=>{});throw Error(n+'개 반영 후 중단: '+e.message)}toast(n+'개 이미지 연결 완료');
+ let n=0;try{for(const x of p.out){if(user?.id!==uid)throw Error('계정이 변경되었습니다.');let q=db.from('achievements').update({image_url:x.url}).eq('id',x.id).eq('user_id',uid).eq('user_game_id',id).is('image_path',null);q=x.previous?q.eq('image_url',x.previous):q.is('image_url',null);const saved=check(await q.select('id'));n+=saved.length}}catch(e){await refresh(false).catch(()=>{});throw Error(n+'개 반영 후 중단: '+e.message)}toast(n+'개 이미지 연결 완료');
 })}
 function imageTemplate(){const list=related('achievements',selected?.id).filter(a=>!a.image_url&&!a.image_path).map(a=>({id:a.id,title:a.title,category:a.category,image_url:''}));downloadJson('achievement-images-'+day()+'.json',list)}
 function downloadJson(name,value){const url=URL.createObjectURL(new Blob([JSON.stringify(value,null,2)],{type:'application/json'}));const a=document.createElement('a');a.href=url;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(url),2000)}
@@ -237,9 +237,9 @@ function area(name,label,value=''){return `<label>${esc(label)}<textarea name="$
 function sel(name,label,values,value='',blank=''){return `<label>${esc(label)}<select name="${name}">${options(values,value,blank)}</select></label>`}
 function checkbox(name,label,on){return `<label class="checkline"><input type="checkbox" name="${name}" ${on?'checked':''}>${esc(label)}</label>`}
 function files(name,label,multiple=false){return `<label>${esc(label)}<input name="${name}" type="file" accept="image/jpeg,image/png,image/webp,image/gif,image/heic,image/heif" ${multiple?'multiple':''}></label>`}
-function modal(title,html,handler,del){formHandler=handler;$('#modal-title').textContent=title;$('#modal-form').innerHTML=html+`<div class="form-footer">${del?'<button type="button" class="danger" id="modal-delete">삭제</button>':''}<button type="button" id="cancel-modal">취소</button><button type="submit" class="primary">저장</button></div>`;$('#cancel-modal').onclick=closeModal;if(del)$('#modal-delete').onclick=()=>{if(confirm('정말 삭제할까요?'))runForm(del)};$('#modal').showModal()}
+function modal(title,html,handler,del){formHandler=handler;$('#modal-title').textContent=title;$('#modal-form').innerHTML=html+`<div class="form-footer">${del?'<button type="button" class="danger" id="modal-delete">삭제</button>':''}<button type="button" id="cancel-modal">취소</button><button type="submit" class="primary">저장</button></div>`;$('#cancel-modal').onclick=closeModal;if(del)$('#modal-delete').onclick=()=>{if(confirm('정말 삭제할까요?'))runForm(del)};$('#modal').showModal();hydratePhotos()}
 function closeModal(){if(busy)return;$('#modal').close()}
-async function runForm(fn){if(busy)return;busy=true;const controls=$('#modal-form button');controls.forEach(b=>b.disabled=true);try{await fn();$('#modal').close();toast('저장되었습니다.');try{await refresh(false);render(true)}catch(e){toast('저장 완료. 화면 갱신 실패: '+e.message)}}catch(e){error(e)}finally{busy=false;controls.forEach(b=>b.disabled=false)}}
+async function runForm(fn){if(busy)return;busy=true;const controls=$('#modal-form button');controls.forEach(b=>b.disabled=true);try{await fn();$('#modal').close();if(!$('#toast').classList.contains('visible'))toast('저장되었습니다.');try{await refresh(false);render(true)}catch(e){toast('저장 완료. 화면 갱신 실패: '+e.message)}}catch(e){error(e)}finally{busy=false;controls.forEach(b=>b.disabled=false)}}
 const str=(f,k)=>String(f.get(k)||'').trim(), nullable=(f,k)=>str(f,k)||null, num=(f,k)=>Number(f.get(k)||0);
 async function insert(t,v){return check(await db.from(t).insert({...v,user_id:user.id}).select().single())}
 async function update(t,id,v){return check(await db.from(t).update(v).eq('id',id).eq('user_id',user.id).select().single())}
