@@ -1,0 +1,170 @@
+[
+  {
+    "platform": "ds",
+    "catalog_key": "ds-list-0036",
+    "title_ja": "ボンバーマン",
+    "title_ko": "봄버맨",
+    "kind": "translated",
+    "method": "exact_original_title_reuse"
+  },
+  {
+    "platform": "fc",
+    "catalog_key": "fc-list-0266",
+    "title_ja": "サイドポケット",
+    "title_ko": "사이드 포켓",
+    "kind": "translated",
+    "method": "exact_original_title_reuse"
+  },
+  {
+    "platform": "fc",
+    "catalog_key": "fc-list-0334",
+    "title_ja": "ダブルドラゴン",
+    "title_ko": "더블 드래곤",
+    "kind": "translated",
+    "method": "exact_original_title_reuse"
+  },
+  {
+    "platform": "fc",
+    "catalog_key": "fc-list-0571",
+    "title_ja": "フリップル",
+    "title_ko": "플리플",
+    "kind": "translated",
+    "method": "exact_original_title_reuse"
+  },
+  {
+    "platform": "fc",
+    "catalog_key": "fc-list-0586",
+    "title_ja": "バットマン",
+    "title_ko": "배트맨",
+    "kind": "translated",
+    "method": "exact_original_title_reuse"
+  },
+  {
+    "platform": "fc",
+    "catalog_key": "fc-list-0618",
+    "title_ja": "バルダーダッシュ",
+    "title_ko": "볼더 대시",
+    "kind": "translated",
+    "method": "exact_original_title_reuse"
+  },
+  {
+    "platform": "fc",
+    "catalog_key": "fc-list-0626",
+    "title_ja": "クォース",
+    "title_ko": "쿼스",
+    "kind": "translated",
+    "method": "exact_original_title_reuse"
+  },
+  {
+    "platform": "fc",
+    "catalog_key": "fc-list-0649",
+    "title_ja": "パラメデス",
+    "title_ko": "팔라메데스",
+    "kind": "translated",
+    "method": "exact_original_title_reuse"
+  },
+  {
+    "platform": "fc",
+    "catalog_key": "fc-list-0730",
+    "title_ja": "グレムリン2 -新・種・誕・生-",
+    "title_ko": "그렘린 2 -신종 탄생-",
+    "kind": "translated",
+    "method": "exact_original_title_reuse"
+  },
+  {
+    "platform": "fc",
+    "catalog_key": "fc-list-0731",
+    "title_ja": "クラックス",
+    "title_ko": "클랙스",
+    "kind": "translated",
+    "method": "exact_original_title_reuse"
+  },
+  {
+    "platform": "fc",
+    "catalog_key": "fc-list-0820",
+    "title_ja": "パズニック",
+    "title_ko": "퍼즈닉",
+    "kind": "translated",
+    "method": "exact_original_title_reuse"
+  },
+  {
+    "platform": "fc",
+    "catalog_key": "fc-list-1002",
+    "title_ja": "バイオミラクル ぼくってウパ",
+    "title_ko": "바이오 미라클 나는 우파",
+    "kind": "translated",
+    "method": "exact_original_title_reuse"
+  },
+  {
+    "platform": "gb",
+    "catalog_key": "gb-list-0163",
+    "title_ja": "ファミリージョッキー",
+    "title_ko": "패밀리 조키",
+    "kind": "translated",
+    "method": "exact_original_title_reuse"
+  },
+  {
+    "platform": "gb",
+    "catalog_key": "gb-list-0281",
+    "title_ja": "プロサッカー",
+    "title_ko": "프로 사커",
+    "kind": "translated",
+    "method": "exact_original_title_reuse"
+  },
+  {
+    "platform": "gb",
+    "catalog_key": "gb-list-0342",
+    "title_ja": "コナミックアイスホッケー",
+    "title_ko": "코나믹 아이스하키",
+    "kind": "translated",
+    "method": "exact_original_title_reuse"
+  },
+  {
+    "platform": "sfc",
+    "catalog_key": "sfc-list-0111",
+    "title_ja": "スーパーボウリング",
+    "title_ko": "슈퍼 볼링",
+    "kind": "translated",
+    "method": "exact_original_title_reuse"
+  },
+  {
+    "platform": "sfc",
+    "catalog_key": "sfc-list-0142",
+    "title_ja": "パイプドリーム",
+    "title_ko": "파이프 드림",
+    "kind": "translated",
+    "method": "exact_original_title_reuse"
+  },
+  {
+    "platform": "sfc",
+    "catalog_key": "sfc-list-0178",
+    "title_ja": "アメリカ横断ウルトラクイズ",
+    "title_ko": "미국 횡단 울트라 퀴즈",
+    "kind": "translated",
+    "method": "exact_original_title_reuse"
+  },
+  {
+    "platform": "sfc",
+    "catalog_key": "sfc-list-0445",
+    "title_ja": "アレサ",
+    "title_ko": "아레사",
+    "kind": "translated",
+    "method": "exact_original_title_reuse"
+  },
+  {
+    "platform": "sfc",
+    "catalog_key": "sfc-list-0598",
+    "title_ja": "機動警察パトレイバー",
+    "title_ko": "기동경찰 패트레이버",
+    "kind": "translated",
+    "method": "exact_original_title_reuse"
+  },
+  {
+    "platform": "sfc",
+    "catalog_key": "sfc-list-1000",
+    "title_ja": "シムシティ2000",
+    "title_ko": "심시티 2000",
+    "kind": "translated",
+    "method": "exact_original_title_reuse"
+  }
+]
