@@ -1,0 +1,674 @@
+[
+  {
+    "platform": "fds",
+    "catalog_key": "fds-list-0101",
+    "title_ja": "エキサイティングベースボール",
+    "title_ko": "익사이팅 베이스볼",
+    "kind": "translated"
+  },
+  {
+    "platform": "fds",
+    "catalog_key": "fds-list-0102",
+    "title_ja": "極楽遊戯（げーむてんごく）",
+    "title_ko": "게임 천국",
+    "kind": "translated"
+  },
+  {
+    "platform": "fds",
+    "catalog_key": "fds-list-0103",
+    "title_ja": "ウルトラマン2 出撃科特隊",
+    "title_ko": "울트라맨 2 출격 과특대",
+    "kind": "translated"
+  },
+  {
+    "platform": "fds",
+    "catalog_key": "fds-list-0104",
+    "title_ja": "ナゾラーランドスペシャル!!「クイズ王を探せ」",
+    "title_ko": "나조라 랜드 스페셜!! 「퀴즈왕을 찾아라」",
+    "kind": "translated"
+  },
+  {
+    "platform": "fds",
+    "catalog_key": "fds-list-0105",
+    "title_ja": "SDガンダムワールド ガチャポン戦士 スクランブルウォーズ 書き換え版",
+    "title_ko": "SD 건담 월드 가샤폰 전사 스크램블 워즈 재기록판",
+    "kind": "translated"
+  },
+  {
+    "platform": "fds",
+    "catalog_key": "fds-list-0106",
+    "title_ja": "アイスホッケー",
+    "title_ko": "아이스하키",
+    "kind": "translated"
+  },
+  {
+    "platform": "fds",
+    "catalog_key": "fds-list-0107",
+    "title_ja": "ガンスモーク",
+    "title_ko": "건스모크",
+    "kind": "translated"
+  },
+  {
+    "platform": "fds",
+    "catalog_key": "fds-list-0108",
+    "title_ja": "ファイヤーバム",
+    "title_ko": "파이어 밤",
+    "kind": "translated"
+  },
+  {
+    "platform": "fds",
+    "catalog_key": "fds-list-0109",
+    "title_ja": "エキサイティングサッカー コナミカップ",
+    "title_ko": "익사이팅 사커 코나미 컵",
+    "kind": "translated"
+  },
+  {
+    "platform": "fds",
+    "catalog_key": "fds-list-0110",
+    "title_ja": "レプリカート",
+    "title_ko": "레플리카트",
+    "kind": "translated"
+  },
+  {
+    "platform": "fds",
+    "catalog_key": "fds-list-0111",
+    "title_ja": "ドルイド",
+    "title_ko": "드루이드",
+    "kind": "translated"
+  },
+  {
+    "platform": "fds",
+    "catalog_key": "fds-list-0112",
+    "title_ja": "19 （ヌイーゼン）",
+    "title_ko": "19 (누이젠)",
+    "kind": "translated"
+  },
+  {
+    "platform": "fds",
+    "catalog_key": "fds-list-0113",
+    "title_ja": "ナゾラーランド第3号",
+    "title_ko": "나조라 랜드 제3호",
+    "kind": "translated"
+  },
+  {
+    "platform": "fds",
+    "catalog_key": "fds-list-0114",
+    "title_ja": "ツインビー",
+    "title_ko": "트윈비",
+    "kind": "translated"
+  },
+  {
+    "platform": "fds",
+    "catalog_key": "fds-list-0115",
+    "title_ja": "おもいっきり探偵団 覇悪怒組 魔天郎の挑戦状",
+    "title_ko": "맘껏 탐정단 하도구미 마천랑의 도전장",
+    "kind": "translated"
+  },
+  {
+    "platform": "fds",
+    "catalog_key": "fds-list-0116",
+    "title_ja": "ワードナの森",
+    "title_ko": "워드너의 숲",
+    "kind": "translated"
+  },
+  {
+    "platform": "fds",
+    "catalog_key": "fds-list-0117",
+    "title_ja": "アスピック",
+    "title_ko": "아스픽",
+    "kind": "translated"
+  },
+  {
+    "platform": "fds",
+    "catalog_key": "fds-list-0118",
+    "title_ja": "ドンキーコング",
+    "title_ko": "동키콩",
+    "kind": "translated"
+  },
+  {
+    "platform": "fds",
+    "catalog_key": "fds-list-0119",
+    "title_ja": "グーニーズ",
+    "title_ko": "구니스",
+    "kind": "translated"
+  },
+  {
+    "platform": "fds",
+    "catalog_key": "fds-list-0120",
+    "title_ja": "ファミコングランプリII 3Dホットラリー",
+    "title_ko": "패미컴 그랑프리 II 3D 핫 랠리",
+    "kind": "translated"
+  },
+  {
+    "platform": "fds",
+    "catalog_key": "fds-list-0121",
+    "title_ja": "仮面ライダーBLACK",
+    "title_ko": "가면라이더 BLACK",
+    "kind": "translated"
+  },
+  {
+    "platform": "fds",
+    "catalog_key": "fds-list-0122",
+    "title_ja": "バイオミラクル ぼくってウパ",
+    "title_ko": "바이오 미라클 나는 우파",
+    "kind": "translated"
+  },
+  {
+    "platform": "fds",
+    "catalog_key": "fds-list-0123",
+    "title_ja": "風雲少林拳 暗黒の魔王",
+    "title_ko": "풍운소림권 암흑의 마왕",
+    "kind": "translated"
+  },
+  {
+    "platform": "fds",
+    "catalog_key": "fds-list-0124",
+    "title_ja": "ファミコン探偵倶楽部 消えた後継者 前編",
+    "title_ko": "패미컴 탐정 클럽 사라진 후계자 전편",
+    "kind": "translated"
+  },
+  {
+    "platform": "fds",
+    "catalog_key": "fds-list-0125",
+    "title_ja": "ファイナルコマンド 赤い要塞",
+    "title_ko": "파이널 커맨드 붉은 요새",
+    "kind": "translated"
+  },
+  {
+    "platform": "fds",
+    "catalog_key": "fds-list-0126",
+    "title_ja": "ファミコン探偵倶楽部 消えた後継者 後編",
+    "title_ko": "패미컴 탐정 클럽 사라진 후계자 후편",
+    "kind": "translated"
+  },
+  {
+    "platform": "fds",
+    "catalog_key": "fds-list-0127",
+    "title_ja": "ファイヤーロック",
+    "title_ko": "파이어 록",
+    "kind": "translated"
+  },
+  {
+    "platform": "fds",
+    "catalog_key": "fds-list-0128",
+    "title_ja": "リサの妖精伝説",
+    "title_ko": "리사의 요정 전설",
+    "kind": "translated"
+  },
+  {
+    "platform": "fds",
+    "catalog_key": "fds-list-0129",
+    "title_ja": "亜空戦記ライジン",
+    "title_ko": "아공전기 라이진",
+    "kind": "translated"
+  },
+  {
+    "platform": "fds",
+    "catalog_key": "fds-list-0130",
+    "title_ja": "ムーンボールマジック",
+    "title_ko": "문 볼 매직",
+    "kind": "translated"
+  },
+  {
+    "platform": "fds",
+    "catalog_key": "fds-list-0131",
+    "title_ja": "ドンキーコングJR.",
+    "title_ko": "동키콩 JR.",
+    "kind": "translated"
+  },
+  {
+    "platform": "fds",
+    "catalog_key": "fds-list-0132",
+    "title_ja": "遠山の金さんすぺえす帖 MR.GOLD",
+    "title_ko": "도야마의 긴 씨 우주 수첩 MR. GOLD",
+    "kind": "translated"
+  },
+  {
+    "platform": "fds",
+    "catalog_key": "fds-list-0133",
+    "title_ja": "コナミックアイスホッケー",
+    "title_ko": "코나믹 아이스하키",
+    "kind": "translated"
+  },
+  {
+    "platform": "fds",
+    "catalog_key": "fds-list-0134",
+    "title_ja": "カラテチャンプ",
+    "title_ko": "가라테 챔프",
+    "kind": "translated"
+  },
+  {
+    "platform": "fds",
+    "catalog_key": "fds-list-0135",
+    "title_ja": "らじかるぼんばー!! 地雷くん",
+    "title_ko": "래디컬 봄버!! 지뢰 군",
+    "kind": "translated"
+  },
+  {
+    "platform": "fds",
+    "catalog_key": "fds-list-0136",
+    "title_ja": "爆闘士パットンくん",
+    "title_ko": "폭투사 패튼 군",
+    "kind": "translated"
+  },
+  {
+    "platform": "fds",
+    "catalog_key": "fds-list-0137",
+    "title_ja": "ビッグチャレンジ! 柔道選手権",
+    "title_ko": "빅 챌린지! 유도 선수권",
+    "kind": "translated"
+  },
+  {
+    "platform": "fds",
+    "catalog_key": "fds-list-0138",
+    "title_ja": "谷川浩司の将棋指南II 新版 詰め将棋・次の一手",
+    "title_ko": "타니가와 코지의 쇼기 교실 II 신판 묘수풀이·다음 한 수",
+    "kind": "translated"
+  },
+  {
+    "platform": "fds",
+    "catalog_key": "fds-list-0139",
+    "title_ja": "シルヴィアーナ",
+    "title_ko": "실비아나",
+    "kind": "translated"
+  },
+  {
+    "platform": "fds",
+    "catalog_key": "fds-list-0140",
+    "title_ja": "コナミックテニス",
+    "title_ko": "코나믹 테니스",
+    "kind": "translated"
+  },
+  {
+    "platform": "fds",
+    "catalog_key": "fds-list-0141",
+    "title_ja": "魔塔の崩壊",
+    "title_ko": "마탑의 붕괴",
+    "kind": "translated"
+  },
+  {
+    "platform": "fds",
+    "catalog_key": "fds-list-0142",
+    "title_ja": "キック アンド ラン",
+    "title_ko": "킥 앤 런",
+    "kind": "translated"
+  },
+  {
+    "platform": "fds",
+    "catalog_key": "fds-list-0143",
+    "title_ja": "バーガータイム",
+    "title_ko": "버거 타임",
+    "kind": "translated"
+  },
+  {
+    "platform": "fds",
+    "catalog_key": "fds-list-0144",
+    "title_ja": "パチコン",
+    "title_ko": "파치콘",
+    "kind": "translated"
+  },
+  {
+    "platform": "fds",
+    "catalog_key": "fds-list-0145",
+    "title_ja": "エッガーランド 創造への旅立ち",
+    "title_ko": "에거랜드 창조를 향한 여행",
+    "kind": "translated"
+  },
+  {
+    "platform": "fds",
+    "catalog_key": "fds-list-0146",
+    "title_ja": "ダンディー ゼウオンの復活",
+    "title_ko": "댄디 제우온의 부활",
+    "kind": "translated"
+  },
+  {
+    "platform": "fds",
+    "catalog_key": "fds-list-0147",
+    "title_ja": "ビッグチャレンジ! ドッグファイトスピリット",
+    "title_ko": "빅 챌린지! 도그파이트 스피릿",
+    "kind": "translated"
+  },
+  {
+    "platform": "fds",
+    "catalog_key": "fds-list-0148",
+    "title_ja": "ウルトラマン倶楽部",
+    "title_ko": "울트라맨 클럽",
+    "kind": "translated"
+  },
+  {
+    "platform": "fds",
+    "catalog_key": "fds-list-0149",
+    "title_ja": "遊メイズ",
+    "title_ko": "유 메이즈",
+    "kind": "translated"
+  },
+  {
+    "platform": "fds",
+    "catalog_key": "fds-list-0150",
+    "title_ja": "サムライソード",
+    "title_ko": "사무라이 소드",
+    "kind": "translated"
+  },
+  {
+    "platform": "fds",
+    "catalog_key": "fds-list-0151",
+    "title_ja": "アイスクライマー",
+    "title_ko": "아이스 클라이머",
+    "kind": "translated"
+  },
+  {
+    "platform": "fds",
+    "catalog_key": "fds-list-0152",
+    "title_ja": "ジャイラス",
+    "title_ko": "자이러스",
+    "kind": "translated"
+  },
+  {
+    "platform": "fds",
+    "catalog_key": "fds-list-0153",
+    "title_ja": "パチンコGP",
+    "title_ko": "파친코 GP",
+    "kind": "translated"
+  },
+  {
+    "platform": "fds",
+    "catalog_key": "fds-list-0154",
+    "title_ja": "じゃあまん探偵団 魔隣組",
+    "title_ko": "자만 탐정단 마린구미",
+    "kind": "translated"
+  },
+  {
+    "platform": "fds",
+    "catalog_key": "fds-list-0155",
+    "title_ja": "帰ってきたマリオブラザーズ",
+    "title_ko": "돌아온 마리오브라더스",
+    "kind": "translated"
+  },
+  {
+    "platform": "fds",
+    "catalog_key": "fds-list-0156",
+    "title_ja": "探偵 神宮寺三郎 危険な二人 前編",
+    "title_ko": "탐정 진구지 사부로 위험한 두 사람 전편",
+    "kind": "translated"
+  },
+  {
+    "platform": "fds",
+    "catalog_key": "fds-list-0157",
+    "title_ja": "VS.エキサイトバイク",
+    "title_ko": "VS. 익사이트 바이크",
+    "kind": "translated"
+  },
+  {
+    "platform": "fds",
+    "catalog_key": "fds-list-0158",
+    "title_ja": "なんきんのアドベンチア",
+    "title_ko": "난킨의 어드벤치아",
+    "kind": "translated"
+  },
+  {
+    "platform": "fds",
+    "catalog_key": "fds-list-0159",
+    "title_ja": "タロット占い",
+    "title_ko": "타로 점술",
+    "kind": "translated"
+  },
+  {
+    "platform": "fds",
+    "catalog_key": "fds-list-0160",
+    "title_ja": "ハレーウォーズ",
+    "title_ko": "핼리 워즈",
+    "kind": "translated"
+  },
+  {
+    "platform": "fds",
+    "catalog_key": "fds-list-0161",
+    "title_ja": "機動警察パトレイバー",
+    "title_ko": "기동경찰 패트레이버",
+    "kind": "translated"
+  },
+  {
+    "platform": "fds",
+    "catalog_key": "fds-list-0162",
+    "title_ja": "レッキングクルー",
+    "title_ko": "레킹 크루",
+    "kind": "translated"
+  },
+  {
+    "platform": "fds",
+    "catalog_key": "fds-list-0163",
+    "title_ja": "探偵 神宮寺三郎 危険な二人 後編",
+    "title_ko": "탐정 진구지 사부로 위험한 두 사람 후편",
+    "kind": "translated"
+  },
+  {
+    "platform": "fds",
+    "catalog_key": "fds-list-0164",
+    "title_ja": "ロジャーラビット",
+    "title_ko": "로저 래빗",
+    "kind": "translated"
+  },
+  {
+    "platform": "fds",
+    "catalog_key": "fds-list-0165",
+    "title_ja": "タマ&フレンズ 3丁目大冒険",
+    "title_ko": "타마 & 프렌즈 3번가 대모험",
+    "kind": "translated"
+  },
+  {
+    "platform": "fds",
+    "catalog_key": "fds-list-0166",
+    "title_ja": "SDガンダムワールド ガチャポン戦士 スクランブルウォーズ マップコレクション",
+    "title_ko": "SD 건담 월드 가샤폰 전사 스크램블 워즈 맵 컬렉션",
+    "kind": "translated"
+  },
+  {
+    "platform": "fds",
+    "catalog_key": "fds-list-0167",
+    "title_ja": "光GENJI ローラーパニック",
+    "title_ko": "히카루 GENJI 롤러 패닉",
+    "kind": "translated"
+  },
+  {
+    "platform": "fds",
+    "catalog_key": "fds-list-0168",
+    "title_ja": "ビッグチャレンジ! ガンファイター",
+    "title_ko": "빅 챌린지! 건파이터",
+    "kind": "translated"
+  },
+  {
+    "platform": "fds",
+    "catalog_key": "fds-list-0169",
+    "title_ja": "パットパットゴルフ",
+    "title_ko": "퍼트 퍼트 골프",
+    "kind": "translated"
+  },
+  {
+    "platform": "fds",
+    "catalog_key": "fds-list-0170",
+    "title_ja": "フェアリーテイル",
+    "title_ko": "페어리 테일",
+    "kind": "translated"
+  },
+  {
+    "platform": "fds",
+    "catalog_key": "fds-list-0171",
+    "title_ja": "ファミコン探偵倶楽部 PARTII うしろに立つ少女 前編",
+    "title_ko": "패미컴 탐정 클럽 PART II 뒤에 서 있는 소녀 전편",
+    "kind": "translated"
+  },
+  {
+    "platform": "fds",
+    "catalog_key": "fds-list-0172",
+    "title_ja": "ピンボール",
+    "title_ko": "핀볼",
+    "kind": "translated"
+  },
+  {
+    "platform": "fds",
+    "catalog_key": "fds-list-0173",
+    "title_ja": "ビッグチャレンジ! GOGOボウリング",
+    "title_ko": "빅 챌린지! GO GO 볼링",
+    "kind": "translated"
+  },
+  {
+    "platform": "fds",
+    "catalog_key": "fds-list-0174",
+    "title_ja": "ファミコン探偵倶楽部 PARTII うしろに立つ少女 後編",
+    "title_ko": "패미컴 탐정 클럽 PART II 뒤에 서 있는 소녀 후편",
+    "kind": "translated"
+  },
+  {
+    "platform": "fds",
+    "catalog_key": "fds-list-0175",
+    "title_ja": "マグマプロジェクト ハッカー",
+    "title_ko": "마그마 프로젝트 해커",
+    "kind": "translated"
+  },
+  {
+    "platform": "fds",
+    "catalog_key": "fds-list-0176",
+    "title_ja": "ふぁみこんむかし話 遊遊記 前編",
+    "title_ko": "패미컴 옛이야기 유유기 전편",
+    "kind": "translated"
+  },
+  {
+    "platform": "fds",
+    "catalog_key": "fds-list-0177",
+    "title_ja": "かっとび!童児",
+    "title_ko": "날아라! 동아",
+    "kind": "translated"
+  },
+  {
+    "platform": "fds",
+    "catalog_key": "fds-list-0178",
+    "title_ja": "ふぁみこんむかし話 遊遊記 後編",
+    "title_ko": "패미컴 옛이야기 유유기 후편",
+    "kind": "translated"
+  },
+  {
+    "platform": "fds",
+    "catalog_key": "fds-list-0180",
+    "title_ja": "ファミマガDisk Vol.1 香港",
+    "title_ko": "패미마가 Disk Vol.1 홍콩",
+    "kind": "translated"
+  },
+  {
+    "platform": "fds",
+    "catalog_key": "fds-list-0181",
+    "title_ja": "ボンバーマン",
+    "title_ko": "봄버맨",
+    "kind": "translated"
+  },
+  {
+    "platform": "fds",
+    "catalog_key": "fds-list-0182",
+    "title_ja": "ゼビウス",
+    "title_ko": "제비우스",
+    "kind": "translated"
+  },
+  {
+    "platform": "fds",
+    "catalog_key": "fds-list-0183",
+    "title_ja": "パックマン",
+    "title_ko": "팩맨",
+    "kind": "translated"
+  },
+  {
+    "platform": "fds",
+    "catalog_key": "fds-list-0184",
+    "title_ja": "ナイトムーブ",
+    "title_ko": "나이트 무브",
+    "kind": "translated"
+  },
+  {
+    "platform": "fds",
+    "catalog_key": "fds-list-0185",
+    "title_ja": "ギャラガ",
+    "title_ko": "갤러가",
+    "kind": "translated"
+  },
+  {
+    "platform": "fds",
+    "catalog_key": "fds-list-0186",
+    "title_ja": "ギャラクシアン",
+    "title_ko": "갤럭시안",
+    "kind": "translated"
+  },
+  {
+    "platform": "fds",
+    "catalog_key": "fds-list-0187",
+    "title_ja": "ディグダグ",
+    "title_ko": "딕 더그",
+    "kind": "translated"
+  },
+  {
+    "platform": "fds",
+    "catalog_key": "fds-list-0188",
+    "title_ja": "ディグダグII",
+    "title_ko": "딕 더그 II",
+    "kind": "translated"
+  },
+  {
+    "platform": "fds",
+    "catalog_key": "fds-list-0189",
+    "title_ja": "バックギャモン",
+    "title_ko": "백개먼",
+    "kind": "translated"
+  },
+  {
+    "platform": "fds",
+    "catalog_key": "fds-list-0190",
+    "title_ja": "ファミマガDisk Vol.2 パニックスペース",
+    "title_ko": "패미마가 Disk Vol.2 패닉 스페이스",
+    "kind": "translated"
+  },
+  {
+    "platform": "fds",
+    "catalog_key": "fds-list-0191",
+    "title_ja": "パズルボーイズ",
+    "title_ko": "퍼즐 보이즈",
+    "kind": "translated"
+  },
+  {
+    "platform": "fds",
+    "catalog_key": "fds-list-0192",
+    "title_ja": "石道",
+    "title_ko": "석도",
+    "kind": "translated"
+  },
+  {
+    "platform": "fds",
+    "catalog_key": "fds-list-0193",
+    "title_ja": "ソロモンの鍵",
+    "title_ko": "솔로몬의 열쇠",
+    "kind": "translated"
+  },
+  {
+    "platform": "fds",
+    "catalog_key": "fds-list-0194",
+    "title_ja": "ファミマガDisk Vol.3 オール1",
+    "title_ko": "패미마가 Disk Vol.3 올 1",
+    "kind": "translated"
+  },
+  {
+    "platform": "fds",
+    "catalog_key": "fds-list-0195",
+    "title_ja": "ファミマガDisk Vol.4 クロックス",
+    "title_ko": "패미마가 Disk Vol.4 크록스",
+    "kind": "translated"
+  },
+  {
+    "platform": "fds",
+    "catalog_key": "fds-list-0196",
+    "title_ja": "タイムツイスト 歴史のかたすみで… 前編",
+    "title_ko": "타임 트위스트 역사의 한구석에서… 전편",
+    "kind": "translated"
+  },
+  {
+    "platform": "fds",
+    "catalog_key": "fds-list-0197",
+    "title_ja": "タイムツイスト 歴史のかたすみで… 後編",
+    "title_ko": "타임 트위스트 역사의 한구석에서… 후편",
+    "kind": "translated"
+  }
+]
