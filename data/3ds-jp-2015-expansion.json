@@ -1,0 +1,1506 @@
+[
+  {
+    "catalog_key": "3ds-jp-2015-0001",
+    "platform_id": "3ds",
+    "title_ja": "喧嘩番長6〜ソウル&ブラッド〜",
+    "title_ko": "싸움 반장 6 ~소울 & 블러드~",
+    "title_ko_kind": "translated",
+    "release_jp": "2015-01-15",
+    "release_precision": "day",
+    "publisher": "スパイク・チュンソフト",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2015-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2015-0002",
+    "platform_id": "3ds",
+    "title_ja": "レゴ マーベル スーパーヒーローズ ザ・ゲーム",
+    "title_ko": "레고 마블 슈퍼 히어로즈 더 게임",
+    "title_ko_kind": "translated",
+    "release_jp": "2015-01-22",
+    "release_precision": "day",
+    "publisher": "ワーナー エンターテイメント ジャパン",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2015-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2015-0003",
+    "platform_id": "3ds",
+    "title_ja": "レジェンド オブ レガシー",
+    "title_ko": "레전드 오브 레거시",
+    "title_ko_kind": "translated",
+    "release_jp": "2015-01-22",
+    "release_precision": "day",
+    "publisher": "フリュー",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2015-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2015-0004",
+    "platform_id": "3ds",
+    "title_ja": "エースコンバット 3D クロスランブル +",
+    "title_ko": "에이스 컴뱃 3D 크로스 럼블 플러스",
+    "title_ko_kind": "translated",
+    "release_jp": "2015-01-29",
+    "release_precision": "day",
+    "publisher": "バンダイナムコゲームス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2015-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2015-0005",
+    "platform_id": "3ds",
+    "title_ja": "デビルサバイバー2 ブレイクレコード",
+    "title_ko": "데빌 서바이버 2 브레이크 레코드",
+    "title_ko_kind": "translated",
+    "release_jp": "2015-01-29",
+    "release_precision": "day",
+    "publisher": "アトラス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2015-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2015-0006",
+    "platform_id": "3ds",
+    "title_ja": "弱虫ペダル 栄光への高回転",
+    "title_ko": "겁쟁이 페달 영광을 향한 고회전",
+    "title_ko_kind": "translated",
+    "release_jp": "2015-01-29",
+    "release_precision": "day",
+    "publisher": "バンダイナムコゲームス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2015-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2015-0007",
+    "platform_id": "3ds",
+    "title_ja": "ロストヒーローズ2",
+    "title_ko": "로스트 히어로즈 2",
+    "title_ko_kind": "translated",
+    "release_jp": "2015-02-05",
+    "release_precision": "day",
+    "publisher": "バンダイナムコゲームス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2015-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2015-0008",
+    "platform_id": "3ds",
+    "title_ja": "七つの大罪 真実の冤罪",
+    "title_ko": "일곱 개의 대죄 진실의 원죄",
+    "title_ko_kind": "translated",
+    "release_jp": "2015-02-11",
+    "release_precision": "day",
+    "publisher": "バンダイナムコゲームス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2015-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2015-0009",
+    "platform_id": "3ds",
+    "title_ja": "金色のコルダ3 フルボイスspecial",
+    "title_ko": "금색의 코르다 3 풀 보이스 스페셜",
+    "title_ko_kind": "translated",
+    "release_jp": "2015-02-26",
+    "release_precision": "day",
+    "publisher": "コーエーテクモゲームス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2015-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2015-0010",
+    "platform_id": "3ds",
+    "title_ja": "ドラもじ のび太の漢字大作戦",
+    "title_ko": "도라모지 노비타의 한자 대작전",
+    "title_ko_kind": "translated",
+    "release_jp": "2015-02-26",
+    "release_precision": "day",
+    "publisher": "小学館",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2015-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2015-0011",
+    "platform_id": "3ds",
+    "title_ja": "新テニスの王子様 〜Go to the top〜",
+    "title_ko": "신 테니스의 왕자님 ~Go to the top~",
+    "title_ko_kind": "translated",
+    "release_jp": "2015-03-05",
+    "release_precision": "day",
+    "publisher": "フリュー",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2015-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2015-0012",
+    "platform_id": "3ds",
+    "title_ja": "世界樹と不思議のダンジョン",
+    "title_ko": "세계수와 불가사의 던전",
+    "title_ko_kind": "translated",
+    "release_jp": "2015-03-05",
+    "release_precision": "day",
+    "publisher": "アトラス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2015-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2015-0013",
+    "platform_id": "3ds",
+    "title_ja": "ドラえもん のび太の宇宙英雄記",
+    "title_ko": "도라에몽 노비타의 우주영웅기",
+    "title_ko_kind": "translated",
+    "release_jp": "2015-03-05",
+    "release_precision": "day",
+    "publisher": "フリュー",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2015-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2015-0014",
+    "platform_id": "3ds",
+    "title_ja": "レゴシティ アンダーカバー チェイス ビギンズ",
+    "title_ko": "레고 시티 언더커버 체이스 비긴즈",
+    "title_ko_kind": "translated",
+    "release_jp": "2015-03-05",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "japan_released": true,
+    "nintendo_published": true,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2015-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2015-0015",
+    "platform_id": "3ds",
+    "title_ja": "暗殺教室 殺せんせー大包囲網!!",
+    "title_ko": "암살교실 살생님 대포위망!!",
+    "title_ko_kind": "translated",
+    "release_jp": "2015-03-12",
+    "release_precision": "day",
+    "publisher": "バンダイナムコゲームス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2015-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2015-0016",
+    "platform_id": "3ds",
+    "title_ja": "プリパラ&プリティーリズム プリパラでつかえるおしゃれアイテム1450!",
+    "title_ko": "프리파라 & 프리티 리듬 프리파라에서 쓸 수 있는 패션 아이템 1450!",
+    "title_ko_kind": "translated",
+    "release_jp": "2015-03-19",
+    "release_precision": "day",
+    "publisher": "タカラトミーアーツ",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2015-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2015-0017",
+    "platform_id": "3ds",
+    "title_ja": "マリオvs.ドンキーコング みんなでミニランド",
+    "title_ko": "마리오 vs. 동키콩 모두 함께 미니랜드",
+    "title_ko_kind": "translated",
+    "release_jp": "2015-03-19",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "japan_released": true,
+    "nintendo_published": true,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2015-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2015-0018",
+    "platform_id": "3ds",
+    "title_ja": "黒子のバスケ 未来へのキズナ",
+    "title_ko": "쿠로코의 농구 미래를 향한 인연",
+    "title_ko_kind": "translated",
+    "release_jp": "2015-03-26",
+    "release_precision": "day",
+    "publisher": "バンダイナムコゲームス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2015-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2015-0019",
+    "platform_id": "3ds",
+    "title_ja": "シアトリズム ドラゴンクエスト",
+    "title_ko": "시아트리듬 드래곤 퀘스트",
+    "title_ko_kind": "translated",
+    "release_jp": "2015-03-26",
+    "release_precision": "day",
+    "publisher": "スクウェア・エニックス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2015-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2015-0020",
+    "platform_id": "3ds",
+    "title_ja": "梨汁ブシャー!! ふなっしー VS DRAGONS",
+    "title_ko": "배즙 분사!! 후낫시 VS 드래곤즈",
+    "title_ko_kind": "translated",
+    "release_jp": "2015-03-26",
+    "release_precision": "day",
+    "publisher": "ロケットカンパニー",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2015-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2015-0021",
+    "platform_id": "3ds",
+    "title_ja": "テラフォーマーズ 紅き惑星の激闘",
+    "title_ko": "테라포마스 붉은 행성의 격투",
+    "title_ko_kind": "translated",
+    "release_jp": "2015-04-02",
+    "release_precision": "day",
+    "publisher": "フリュー",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2015-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2015-0022",
+    "platform_id": "3ds",
+    "title_ja": "レゴ バットマン3 ザ・ゲーム ゴッサムから宇宙へ",
+    "title_ko": "레고 배트맨 3 더 게임 고담에서 우주로",
+    "title_ko_kind": "translated",
+    "release_jp": "2015-04-02",
+    "release_precision": "day",
+    "publisher": "ワーナー エンターテイメント ジャパン",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2015-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2015-0023",
+    "platform_id": "3ds",
+    "title_ja": "ロデア・ザ・スカイソルジャー",
+    "title_ko": "로데아 더 스카이 솔저",
+    "title_ko_kind": "translated",
+    "release_jp": "2015-04-02",
+    "release_precision": "day",
+    "publisher": "角川ゲームス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2015-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2015-0024",
+    "platform_id": "3ds",
+    "title_ja": "雷子",
+    "title_ko": "뇌자",
+    "title_ko_kind": "translated",
+    "release_jp": "2015-04-09",
+    "release_precision": "day",
+    "publisher": "クロン",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2015-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2015-0025",
+    "platform_id": "3ds",
+    "title_ja": "GIRLS MODE 3 キラキラ☆コーデ",
+    "title_ko": "걸즈 모드 3 반짝반짝☆코디",
+    "title_ko_kind": "translated",
+    "release_jp": "2015-04-16",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "japan_released": true,
+    "nintendo_published": true,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2015-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2015-0026",
+    "platform_id": "3ds",
+    "title_ja": "フューチャーカード バディファイト 友情の爆熱ファイト!",
+    "title_ko": "퓨처 카드 버디파이트 우정의 폭열 파이트!",
+    "title_ko_kind": "translated",
+    "release_jp": "2015-04-16",
+    "release_precision": "day",
+    "publisher": "フリュー",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2015-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2015-0027",
+    "platform_id": "3ds",
+    "title_ja": "ブレイブリーセカンド エンドレイヤー",
+    "title_ko": "브레이블리 세컨드 엔드 레이어",
+    "title_ko_kind": "translated",
+    "release_jp": "2015-04-23",
+    "release_precision": "day",
+    "publisher": "スクウェア・エニックス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2015-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2015-0028",
+    "platform_id": "3ds",
+    "title_ja": "見習い魔女とモコモコフレンズ",
+    "title_ko": "견습 마녀와 복슬복슬 프렌즈",
+    "title_ko_kind": "translated",
+    "release_jp": "2015-04-23",
+    "release_precision": "day",
+    "publisher": "日本コロムビア",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2015-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2015-0029",
+    "platform_id": "3ds",
+    "title_ja": "パズル&ドラゴンズ スーパーマリオブラザーズ エディション",
+    "title_ko": "퍼즐 앤 드래곤 슈퍼 마리오브라더스 에디션",
+    "title_ko_kind": "translated",
+    "release_jp": "2015-04-29",
+    "release_precision": "day",
+    "publisher": "ガンホー・オンライン・エンターテイメント",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2015-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2015-0030",
+    "platform_id": "3ds",
+    "title_ja": "梨汁アクション! ふなっしーの愉快なおはなっしー",
+    "title_ko": "배즙 액션! 후낫시의 유쾌한 이야기",
+    "title_ko_kind": "translated",
+    "release_jp": "2015-04-30",
+    "release_precision": "day",
+    "publisher": "サクセス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2015-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2015-0031",
+    "platform_id": "3ds",
+    "title_ja": "ぼくは航空管制官 エアポートヒーロー3D 羽田 ALL STARS",
+    "title_ko": "나는 항공관제관 에어포트 히어로 3D 하네다 올스타즈",
+    "title_ko_kind": "translated",
+    "release_jp": "2015-04-30",
+    "release_precision": "day",
+    "publisher": "ソニックパワード",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2015-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2015-0032",
+    "platform_id": "3ds",
+    "title_ja": "Code Name: S.T.E.A.M. リンカーンVSエイリアン",
+    "title_ko": "코드네임 S.T.E.A.M. 링컨 VS 에일리언",
+    "title_ko_kind": "translated",
+    "release_jp": "2015-05-14",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "japan_released": true,
+    "nintendo_published": true,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2015-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2015-0033",
+    "platform_id": "3ds",
+    "title_ja": "鉄道にっぽん!路線たび 近江鉄道編",
+    "title_ko": "일본 철도! 노선 여행 오미 철도편",
+    "title_ko_kind": "translated",
+    "release_jp": "2015-05-21",
+    "release_precision": "day",
+    "publisher": "ソニックパワード",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2015-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2015-0034",
+    "platform_id": "3ds",
+    "title_ja": "ダウンタウン熱血時代劇",
+    "title_ko": "다운타운 열혈 시대극",
+    "title_ko_kind": "translated",
+    "release_jp": "2015-05-28",
+    "release_precision": "day",
+    "publisher": "アークシステムワークス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2015-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2015-0035",
+    "platform_id": "3ds",
+    "title_ja": "トライブクルクル THE G@ME",
+    "title_ko": "트라이브 쿨 크루 더 게임",
+    "title_ko_kind": "translated",
+    "release_jp": "2015-05-28",
+    "release_precision": "day",
+    "publisher": "バンダイナムコエンターテインメント",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2015-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2015-0036",
+    "platform_id": "3ds",
+    "title_ja": "初音ミク Project mirai でらっくす",
+    "title_ko": "하츠네 미쿠 프로젝트 미라이 디럭스",
+    "title_ko_kind": "translated",
+    "release_jp": "2015-05-28",
+    "release_precision": "day",
+    "publisher": "セガゲームス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2015-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2015-0037",
+    "platform_id": "3ds",
+    "title_ja": "新・ロロナのアトリエ はじまりの物語 〜アーランドの錬金術士〜",
+    "title_ko": "신 로로나의 아틀리에 시작의 이야기 ~아란드의 연금술사~",
+    "title_ko_kind": "translated",
+    "release_jp": "2015-06-04",
+    "release_precision": "day",
+    "publisher": "コーエーテクモゲームス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2015-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2015-0038",
+    "platform_id": "3ds",
+    "title_ja": "STELLA GLOW",
+    "title_ko": "스텔라 글로우",
+    "title_ko_kind": "translated",
+    "release_jp": "2015-06-04",
+    "release_precision": "day",
+    "publisher": "セガゲームス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2015-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2015-0039",
+    "platform_id": "3ds",
+    "title_ja": "ドラゴンボールZ 超究極武闘伝",
+    "title_ko": "드래곤볼 Z 초궁극무투전",
+    "title_ko_kind": "translated",
+    "release_jp": "2015-06-11",
+    "release_precision": "day",
+    "publisher": "バンダイナムコエンターテインメント",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2015-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2015-0040",
+    "platform_id": "3ds",
+    "title_ja": "リズム天国 ザ・ベスト+",
+    "title_ko": "리듬 세상 더 베스트 플러스",
+    "title_ko_kind": "translated",
+    "release_jp": "2015-06-11",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "japan_released": true,
+    "nintendo_published": true,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2015-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2015-0041",
+    "platform_id": "3ds",
+    "title_ja": "ポポロクロイス牧場物語",
+    "title_ko": "포포로크로이스 목장이야기",
+    "title_ko_kind": "translated",
+    "release_jp": "2015-06-18",
+    "release_precision": "day",
+    "publisher": "マーベラス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2015-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2015-0042",
+    "platform_id": "3ds",
+    "title_ja": "怪盗ジョーカー 時を超える怪盗と失われた宝石",
+    "title_ko": "괴도 조커 시간을 넘는 괴도와 잃어버린 보석",
+    "title_ko_kind": "translated",
+    "release_jp": "2015-06-25",
+    "release_precision": "day",
+    "publisher": "バンダイナムコエンターテインメント",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2015-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2015-0043",
+    "platform_id": "3ds",
+    "title_ja": "ファイアーエムブレムif 白夜王国",
+    "title_ko": "파이어 엠블렘 if 백야왕국",
+    "title_ko_kind": "translated",
+    "release_jp": "2015-06-25",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "japan_released": true,
+    "nintendo_published": true,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2015-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2015-0044",
+    "platform_id": "3ds",
+    "title_ja": "ファイアーエムブレムif 暗夜王国",
+    "title_ko": "파이어 엠블렘 if 암야왕국",
+    "title_ko_kind": "translated",
+    "release_jp": "2015-06-25",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "japan_released": true,
+    "nintendo_published": true,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2015-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2015-0045",
+    "platform_id": "3ds",
+    "title_ja": "大逆転裁判 -成歩堂龍ノ介の冒險-",
+    "title_ko": "대역전재판 -나루호도 류노스케의 모험-",
+    "title_ko_kind": "translated",
+    "release_jp": "2015-07-09",
+    "release_precision": "day",
+    "publisher": "カプコン",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2015-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2015-0046",
+    "platform_id": "3ds",
+    "title_ja": "超・逃走中 あつまれ!最強の逃走者たち",
+    "title_ko": "초 도주 중 모여라! 최강의 도주자들",
+    "title_ko_kind": "translated",
+    "release_jp": "2015-07-09",
+    "release_precision": "day",
+    "publisher": "バンダイナムコエンターテインメント",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2015-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2015-0047",
+    "platform_id": "3ds",
+    "title_ja": "脱出アドベンチャー 絶望要塞",
+    "title_ko": "탈출 어드벤처 절망요새",
+    "title_ko_kind": "translated",
+    "release_jp": "2015-07-16",
+    "release_precision": "day",
+    "publisher": "ロケットカンパニー",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2015-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2015-0048",
+    "platform_id": "3ds",
+    "title_ja": "ハローキティとサンリオキャラクターズ ワールドロックツアー",
+    "title_ko": "헬로키티와 산리오 캐릭터즈 월드 록 투어",
+    "title_ko_kind": "translated",
+    "release_jp": "2015-07-16",
+    "release_precision": "day",
+    "publisher": "バーグサラ・ライトウェイト",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2015-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2015-0049",
+    "platform_id": "3ds",
+    "title_ja": "ほっぺちゃん ぷにっとしぼって大冒険!",
+    "title_ko": "홋페짱 말랑하게 짜서 대모험!",
+    "title_ko_kind": "translated",
+    "release_jp": "2015-07-23",
+    "release_precision": "day",
+    "publisher": "日本コロムビア",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2015-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2015-0050",
+    "platform_id": "3ds",
+    "title_ja": "ラングリッサー リインカーネーション -転生-",
+    "title_ko": "랑그릿사 리인카네이션 -전생-",
+    "title_ko_kind": "translated",
+    "release_jp": "2015-07-23",
+    "release_precision": "day",
+    "publisher": "エクストリーム",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2015-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2015-0051",
+    "platform_id": "3ds",
+    "title_ja": "遊んで将棋が強くなる! 銀星将棋DX",
+    "title_ko": "놀면서 쇼기 실력을 키우자! 은성 쇼기 DX",
+    "title_ko_kind": "translated",
+    "release_jp": "2015-07-30",
+    "release_precision": "day",
+    "publisher": "シルバースタージャパン",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2015-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2015-0052",
+    "platform_id": "3ds",
+    "title_ja": "コープスパーティー ブラッドカバー リピーテッドフィアー",
+    "title_ko": "콥스 파티 블러드 커버 리피티드 피어",
+    "title_ko_kind": "translated",
+    "release_jp": "2015-07-30",
+    "release_precision": "day",
+    "publisher": "MAGES.",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2015-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2015-0053",
+    "platform_id": "3ds",
+    "title_ja": "Go!プリンセスプリキュア シュガー王国と6人のプリンセス!",
+    "title_ko": "Go! 프린세스 프리큐어 슈가 왕국과 6명의 공주!",
+    "title_ko_kind": "translated",
+    "release_jp": "2015-07-30",
+    "release_precision": "day",
+    "publisher": "バンダイナムコエンターテインメント",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2015-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2015-0054",
+    "platform_id": "3ds",
+    "title_ja": "わんニャンどうぶつ病院 ステキな獣医さんになろう!",
+    "title_ko": "멍냥 동물병원 멋진 수의사가 되자!",
+    "title_ko_kind": "translated",
+    "release_jp": "2015-07-30",
+    "release_precision": "day",
+    "publisher": "日本コロムビア",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2015-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2015-0055",
+    "platform_id": "3ds",
+    "title_ja": "三國志2",
+    "title_ko": "삼국지 2",
+    "title_ko_kind": "translated",
+    "release_jp": "2015-08-06",
+    "release_precision": "day",
+    "publisher": "コーエーテクモゲームス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2015-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2015-0056",
+    "platform_id": "3ds",
+    "title_ja": "信長の野望2",
+    "title_ko": "노부나가의 야망 2",
+    "title_ko_kind": "translated",
+    "release_jp": "2015-08-06",
+    "release_precision": "day",
+    "publisher": "コーエーテクモゲームス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2015-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2015-0057",
+    "platform_id": "3ds",
+    "title_ja": "ぼんぼんりぼん ときめきコーデ♥キラキラダンス",
+    "title_ko": "본본리본 설렘 코디♥반짝반짝 댄스",
+    "title_ko_kind": "translated",
+    "release_jp": "2015-08-06",
+    "release_precision": "day",
+    "publisher": "ロケットカンパニー",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2015-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2015-0058",
+    "platform_id": "3ds",
+    "title_ja": "アトリエ デコ ラ ドール コレクション",
+    "title_ko": "아틀리에 데코 라 돌 컬렉션",
+    "title_ko_kind": "translated",
+    "release_jp": "2015-08-13",
+    "release_precision": "day",
+    "publisher": "スターフィッシュ・エスディ",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2015-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2015-0059",
+    "platform_id": "3ds",
+    "title_ja": "スーパーロボット大戦BX",
+    "title_ko": "슈퍼로봇대전 BX",
+    "title_ko_kind": "translated",
+    "release_jp": "2015-08-20",
+    "release_precision": "day",
+    "publisher": "バンダイナムコエンターテインメント",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2015-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2015-0060",
+    "platform_id": "3ds",
+    "title_ja": "鉄道にっぽん!路線たび ゆいレール編",
+    "title_ko": "일본 철도! 노선 여행 유이레일편",
+    "title_ko_kind": "translated",
+    "release_jp": "2015-08-27",
+    "release_precision": "day",
+    "publisher": "ソニックパワード",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2015-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2015-0061",
+    "platform_id": "3ds",
+    "title_ja": "ドラゴンクエストVIII 空と海と大地と呪われし姫君",
+    "title_ko": "드래곤 퀘스트 VIII 하늘과 바다와 대지와 저주받은 공주",
+    "title_ko_kind": "translated",
+    "release_jp": "2015-08-27",
+    "release_precision": "day",
+    "publisher": "スクウェア・エニックス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2015-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2015-0062",
+    "platform_id": "3ds",
+    "title_ja": "ファミコンリミックス ベストチョイス",
+    "title_ko": "패미컴 리믹스 베스트 초이스",
+    "title_ko_kind": "translated",
+    "release_jp": "2015-08-27",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "japan_released": true,
+    "nintendo_published": true,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2015-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2015-0063",
+    "platform_id": "3ds",
+    "title_ja": "レゴ ニンジャゴー ローニンの影",
+    "title_ko": "레고 닌자고 로닌의 그림자",
+    "title_ko_kind": "translated",
+    "release_jp": "2015-09-03",
+    "release_precision": "day",
+    "publisher": "ワーナー エンターテイメント ジャパン",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2015-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2015-0064",
+    "platform_id": "3ds",
+    "title_ja": "モンハン日記 ぽかぽかアイルー村DX",
+    "title_ko": "몬헌 일기 따끈따끈 아이루 마을 DX",
+    "title_ko_kind": "translated",
+    "release_jp": "2015-09-10",
+    "release_precision": "day",
+    "publisher": "カプコン",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2015-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2015-0065",
+    "platform_id": "3ds",
+    "title_ja": "ポケモン超不思議のダンジョン",
+    "title_ko": "포켓몬 초 불가사의 던전",
+    "title_ko_kind": "translated",
+    "release_jp": "2015-09-17",
+    "release_precision": "day",
+    "publisher": "ポケモン",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2015-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2015-0066",
+    "platform_id": "3ds",
+    "title_ja": "カタチ新発見! 立体ピクロス2",
+    "title_ko": "모양의 새로운 발견! 입체 피크로스 2",
+    "title_ko_kind": "translated",
+    "release_jp": "2015-10-01",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "japan_released": true,
+    "nintendo_published": true,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2015-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2015-0067",
+    "platform_id": "3ds",
+    "title_ja": "なげなわアクション!ぐるぐる!ちびロボ!",
+    "title_ko": "올가미 액션! 빙글빙글! 치비로보!",
+    "title_ko_kind": "translated",
+    "release_jp": "2015-10-08",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "japan_released": true,
+    "nintendo_published": true,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2015-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2015-0068",
+    "platform_id": "3ds",
+    "title_ja": "プロ野球 ファミスタ リターンズ",
+    "title_ko": "프로야구 패미스타 리턴즈",
+    "title_ko_kind": "translated",
+    "release_jp": "2015-10-08",
+    "release_precision": "day",
+    "publisher": "バンダイナムコエンターテインメント",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2015-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2015-0069",
+    "platform_id": "3ds",
+    "title_ja": "セブンスドラゴンIII code:VFD",
+    "title_ko": "세븐스 드래곤 III 코드 VFD",
+    "title_ko_kind": "translated",
+    "release_jp": "2015-10-15",
+    "release_precision": "day",
+    "publisher": "セガゲームス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2015-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2015-0070",
+    "platform_id": "3ds",
+    "title_ja": "プリパラ めざせ!アイドル☆グランプリNo.1!",
+    "title_ko": "프리파라 목표는! 아이돌☆그랑프리 No.1!",
+    "title_ko_kind": "translated",
+    "release_jp": "2015-10-22",
+    "release_precision": "day",
+    "publisher": "タカラトミーアーツ",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2015-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2015-0071",
+    "platform_id": "3ds",
+    "title_ja": "鉄道にっぽん!路線たび 上毛電気鉄道編",
+    "title_ko": "일본 철도! 노선 여행 조모 전기철도편",
+    "title_ko_kind": "translated",
+    "release_jp": "2015-11-05",
+    "release_precision": "day",
+    "publisher": "ソニックパワード",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2015-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2015-0072",
+    "platform_id": "3ds",
+    "title_ja": "レゴ ジュラシック・ワールド",
+    "title_ko": "레고 쥬라기 월드",
+    "title_ko_kind": "translated",
+    "release_jp": "2015-11-05",
+    "release_precision": "day",
+    "publisher": "ワーナー エンターテイメント ジャパン",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2015-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2015-0073",
+    "platform_id": "3ds",
+    "title_ja": "ディズニー マジックキャッスル マイ･ハッピー･ライフ2",
+    "title_ko": "디즈니 매직 캐슬 마이 해피 라이프 2",
+    "title_ko_kind": "translated",
+    "release_jp": "2015-11-05",
+    "release_precision": "day",
+    "publisher": "バンダイナムコエンターテインメント",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2015-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2015-0074",
+    "platform_id": "3ds",
+    "title_ja": "かいておぼえる ドラがな",
+    "title_ko": "쓰면서 배우는 도라가나",
+    "title_ko_kind": "translated",
+    "release_jp": "2015-11-12",
+    "release_precision": "day",
+    "publisher": "小学館",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2015-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2015-0075",
+    "platform_id": "3ds",
+    "title_ja": "PROJECT X ZONE 2:BRAVE NEW WORLD",
+    "title_ko": "프로젝트 크로스 존 2 브레이브 뉴 월드",
+    "title_ko_kind": "translated",
+    "release_jp": "2015-11-12",
+    "release_precision": "day",
+    "publisher": "バンダイナムコエンターテインメント",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2015-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2015-0076",
+    "platform_id": "3ds",
+    "title_ja": "シャンティ -海賊の呪い-",
+    "title_ko": "샨테 -해적의 저주-",
+    "title_ko_kind": "translated",
+    "release_jp": "2015-11-19",
+    "release_precision": "day",
+    "publisher": "インターグロー",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2015-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2015-0077",
+    "platform_id": "3ds",
+    "title_ja": "すみっコぐらし おみせはじめるんです",
+    "title_ko": "스밋코구라시 가게를 시작해요",
+    "title_ko_kind": "translated",
+    "release_jp": "2015-11-19",
+    "release_precision": "day",
+    "publisher": "日本コロムビア",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2015-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2015-0078",
+    "platform_id": "3ds",
+    "title_ja": "ドリームガール プルミエ",
+    "title_ko": "드림 걸 프리미에",
+    "title_ko_kind": "translated",
+    "release_jp": "2015-11-19",
+    "release_precision": "day",
+    "publisher": "アルケミスト",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2015-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2015-0079",
+    "platform_id": "3ds",
+    "title_ja": "みんなのポケモンスクランブル",
+    "title_ko": "모두의 포켓몬 스크램블",
+    "title_ko_kind": "translated",
+    "release_jp": "2015-11-19",
+    "release_precision": "day",
+    "publisher": "ポケモン",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2015-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2015-0080",
+    "platform_id": "3ds",
+    "title_ja": "アイカツ! My No.1 Stage!",
+    "title_ko": "아이카츠! 마이 No.1 스테이지!",
+    "title_ko_kind": "translated",
+    "release_jp": "2015-11-26",
+    "release_precision": "day",
+    "publisher": "バンダイナムコエンターテインメント",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2015-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2015-0081",
+    "platform_id": "3ds",
+    "title_ja": "創作アリスと王子さま!",
+    "title_ko": "창작 앨리스와 왕자님!",
+    "title_ko_kind": "translated",
+    "release_jp": "2015-11-26",
+    "release_precision": "day",
+    "publisher": "ハピネット",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2015-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2015-0082",
+    "platform_id": "3ds",
+    "title_ja": "ちゃおイラストクラブ",
+    "title_ko": "챠오 일러스트 클럽",
+    "title_ko_kind": "translated",
+    "release_jp": "2015-11-26",
+    "release_precision": "day",
+    "publisher": "ハピネット",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2015-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2015-0083",
+    "platform_id": "3ds",
+    "title_ja": "アナと雪の女王 オラフの贈りもの",
+    "title_ko": "겨울왕국 올라프의 선물",
+    "title_ko_kind": "translated",
+    "release_jp": "2015-12-03",
+    "release_precision": "day",
+    "publisher": "バーグサラ・ライトウェイト",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2015-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2015-0084",
+    "platform_id": "3ds",
+    "title_ja": "ぐでたま 半熟でたのむわー",
+    "title_ko": "구데타마 반숙으로 부탁해",
+    "title_ko_kind": "translated",
+    "release_jp": "2015-12-03",
+    "release_precision": "day",
+    "publisher": "ロケットカンパニー",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2015-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2015-0085",
+    "platform_id": "3ds",
+    "title_ja": "ニコ☆プチ ガールズランウェイ",
+    "title_ko": "니코☆푸치 걸즈 런웨이",
+    "title_ko_kind": "translated",
+    "release_jp": "2015-12-10",
+    "release_precision": "day",
+    "publisher": "ハピネット",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2015-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2015-0086",
+    "platform_id": "3ds",
+    "title_ja": "ベイマックス ヒーローズバトル",
+    "title_ko": "베이맥스 히어로즈 배틀",
+    "title_ko_kind": "translated",
+    "release_jp": "2015-12-10",
+    "release_precision": "day",
+    "publisher": "バーグサラ・ライトウェイト",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2015-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2015-0087",
+    "platform_id": "3ds",
+    "title_ja": "マイメロディ 願いがかなう不思議な箱",
+    "title_ko": "마이멜로디 소원을 이루는 신비한 상자",
+    "title_ko_kind": "translated",
+    "release_jp": "2015-12-10",
+    "release_precision": "day",
+    "publisher": "日本コロムビア",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2015-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2015-0088",
+    "platform_id": "3ds",
+    "title_ja": "食戟のソーマ 友情と絆の一皿",
+    "title_ko": "식극의 소마 우정과 유대의 한 접시",
+    "title_ko_kind": "translated",
+    "release_jp": "2015-12-17",
+    "release_precision": "day",
+    "publisher": "フリュー",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2015-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2015-0089",
+    "platform_id": "3ds",
+    "title_ja": "ダウンタウンのガキの使いやあらへんで!! 絶対に捕まってはいけないガースー黒光りランド",
+    "title_ko": "다운타운의 가키노츠카이!! 절대로 붙잡히면 안 되는 가스 흑광 랜드",
+    "title_ko_kind": "translated",
+    "release_jp": "2015-12-17",
+    "release_precision": "day",
+    "publisher": "アルケミスト",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2015-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2015-0090",
+    "platform_id": "3ds",
+    "title_ja": "ぼくは航空管制官 エアポートヒーロー3D 関空 ALL STARS",
+    "title_ko": "나는 항공관제관 에어포트 히어로 3D 간사이 공항 올스타즈",
+    "title_ko_kind": "translated",
+    "release_jp": "2015-12-17",
+    "release_precision": "day",
+    "publisher": "ソニックパワード",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2015-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2015-0091",
+    "platform_id": "3ds",
+    "title_ja": "モンスターストライク",
+    "title_ko": "몬스터 스트라이크",
+    "title_ko_kind": "translated",
+    "release_jp": "2015-12-17",
+    "release_precision": "day",
+    "publisher": "ミクシィ",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2015-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2015-0092",
+    "platform_id": "3ds",
+    "title_ja": "セガ3D復刻アーカイブス2",
+    "title_ko": "세가 3D 복각 아카이브스 2",
+    "title_ko_kind": "translated",
+    "release_jp": "2015-12-23",
+    "release_precision": "day",
+    "publisher": "セガゲームス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2015-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2015-0093",
+    "platform_id": "3ds",
+    "title_ja": "メダロット9 カブトVer.",
+    "title_ko": "메다로트 9 장수풍뎅이 버전",
+    "title_ko_kind": "translated",
+    "release_jp": "2015-12-24",
+    "release_precision": "day",
+    "publisher": "ロケットカンパニー",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2015-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2015-0094",
+    "platform_id": "3ds",
+    "title_ja": "メダロット9 クワガタVer.",
+    "title_ko": "메다로트 9 사슴벌레 버전",
+    "title_ko_kind": "translated",
+    "release_jp": "2015-12-24",
+    "release_precision": "day",
+    "publisher": "ロケットカンパニー",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2015-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  }
+]
