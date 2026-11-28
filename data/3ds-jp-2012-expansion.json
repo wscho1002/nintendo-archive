@@ -1,0 +1,1474 @@
+[
+  {
+    "catalog_key": "3ds-jp-2012-0001",
+    "platform_id": "3ds",
+    "title_ja": "エースコンバット3D クロスランブル",
+    "title_ko": "에이스 컴뱃 3D 크로스 럼블",
+    "title_ko_kind": "translated",
+    "release_jp": "2012-01-12",
+    "release_precision": "day",
+    "publisher": "バンダイナムコゲームス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-software-catalog-summary-released-in-2012/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2012-0002",
+    "platform_id": "3ds",
+    "title_ja": "タンタンの冒険 ★ユニコーン号の秘密★",
+    "title_ko": "땡땡의 모험 ★유니콘호의 비밀★",
+    "title_ko_kind": "translated",
+    "release_jp": "2012-01-12",
+    "release_precision": "day",
+    "publisher": "ユービーアイソフト",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-software-catalog-summary-released-in-2012/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2012-0003",
+    "platform_id": "3ds",
+    "title_ja": "心霊カメラ 〜憑いてる手帳〜",
+    "title_ko": "심령 카메라 ~빙의된 수첩~",
+    "title_ko_kind": "translated",
+    "release_jp": "2012-01-12",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "japan_released": true,
+    "nintendo_published": true,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-software-catalog-summary-released-in-2012/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2012-0004",
+    "platform_id": "3ds",
+    "title_ja": "ラビリンスの彼方",
+    "title_ko": "라비린스의 저편",
+    "title_ko_kind": "translated",
+    "release_jp": "2012-01-19",
+    "release_precision": "day",
+    "publisher": "コナミデジタルエンタテインメント",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-software-catalog-summary-released-in-2012/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2012-0005",
+    "platform_id": "3ds",
+    "title_ja": "ランナバウト3D ドライブ：インポッシブル",
+    "title_ko": "런어바웃 3D 드라이브 임파서블",
+    "title_ko_kind": "translated",
+    "release_jp": "2012-01-19",
+    "release_precision": "day",
+    "publisher": "ロケットカンパニー",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-software-catalog-summary-released-in-2012/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2012-0006",
+    "platform_id": "3ds",
+    "title_ja": "リズム怪盗R 皇帝ナポレオンの遺産",
+    "title_ko": "리듬 괴도 R 황제 나폴레옹의 유산",
+    "title_ko_kind": "translated",
+    "release_jp": "2012-01-19",
+    "release_precision": "day",
+    "publisher": "セガ",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-software-catalog-summary-released-in-2012/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2012-0007",
+    "platform_id": "3ds",
+    "title_ja": "ズーキーパー3D",
+    "title_ko": "주키퍼 3D",
+    "title_ko_kind": "translated",
+    "release_jp": "2012-01-26",
+    "release_precision": "day",
+    "publisher": "ロボット",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-software-catalog-summary-released-in-2012/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2012-0008",
+    "platform_id": "3ds",
+    "title_ja": "フィッシング3D",
+    "title_ko": "피싱 3D",
+    "title_ko_kind": "translated",
+    "release_jp": "2012-02-02",
+    "release_precision": "day",
+    "publisher": "ディースリー・パブリッシャー",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-software-catalog-summary-released-in-2012/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2012-0009",
+    "platform_id": "3ds",
+    "title_ja": "NEWラブプラス",
+    "title_ko": "뉴 러브플러스",
+    "title_ko_kind": "translated",
+    "release_jp": "2012-02-14",
+    "release_precision": "day",
+    "publisher": "コナミデジタルエンタテインメント",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-software-catalog-summary-released-in-2012/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2012-0010",
+    "platform_id": "3ds",
+    "title_ja": "極限脱出ADV 善人シボウデス",
+    "title_ko": "극한탈출 ADV 선인 사망입니다",
+    "title_ko_kind": "translated",
+    "release_jp": "2012-02-16",
+    "release_precision": "day",
+    "publisher": "チュンソフト",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-software-catalog-summary-released-in-2012/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2012-0011",
+    "platform_id": "3ds",
+    "title_ja": "シアトリズム ファイナルファンタジー",
+    "title_ko": "시아트리듬 파이널 판타지",
+    "title_ko_kind": "translated",
+    "release_jp": "2012-02-16",
+    "release_precision": "day",
+    "publisher": "スクウェア・エニックス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-software-catalog-summary-released-in-2012/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2012-0012",
+    "platform_id": "3ds",
+    "title_ja": "鉄拳 3D プライム エディション",
+    "title_ko": "철권 3D 프라임 에디션",
+    "title_ko_kind": "translated",
+    "release_jp": "2012-02-16",
+    "release_precision": "day",
+    "publisher": "バンダイナムコゲームス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-software-catalog-summary-released-in-2012/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2012-0013",
+    "platform_id": "3ds",
+    "title_ja": "ドラえもん のび太と奇跡の島 〜アニマルアドベンチャー〜",
+    "title_ko": "도라에몽 노비타와 기적의 섬 ~애니멀 어드벤처~",
+    "title_ko_kind": "translated",
+    "release_jp": "2012-03-01",
+    "release_precision": "day",
+    "publisher": "フリュー",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-software-catalog-summary-released-in-2012/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2012-0014",
+    "platform_id": "3ds",
+    "title_ja": "ガールズRPG シンデレライフ",
+    "title_ko": "걸즈 RPG 신데렐라이프",
+    "title_ko_kind": "translated",
+    "release_jp": "2012-03-08",
+    "release_precision": "day",
+    "publisher": "レベルファイブ",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-software-catalog-summary-released-in-2012/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2012-0015",
+    "platform_id": "3ds",
+    "title_ja": "初音ミク and Future Stars Project mirai",
+    "title_ko": "하츠네 미쿠 and Future Stars 프로젝트 미라이",
+    "title_ko_kind": "translated",
+    "release_jp": "2012-03-08",
+    "release_precision": "day",
+    "publisher": "セガ",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-software-catalog-summary-released-in-2012/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2012-0016",
+    "platform_id": "3ds",
+    "title_ja": "メタルギアソリッド スネークイーター 3D",
+    "title_ko": "메탈기어 솔리드 스네이크 이터 3D",
+    "title_ko_kind": "translated",
+    "release_jp": "2012-03-08",
+    "release_precision": "day",
+    "publisher": "コナミデジタルエンタテインメント",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-software-catalog-summary-released-in-2012/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2012-0017",
+    "platform_id": "3ds",
+    "title_ja": "女の子と密室にいたら○○しちゃうかもしれない。",
+    "title_ko": "여자아이와 밀실에 있으면 ○○해버릴지도 몰라.",
+    "title_ko_kind": "translated",
+    "release_jp": "2012-03-15",
+    "release_precision": "day",
+    "publisher": "ディースリー・パブリッシャー",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-software-catalog-summary-released-in-2012/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2012-0018",
+    "platform_id": "3ds",
+    "title_ja": "パックマンパーティ 3D",
+    "title_ko": "팩맨 파티 3D",
+    "title_ko_kind": "translated",
+    "release_jp": "2012-03-22",
+    "release_precision": "day",
+    "publisher": "バンダイナムコゲームス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-software-catalog-summary-released-in-2012/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2012-0019",
+    "platform_id": "3ds",
+    "title_ja": "姫ギャルパラダイス メチカワ! アゲ盛り↑センセーション!",
+    "title_ko": "히메갸루 파라다이스 초귀여워! 아게모리↑센세이션!",
+    "title_ko_kind": "translated",
+    "release_jp": "2012-03-22",
+    "release_precision": "day",
+    "publisher": "日本コロムビア",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-software-catalog-summary-released-in-2012/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2012-0020",
+    "platform_id": "3ds",
+    "title_ja": "TOEIC®テスト超速トレーニング",
+    "title_ko": "TOEIC 시험 초속 트레이닝",
+    "title_ko_kind": "translated",
+    "release_jp": "2012-04-05",
+    "release_precision": "day",
+    "publisher": "IEインスティテュート",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-software-catalog-summary-released-in-2012/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2012-0021",
+    "platform_id": "3ds",
+    "title_ja": "ポヨポヨ観察日記",
+    "title_ko": "포요포요 관찰일기",
+    "title_ko_kind": "translated",
+    "release_jp": "2012-04-05",
+    "release_precision": "day",
+    "publisher": "IEインスティテュート",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-software-catalog-summary-released-in-2012/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2012-0022",
+    "platform_id": "3ds",
+    "title_ja": "ニコリの数独3D 第二集 〜8つのパズルで1000問〜",
+    "title_ko": "니코리의 스도쿠 3D 제2집 ~8종류 퍼즐 1000문제~",
+    "title_ko_kind": "translated",
+    "release_jp": "2012-04-12",
+    "release_precision": "day",
+    "publisher": "ハムスター",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-software-catalog-summary-released-in-2012/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2012-0023",
+    "platform_id": "3ds",
+    "title_ja": "Earthpedia",
+    "title_ko": "어스피디아",
+    "title_ko_kind": "translated",
+    "release_jp": "2012-04-19",
+    "release_precision": "day",
+    "publisher": "学研",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-software-catalog-summary-released-in-2012/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2012-0024",
+    "platform_id": "3ds",
+    "title_ja": "ガールズファッション3D☆めざせ!トップスタイリスト",
+    "title_ko": "걸즈 패션 3D☆목표는! 톱 스타일리스트",
+    "title_ko_kind": "translated",
+    "release_jp": "2012-04-19",
+    "release_precision": "day",
+    "publisher": "ユービーアイソフト",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-software-catalog-summary-released-in-2012/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2012-0025",
+    "platform_id": "3ds",
+    "title_ja": "CODE OF PRINCESS",
+    "title_ko": "코드 오브 프린세스",
+    "title_ko_kind": "translated",
+    "release_jp": "2012-04-19",
+    "release_precision": "day",
+    "publisher": "アガツマ・エンタテインメント",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-software-catalog-summary-released-in-2012/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2012-0026",
+    "platform_id": "3ds",
+    "title_ja": "ちょ〜りっち!たまごっちのプチプチおみせっち",
+    "title_ko": "초 리치! 다마고치의 프치프치 가게",
+    "title_ko_kind": "translated",
+    "release_jp": "2012-04-19",
+    "release_precision": "day",
+    "publisher": "バンダイナムコゲームス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-software-catalog-summary-released-in-2012/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2012-0027",
+    "platform_id": "3ds",
+    "title_ja": "NANO ASSAULT",
+    "title_ko": "나노 어설트",
+    "title_ko_kind": "translated",
+    "release_jp": "2012-04-19",
+    "release_precision": "day",
+    "publisher": "サイバーフロント",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-software-catalog-summary-released-in-2012/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2012-0028",
+    "platform_id": "3ds",
+    "title_ja": "Shifting World 白と黒の迷宮",
+    "title_ko": "시프팅 월드 흰색과 검은색의 미궁",
+    "title_ko_kind": "translated",
+    "release_jp": "2012-04-26",
+    "release_precision": "day",
+    "publisher": "アークシステムワークス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-software-catalog-summary-released-in-2012/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2012-0029",
+    "platform_id": "3ds",
+    "title_ja": "真・三國無双 VS",
+    "title_ko": "진 삼국무쌍 VS",
+    "title_ko_kind": "translated",
+    "release_jp": "2012-04-26",
+    "release_precision": "day",
+    "publisher": "コーエーテクモゲームス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-software-catalog-summary-released-in-2012/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2012-0030",
+    "platform_id": "3ds",
+    "title_ja": "まめゴマ よいこ まるいこ げんきなこ!",
+    "title_ko": "마메고마 착한 아이 동그란 아이 씩씩한 아이!",
+    "title_ko_kind": "translated",
+    "release_jp": "2012-04-26",
+    "release_precision": "day",
+    "publisher": "日本コロムビア",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-software-catalog-summary-released-in-2012/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2012-0031",
+    "platform_id": "3ds",
+    "title_ja": "パチパラ3D 大海物語2 〜パチプロ風雲録・花 希望と裏切りの学園生活〜",
+    "title_ko": "파치파라 3D 큰 바다 이야기 2 ~파치프로 풍운록 꽃 희망과 배신의 학원생활~",
+    "title_ko_kind": "translated",
+    "release_jp": "2012-05-17",
+    "release_precision": "day",
+    "publisher": "アイレムソフトウェアエンジニアリング",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-software-catalog-summary-released-in-2012/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2012-0032",
+    "platform_id": "3ds",
+    "title_ja": "G1グランプリ",
+    "title_ko": "G1 그랑프리",
+    "title_ko_kind": "translated",
+    "release_jp": "2012-05-24",
+    "release_precision": "day",
+    "publisher": "元気",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-software-catalog-summary-released-in-2012/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2012-0033",
+    "platform_id": "3ds",
+    "title_ja": "ハッピー☆アニマル牧場",
+    "title_ko": "해피☆애니멀 목장",
+    "title_ko_kind": "translated",
+    "release_jp": "2012-05-24",
+    "release_precision": "day",
+    "publisher": "ユービーアイソフト",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-software-catalog-summary-released-in-2012/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2012-0034",
+    "platform_id": "3ds",
+    "title_ja": "ぼくは航空管制官 エアポートヒーロー3D 羽田 with JAL",
+    "title_ko": "나는 항공관제관 에어포트 히어로 3D 하네다 with JAL",
+    "title_ko_kind": "translated",
+    "release_jp": "2012-05-24",
+    "release_precision": "day",
+    "publisher": "ソニックパワード",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-software-catalog-summary-released-in-2012/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2012-0035",
+    "platform_id": "3ds",
+    "title_ja": "みんなの縁日",
+    "title_ko": "모두의 축제",
+    "title_ko_kind": "translated",
+    "release_jp": "2012-05-24",
+    "release_precision": "day",
+    "publisher": "バンダイナムコゲームス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-software-catalog-summary-released-in-2012/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2012-0036",
+    "platform_id": "3ds",
+    "title_ja": "GUILD1",
+    "title_ko": "길드 1",
+    "title_ko_kind": "translated",
+    "release_jp": "2012-05-31",
+    "release_precision": "day",
+    "publisher": "レベルファイブ",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-software-catalog-summary-released-in-2012/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2012-0037",
+    "platform_id": "3ds",
+    "title_ja": "ドラゴンクエストモンスターズ テリーのワンダーランド3D",
+    "title_ko": "드래곤 퀘스트 몬스터즈 테리의 원더랜드 3D",
+    "title_ko_kind": "translated",
+    "release_jp": "2012-05-31",
+    "release_precision": "day",
+    "publisher": "スクウェア・エニックス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-software-catalog-summary-released-in-2012/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2012-0038",
+    "platform_id": "3ds",
+    "title_ja": "ゴン バクバクバクバクアドベンチャー",
+    "title_ko": "곤 와구와구 어드벤처",
+    "title_ko_kind": "translated",
+    "release_jp": "2012-06-14",
+    "release_precision": "day",
+    "publisher": "バンダイナムコゲームス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-software-catalog-summary-released-in-2012/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2012-0039",
+    "platform_id": "3ds",
+    "title_ja": "ヘビーファイア ザ チョーズン フュー",
+    "title_ko": "헤비 파이어 더 초즌 퓨",
+    "title_ko_kind": "translated",
+    "release_jp": "2012-06-14",
+    "release_precision": "day",
+    "publisher": "ハムスター",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-software-catalog-summary-released-in-2012/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2012-0040",
+    "platform_id": "3ds",
+    "title_ja": "ハローキティとせかいりょこう!いろんなくにへおでかけしましょ!",
+    "title_ko": "헬로키티와 세계 여행! 여러 나라로 놀러 가자!",
+    "title_ko_kind": "translated",
+    "release_jp": "2012-06-21",
+    "release_precision": "day",
+    "publisher": "コンパイルハート",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-software-catalog-summary-released-in-2012/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2012-0041",
+    "platform_id": "3ds",
+    "title_ja": "探偵 神宮寺三郎 復讐の輪舞",
+    "title_ko": "탐정 진구지 사부로 복수의 윤무",
+    "title_ko_kind": "translated",
+    "release_jp": "2012-06-28",
+    "release_precision": "day",
+    "publisher": "アークシステムワークス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-software-catalog-summary-released-in-2012/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2012-0042",
+    "platform_id": "3ds",
+    "title_ja": "ダンボール戦機 爆ブースト",
+    "title_ko": "골판지 전기 폭 부스트",
+    "title_ko_kind": "translated",
+    "release_jp": "2012-07-05",
+    "release_precision": "day",
+    "publisher": "レベルファイブ",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-software-catalog-summary-released-in-2012/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2012-0043",
+    "platform_id": "3ds",
+    "title_ja": "逃走中 史上最強のハンターたちからにげきれ!",
+    "title_ko": "도주 중 사상 최강의 헌터들에게서 도망쳐라!",
+    "title_ko_kind": "translated",
+    "release_jp": "2012-07-05",
+    "release_precision": "day",
+    "publisher": "バンダイナムコゲームス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-software-catalog-summary-released-in-2012/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2012-0044",
+    "platform_id": "3ds",
+    "title_ja": "太鼓の達人 ちびドラゴンと不思議なオーブ",
+    "title_ko": "태고의 달인 꼬마 드래곤과 신비한 오브",
+    "title_ko_kind": "translated",
+    "release_jp": "2012-07-12",
+    "release_precision": "day",
+    "publisher": "バンダイナムコゲームス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-software-catalog-summary-released-in-2012/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2012-0045",
+    "platform_id": "3ds",
+    "title_ja": "ポケットサッカーリーグ カルチョビット",
+    "title_ko": "포켓 사커 리그 칼초비트",
+    "title_ko_kind": "translated",
+    "release_jp": "2012-07-12",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "japan_released": true,
+    "nintendo_published": true,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-software-catalog-summary-released-in-2012/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2012-0046",
+    "platform_id": "3ds",
+    "title_ja": "タイムトラベラーズ",
+    "title_ko": "타임 트래블러스",
+    "title_ko_kind": "translated",
+    "release_jp": "2012-07-12",
+    "release_precision": "day",
+    "publisher": "レベルファイブ",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-software-catalog-summary-released-in-2012/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2012-0047",
+    "platform_id": "3ds",
+    "title_ja": "ドラかず のび太のすうじ大冒険",
+    "title_ko": "도라카즈 노비타의 숫자 대모험",
+    "title_ko_kind": "translated",
+    "release_jp": "2012-07-19",
+    "release_precision": "day",
+    "publisher": "小学館",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-software-catalog-summary-released-in-2012/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2012-0048",
+    "platform_id": "3ds",
+    "title_ja": "ルーンファクトリー4",
+    "title_ko": "룬 팩토리 4",
+    "title_ko_kind": "translated",
+    "release_jp": "2012-07-19",
+    "release_precision": "day",
+    "publisher": "マーベラスAQL",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-software-catalog-summary-released-in-2012/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2012-0049",
+    "platform_id": "3ds",
+    "title_ja": "レイマン オリジン",
+    "title_ko": "레이맨 오리진",
+    "title_ko_kind": "translated",
+    "release_jp": "2012-07-19",
+    "release_precision": "day",
+    "publisher": "ユービーアイソフト",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-software-catalog-summary-released-in-2012/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2012-0050",
+    "platform_id": "3ds",
+    "title_ja": "こびとづかん こびと観察セット",
+    "title_ko": "난쟁이 도감 난쟁이 관찰 세트",
+    "title_ko_kind": "translated",
+    "release_jp": "2012-07-26",
+    "release_precision": "day",
+    "publisher": "日本コロムビア",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-software-catalog-summary-released-in-2012/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2012-0051",
+    "platform_id": "3ds",
+    "title_ja": "洞窟物語3D",
+    "title_ko": "동굴 이야기 3D",
+    "title_ko_kind": "translated",
+    "release_jp": "2012-07-26",
+    "release_precision": "day",
+    "publisher": "日本一ソフトウェア",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-software-catalog-summary-released-in-2012/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2012-0052",
+    "platform_id": "3ds",
+    "title_ja": "スマイルプリキュア! レッツゴー! メルヘンワールド",
+    "title_ko": "스마일 프리큐어! 렛츠 고! 메르헨 월드",
+    "title_ko_kind": "translated",
+    "release_jp": "2012-08-02",
+    "release_precision": "day",
+    "publisher": "バンダイナムコゲームス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-software-catalog-summary-released-in-2012/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2012-0053",
+    "platform_id": "3ds",
+    "title_ja": "マダガスカル3",
+    "title_ko": "마다가스카 3",
+    "title_ko_kind": "translated",
+    "release_jp": "2012-08-02",
+    "release_precision": "day",
+    "publisher": "ディースリー・パブリッシャー",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-software-catalog-summary-released-in-2012/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2012-0054",
+    "platform_id": "3ds",
+    "title_ja": "わんニャンどうぶつ病院2",
+    "title_ko": "멍냥 동물병원 2",
+    "title_ko_kind": "translated",
+    "release_jp": "2012-08-02",
+    "release_precision": "day",
+    "publisher": "日本コロムビア",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-software-catalog-summary-released-in-2012/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2012-0055",
+    "platform_id": "3ds",
+    "title_ja": "ぼくは航空管制官 エアポートヒーロー3D ホノルル",
+    "title_ko": "나는 항공관제관 에어포트 히어로 3D 호놀룰루",
+    "title_ko_kind": "translated",
+    "release_jp": "2012-08-23",
+    "release_precision": "day",
+    "publisher": "ソニックパワード",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-software-catalog-summary-released-in-2012/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2012-0056",
+    "platform_id": "3ds",
+    "title_ja": "閃乱カグラ Burst -紅蓮の少女達-",
+    "title_ko": "섬란 카구라 버스트 -홍련의 소녀들-",
+    "title_ko_kind": "translated",
+    "release_jp": "2012-08-30",
+    "release_precision": "day",
+    "publisher": "マーベラスAQL",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-software-catalog-summary-released-in-2012/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2012-0057",
+    "platform_id": "3ds",
+    "title_ja": "パチパラ3D 大海物語2 With アグネス・ラム 〜パチプロ風雲録・花 消されたライセンス〜",
+    "title_ko": "파치파라 3D 큰 바다 이야기 2 with 아그네스 럼 ~파치프로 풍운록 꽃 사라진 라이선스~",
+    "title_ko_kind": "translated",
+    "release_jp": "2012-09-06",
+    "release_precision": "day",
+    "publisher": "アイレムソフトウェアエンジニアリング",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-software-catalog-summary-released-in-2012/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2012-0058",
+    "platform_id": "3ds",
+    "title_ja": "ロストヒーローズ",
+    "title_ko": "로스트 히어로즈",
+    "title_ko_kind": "translated",
+    "release_jp": "2012-09-06",
+    "release_precision": "day",
+    "publisher": "バンダイナムコゲームス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-software-catalog-summary-released-in-2012/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2012-0059",
+    "platform_id": "3ds",
+    "title_ja": "戦国無双 Chronicle 2nd",
+    "title_ko": "전국무쌍 크로니클 2nd",
+    "title_ko_kind": "translated",
+    "release_jp": "2012-09-13",
+    "release_precision": "day",
+    "publisher": "コーエーテクモゲームス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-software-catalog-summary-released-in-2012/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2012-0060",
+    "platform_id": "3ds",
+    "title_ja": "メダロット7 カブトVer.",
+    "title_ko": "메다로트 7 장수풍뎅이 버전",
+    "title_ko_kind": "translated",
+    "release_jp": "2012-09-13",
+    "release_precision": "day",
+    "publisher": "ロケットカンパニー",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-software-catalog-summary-released-in-2012/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2012-0061",
+    "platform_id": "3ds",
+    "title_ja": "メダロット7 クワガタVer.",
+    "title_ko": "메다로트 7 사슴벌레 버전",
+    "title_ko_kind": "translated",
+    "release_jp": "2012-09-13",
+    "release_precision": "day",
+    "publisher": "ロケットカンパニー",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-software-catalog-summary-released-in-2012/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2012-0062",
+    "platform_id": "3ds",
+    "title_ja": "ちび☆デビ!",
+    "title_ko": "치비☆데비!",
+    "title_ko_kind": "translated",
+    "release_jp": "2012-09-27",
+    "release_precision": "day",
+    "publisher": "アルケミスト",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-software-catalog-summary-released-in-2012/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2012-0063",
+    "platform_id": "3ds",
+    "title_ja": "哭牙 KOKUGA",
+    "title_ko": "코쿠가",
+    "title_ko_kind": "translated",
+    "release_jp": "2012-09-27",
+    "release_precision": "day",
+    "publisher": "グレフ",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-software-catalog-summary-released-in-2012/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2012-0064",
+    "platform_id": "3ds",
+    "title_ja": "わがままファッション GIRLS MODE よくばり宣言!",
+    "title_ko": "나만의 패션 걸즈 모드 욕심쟁이 선언!",
+    "title_ko_kind": "translated",
+    "release_jp": "2012-09-27",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "japan_released": true,
+    "nintendo_published": true,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-software-catalog-summary-released-in-2012/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2012-0065",
+    "platform_id": "3ds",
+    "title_ja": "ハローキティといっしょ! ブロッククラッシュZ",
+    "title_ko": "헬로키티와 함께! 블록 크래시 Z",
+    "title_ko_kind": "translated",
+    "release_jp": "2012-10-11",
+    "release_precision": "day",
+    "publisher": "ドラス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-software-catalog-summary-released-in-2012/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2012-0066",
+    "platform_id": "3ds",
+    "title_ja": "ブレイブリーデフォルト フライングフェアリー",
+    "title_ko": "브레이블리 디폴트 플라잉 페어리",
+    "title_ko_kind": "translated",
+    "release_jp": "2012-10-11",
+    "release_precision": "day",
+    "publisher": "スクウェア・エニックス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-software-catalog-summary-released-in-2012/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2012-0067",
+    "platform_id": "3ds",
+    "title_ja": "PROJECT X ZONE",
+    "title_ko": "프로젝트 크로스 존",
+    "title_ko_kind": "translated",
+    "release_jp": "2012-10-11",
+    "release_precision": "day",
+    "publisher": "バンダイナムコゲームス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-software-catalog-summary-released-in-2012/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2012-0068",
+    "platform_id": "3ds",
+    "title_ja": "AKB48+Me",
+    "title_ko": "AKB48 플러스 미",
+    "title_ko_kind": "translated",
+    "release_jp": "2012-10-25",
+    "release_precision": "day",
+    "publisher": "角川ゲームス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-software-catalog-summary-released-in-2012/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2012-0069",
+    "platform_id": "3ds",
+    "title_ja": "ワールドサッカー ウイニングイレブン 2013",
+    "title_ko": "월드 사커 위닝 일레븐 2013",
+    "title_ko_kind": "translated",
+    "release_jp": "2012-11-01",
+    "release_precision": "day",
+    "publisher": "コナミデジタルエンタテインメント",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-software-catalog-summary-released-in-2012/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2012-0070",
+    "platform_id": "3ds",
+    "title_ja": "nicola監修 モデル☆おしゃれオーディション プラチナ",
+    "title_ko": "니콜라 감수 모델☆패션 오디션 플래티넘",
+    "title_ko_kind": "translated",
+    "release_jp": "2012-11-08",
+    "release_precision": "day",
+    "publisher": "アルケミスト",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-software-catalog-summary-released-in-2012/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2012-0071",
+    "platform_id": "3ds",
+    "title_ja": "ジュエルペット 魔法でおしゃれにダンス☆デコ〜!",
+    "title_ko": "쥬얼펫 마법으로 멋지게 댄스☆데코!",
+    "title_ko_kind": "translated",
+    "release_jp": "2012-11-08",
+    "release_precision": "day",
+    "publisher": "フリュー",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-software-catalog-summary-released-in-2012/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2012-0072",
+    "platform_id": "3ds",
+    "title_ja": "アイカツ! シンデレラレッスン",
+    "title_ko": "아이카츠! 신데렐라 레슨",
+    "title_ko_kind": "translated",
+    "release_jp": "2012-11-15",
+    "release_precision": "day",
+    "publisher": "バンダイナムコゲームス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-software-catalog-summary-released-in-2012/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2012-0073",
+    "platform_id": "3ds",
+    "title_ja": "エクストルーパーズ",
+    "title_ko": "엑스트루퍼즈",
+    "title_ko_kind": "translated",
+    "release_jp": "2012-11-22",
+    "release_precision": "day",
+    "publisher": "カプコン",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-software-catalog-summary-released-in-2012/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2012-0074",
+    "platform_id": "3ds",
+    "title_ja": "おうちまいにち たまごっち",
+    "title_ko": "집에서 매일 다마고치",
+    "title_ko_kind": "translated",
+    "release_jp": "2012-11-22",
+    "release_precision": "day",
+    "publisher": "バンダイナムコゲームス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-software-catalog-summary-released-in-2012/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2012-0075",
+    "platform_id": "3ds",
+    "title_ja": "ピカピカナース物語2",
+    "title_ko": "반짝반짝 간호사 이야기 2",
+    "title_ko_kind": "translated",
+    "release_jp": "2012-11-22",
+    "release_precision": "day",
+    "publisher": "日本コロムビア",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-software-catalog-summary-released-in-2012/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2012-0076",
+    "platform_id": "3ds",
+    "title_ja": "でんぢゃらすじーさんと1000人のお友だち邪",
+    "title_ko": "데인저러스 할아버지와 1000명의 친구들 사",
+    "title_ko_kind": "translated",
+    "release_jp": "2012-11-22",
+    "release_precision": "day",
+    "publisher": "バンダイナムコゲームス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-software-catalog-summary-released-in-2012/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2012-0077",
+    "platform_id": "3ds",
+    "title_ja": "NARUTO -ナルト-SD パワフル疾風伝",
+    "title_ko": "나루토 SD 파워풀 질풍전",
+    "title_ko_kind": "translated",
+    "release_jp": "2012-11-29",
+    "release_precision": "day",
+    "publisher": "バンダイナムコゲームス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-software-catalog-summary-released-in-2012/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2012-0078",
+    "platform_id": "3ds",
+    "title_ja": "アンチェインブレイズ エクシヴ",
+    "title_ko": "언체인 블레이즈 엑시브",
+    "title_ko_kind": "translated",
+    "release_jp": "2012-11-29",
+    "release_precision": "day",
+    "publisher": "フリュー",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-software-catalog-summary-released-in-2012/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2012-0079",
+    "platform_id": "3ds",
+    "title_ja": "レイトン教授VS逆転裁判",
+    "title_ko": "레이튼 교수 VS 역전재판",
+    "title_ko_kind": "translated",
+    "release_jp": "2012-11-29",
+    "release_precision": "day",
+    "publisher": "レベルファイブ",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-software-catalog-summary-released-in-2012/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2012-0080",
+    "platform_id": "3ds",
+    "title_ja": "イナズマイレブンGO2 クロノ・ストーン ネップウ",
+    "title_ko": "이나즈마 일레븐 GO 2 크로노 스톤 열풍",
+    "title_ko_kind": "translated",
+    "release_jp": "2012-12-13",
+    "release_precision": "day",
+    "publisher": "レベルファイブ",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-software-catalog-summary-released-in-2012/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2012-0081",
+    "platform_id": "3ds",
+    "title_ja": "イナズマイレブンGO2 クロノ・ストーン ライメイ",
+    "title_ko": "이나즈마 일레븐 GO 2 크로노 스톤 뇌명",
+    "title_ko_kind": "translated",
+    "release_jp": "2012-12-13",
+    "release_precision": "day",
+    "publisher": "レベルファイブ",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-software-catalog-summary-released-in-2012/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2012-0082",
+    "platform_id": "3ds",
+    "title_ja": "オレ様キングダム イケメン彼氏をゲットしよ! もえキュン♥スクールデイズ",
+    "title_ko": "오레사마 킹덤 꽃미남 남자친구를 사귀자! 두근두근♥스쿨 데이즈",
+    "title_ko_kind": "translated",
+    "release_jp": "2012-12-13",
+    "release_precision": "day",
+    "publisher": "日本コロムビア",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-software-catalog-summary-released-in-2012/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2012-0083",
+    "platform_id": "3ds",
+    "title_ja": "かわいい子猫3D",
+    "title_ko": "귀여운 새끼 고양이 3D",
+    "title_ko_kind": "translated",
+    "release_jp": "2012-12-13",
+    "release_precision": "day",
+    "publisher": "エム・ティー・オー",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-software-catalog-summary-released-in-2012/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2012-0084",
+    "platform_id": "3ds",
+    "title_ja": "トリコ グルメモンスターズ!",
+    "title_ko": "토리코 구르메 몬스터즈!",
+    "title_ko_kind": "translated",
+    "release_jp": "2012-12-13",
+    "release_precision": "day",
+    "publisher": "バンダイナムコゲームス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-software-catalog-summary-released-in-2012/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2012-0085",
+    "platform_id": "3ds",
+    "title_ja": "ねらって! とばして! リラックマ ぐらぐらスイーツタワー",
+    "title_ko": "조준하고! 날려라! 리락쿠마 흔들흔들 스위츠 타워",
+    "title_ko_kind": "translated",
+    "release_jp": "2012-12-13",
+    "release_precision": "day",
+    "publisher": "ロケットカンパニー",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-software-catalog-summary-released-in-2012/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2012-0086",
+    "platform_id": "3ds",
+    "title_ja": "アクリルパレット 〜彩りカフェ・Cheers〜",
+    "title_ko": "아크릴 팔레트 ~색채 카페 Cheers~",
+    "title_ko_kind": "translated",
+    "release_jp": "2012-12-20",
+    "release_precision": "day",
+    "publisher": "クロン",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-software-catalog-summary-released-in-2012/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2012-0087",
+    "platform_id": "3ds",
+    "title_ja": "おしごとテーマパーク2",
+    "title_ko": "직업 테마파크 2",
+    "title_ko_kind": "translated",
+    "release_jp": "2012-12-20",
+    "release_precision": "day",
+    "publisher": "カルチャーブレーン",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-software-catalog-summary-released-in-2012/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2012-0088",
+    "platform_id": "3ds",
+    "title_ja": "オシャレでかわいい子犬と遊ぼ! 海編",
+    "title_ko": "멋지고 귀여운 강아지와 놀자! 바다편",
+    "title_ko_kind": "translated",
+    "release_jp": "2012-12-20",
+    "release_precision": "day",
+    "publisher": "エム・ティー・オー",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-software-catalog-summary-released-in-2012/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2012-0089",
+    "platform_id": "3ds",
+    "title_ja": "とんがりボウシと魔法の町",
+    "title_ko": "뾰족모자와 마법의 마을",
+    "title_ko_kind": "translated",
+    "release_jp": "2012-12-20",
+    "release_precision": "day",
+    "publisher": "コナミデジタルエンタテインメント",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-software-catalog-summary-released-in-2012/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2012-0090",
+    "platform_id": "3ds",
+    "title_ja": "ぼくは航空管制官 エアポートヒーロー3D 成田 with ANA",
+    "title_ko": "나는 항공관제관 에어포트 히어로 3D 나리타 with ANA",
+    "title_ko_kind": "translated",
+    "release_jp": "2012-12-20",
+    "release_precision": "day",
+    "publisher": "ソニックパワード",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-software-catalog-summary-released-in-2012/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2012-0091",
+    "platform_id": "3ds",
+    "title_ja": "イナズマイレブン 1・2・3!! 円堂守伝説",
+    "title_ko": "이나즈마 일레븐 1·2·3!! 엔도 마모루 전설",
+    "title_ko_kind": "translated",
+    "release_jp": "2012-12-27",
+    "release_precision": "day",
+    "publisher": "レベルファイブ",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-software-catalog-summary-released-in-2012/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2012-0092",
+    "platform_id": "3ds",
+    "title_ja": "ファンタジーライフ",
+    "title_ko": "판타지 라이프",
+    "title_ko_kind": "translated",
+    "release_jp": "2012-12-27",
+    "release_precision": "day",
+    "publisher": "レベルファイブ",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-software-catalog-summary-released-in-2012/"
+    ],
+    "release_format": "카트리지"
+  }
+]
