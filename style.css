@@ -142,3 +142,33 @@ button:focus-visible{outline-offset:3px}
 #preview-image{display:block;max-height:78dvh;width:100%;object-fit:contain}
 .achievement-art-img,.ach-img,.photo{cursor:zoom-in}
 .achievement-art-empty{padding:10px;text-align:center}
+
+
+/* V2 0.5.0 — museum detail and physical collection */
+.detail-museum{grid-template-columns: minmax(160px,240px) minmax(0,1fr);align-items:start;padding:clamp(16px,3vw,28px);background:radial-gradient(ellipse at 100% 0%,var(--raised),transparent 65%),var(--surface)}
+.detail-museum>.cover{aspect-ratio:3/4;border:1px solid var(--border)}
+.detail-museum h1{overflow-wrap:anywhere;line-height:1.18}
+.detail-facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+.detail-facts>div{display:grid;gap:4px;background:var(--bg);padding:10px 12px;border-radius:10px;min-width:0}
+.detail-facts b{font-size:13px;overflow-wrap:anywhere;font-weight:600}
+.detail-quick{gap:6px}
+.detail-gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px}
+.detail-gallery .photo{max-height:300px;aspect-ratio:16/10;background:var(--bg)}
+.detail-summary .meter{max-width:650px}
+.collection-shelf{display:grid;grid-template-columns:repeat(auto-fill,minmax(205px,1fr));gap:14px}
+.shelf-card{display:grid;gap:12px;align-content:start;padding:12px;min-width:0}
+.shelf-art{border:0;background:var(--bg);padding:0;overflow:hidden;border-radius:10px;min-height:0}
+.shelf-art .cover{aspect-ratio:4/3;border-radius:10px}
+.shelf-card h3{overflow-wrap:anywhere}
+.shelf-card .row{gap:5px}
+.shelf-card .row button{min-height:36px;font-size:12px;padding:6px 8px}
+.shelf-card .pill{white-space:normal}
+.shelf-list{grid-template-columns:1fr}
+.shelf-list .shelf-card{grid-template-columns:minmax(90px,150px) minmax(0,1fr);align-items:start}
+.image-editor-preview{max-height:220px;overflow:hidden;border:1px solid var(--border);border-radius:10px;background:var(--bg)}
+.image-editor-preview img{max-height:210px;object-fit:contain}
+.collection-tools{grid-template-columns:repeat(2,minmax(0,1fr))}
+.collection-tools input{grid-column:1/-1}
+@media(min-width:1000px){.collection-tools{grid-template-columns:2fr repeat(4,minmax(0,1fr))}.collection-tools input{grid-column:auto}}
+@media(max-width:800px){.detail-museum{grid-template-columns:95px minmax(0,1fr);gap:12px;padding:13px}.detail-facts{grid-template-columns:1fr;gap:5px}.detail-facts>div{padding:7px 9px}.detail-facts b{font-size:12px}.detail-quick button{padding:6px 9px;min-height:36px;font-size:12px}.collection-shelf{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.shelf-card{padding:8px;gap:8px}.shelf-card h3{font-size:14px}.shelf-list{grid-template-columns:1fr}.shelf-list .shelf-card{grid-template-columns:100px minmax(0,1fr)}.detail-gallery{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:360px){.detail-museum{grid-template-columns:1fr}.detail-museum>.cover{max-width:160px}.shelf-card .row button{font-size:11px}}
