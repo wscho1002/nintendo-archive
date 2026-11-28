@@ -1,0 +1,702 @@
+[
+  {
+    "platform": "gb",
+    "catalog_key": "gb-list-0049",
+    "title_ja": "ブロディア",
+    "title_ko": "브로디아",
+    "kind": "translated"
+  },
+  {
+    "platform": "gb",
+    "catalog_key": "gb-list-0050",
+    "title_ja": "冒険!パズルロード",
+    "title_ko": "모험! 퍼즐 로드",
+    "kind": "translated"
+  },
+  {
+    "platform": "gb",
+    "catalog_key": "gb-list-0051",
+    "title_ja": "ポパイ",
+    "title_ko": "뽀빠이",
+    "kind": "translated"
+  },
+  {
+    "platform": "gb",
+    "catalog_key": "gb-list-0052",
+    "title_ja": "サッカーボーイ",
+    "title_ko": "사커 보이",
+    "kind": "translated"
+  },
+  {
+    "platform": "gb",
+    "catalog_key": "gb-list-0053",
+    "title_ja": "天神怪戦",
+    "title_ko": "천신괴전",
+    "kind": "translated"
+  },
+  {
+    "platform": "gb",
+    "catalog_key": "gb-list-0054",
+    "title_ja": "スヌーピーのマジックショー",
+    "title_ko": "스누피의 매직 쇼",
+    "kind": "translated"
+  },
+  {
+    "platform": "gb",
+    "catalog_key": "gb-list-0055",
+    "title_ja": "レッドアリーマー 魔界村外伝",
+    "title_ko": "레드 아리마 마계촌 외전",
+    "kind": "translated"
+  },
+  {
+    "platform": "gb",
+    "catalog_key": "gb-list-0056",
+    "title_ja": "ロックンチェイス",
+    "title_ko": "록 앤 체이스",
+    "kind": "translated"
+  },
+  {
+    "platform": "gb",
+    "catalog_key": "gb-list-0057",
+    "title_ja": "ボクシング",
+    "title_ko": "복싱",
+    "kind": "translated"
+  },
+  {
+    "platform": "gb",
+    "catalog_key": "gb-list-0058",
+    "title_ja": "あやかしの城",
+    "title_ko": "요괴의 성",
+    "kind": "translated"
+  },
+  {
+    "platform": "gb",
+    "catalog_key": "gb-list-0059",
+    "title_ja": "ウルトラマン倶楽部 敵怪獣ヲ発見セヨ!",
+    "title_ko": "울트라맨 클럽 적 괴수를 발견하라!",
+    "kind": "translated"
+  },
+  {
+    "platform": "gb",
+    "catalog_key": "gb-list-0060",
+    "title_ja": "PITMAN",
+    "title_ko": "핏맨",
+    "kind": "translated"
+  },
+  {
+    "platform": "gb",
+    "catalog_key": "gb-list-0061",
+    "title_ja": "コスモタンク",
+    "title_ko": "코스모 탱크",
+    "kind": "translated"
+  },
+  {
+    "platform": "gb",
+    "catalog_key": "gb-list-0062",
+    "title_ja": "カード・ゲーム",
+    "title_ko": "카드 게임",
+    "kind": "translated"
+  },
+  {
+    "platform": "gb",
+    "catalog_key": "gb-list-0063",
+    "title_ja": "ZOIDS ゾイド伝説",
+    "title_ko": "ZOIDS 조이드 전설",
+    "kind": "translated"
+  },
+  {
+    "platform": "gb",
+    "catalog_key": "gb-list-0064",
+    "title_ja": "ファニーフィールド",
+    "title_ko": "퍼니 필드",
+    "kind": "translated"
+  },
+  {
+    "platform": "gb",
+    "catalog_key": "gb-list-0065",
+    "title_ja": "倉庫番2",
+    "title_ko": "창고지기 2",
+    "kind": "translated"
+  },
+  {
+    "platform": "gb",
+    "catalog_key": "gb-list-0066",
+    "title_ja": "無頼戦士デラックス",
+    "title_ko": "무뢰전사 디럭스",
+    "kind": "translated"
+  },
+  {
+    "platform": "gb",
+    "catalog_key": "gb-list-0067",
+    "title_ja": "バリーファイア",
+    "title_ko": "배틀리 파이어",
+    "kind": "translated"
+  },
+  {
+    "platform": "gb",
+    "catalog_key": "gb-list-0068",
+    "title_ja": "パイプドリーム",
+    "title_ko": "파이프 드림",
+    "kind": "translated"
+  },
+  {
+    "platform": "gb",
+    "catalog_key": "gb-list-0069",
+    "title_ja": "四川省",
+    "title_ko": "사천성",
+    "kind": "translated"
+  },
+  {
+    "platform": "gb",
+    "catalog_key": "gb-list-0070",
+    "title_ja": "ダブルドラゴン",
+    "title_ko": "더블 드래곤",
+    "kind": "translated"
+  },
+  {
+    "platform": "gb",
+    "catalog_key": "gb-list-0072",
+    "title_ja": "タスマニア物語",
+    "title_ko": "태즈메이니아 이야기",
+    "kind": "translated"
+  },
+  {
+    "platform": "gb",
+    "catalog_key": "gb-list-0073",
+    "title_ja": "らんま1/2 かくれんぼデスマッチ",
+    "title_ko": "란마 1/2 숨바꼭질 데스매치",
+    "kind": "translated"
+  },
+  {
+    "platform": "gb",
+    "catalog_key": "gb-list-0074",
+    "title_ja": "パズニック",
+    "title_ko": "퍼즈닉",
+    "kind": "translated"
+  },
+  {
+    "platform": "gb",
+    "catalog_key": "gb-list-0075",
+    "title_ja": "石道",
+    "title_ko": "석도",
+    "kind": "translated"
+  },
+  {
+    "platform": "gb",
+    "catalog_key": "gb-list-0076",
+    "title_ja": "ティーンエイジ・ミュータント・ニンジャ・タートルズ",
+    "title_ko": "틴에이지 뮤턴트 닌자 터틀즈",
+    "kind": "translated"
+  },
+  {
+    "platform": "gb",
+    "catalog_key": "gb-list-0077",
+    "title_ja": "魁!!男塾 冥鳳島決戦",
+    "title_ko": "돌격!! 남자훈련소 명봉도 결전",
+    "kind": "translated"
+  },
+  {
+    "platform": "gb",
+    "catalog_key": "gb-list-0078",
+    "title_ja": "おさわがせ! ペンギンBOY",
+    "title_ko": "소동을 일으켜라! 펭귄 보이",
+    "kind": "translated"
+  },
+  {
+    "platform": "gb",
+    "catalog_key": "gb-list-0079",
+    "title_ja": "VSバトラー",
+    "title_ko": "VS 배틀러",
+    "kind": "translated"
+  },
+  {
+    "platform": "gb",
+    "catalog_key": "gb-list-0080",
+    "title_ja": "香港",
+    "title_ko": "홍콩",
+    "kind": "translated"
+  },
+  {
+    "platform": "gb",
+    "catalog_key": "gb-list-0081",
+    "title_ja": "ドラゴンスレイヤーI",
+    "title_ko": "드래곤 슬레이어 I",
+    "kind": "translated"
+  },
+  {
+    "platform": "gb",
+    "catalog_key": "gb-list-0082",
+    "title_ja": "パワーミッション",
+    "title_ko": "파워 미션",
+    "kind": "translated"
+  },
+  {
+    "platform": "gb",
+    "catalog_key": "gb-list-0083",
+    "title_ja": "機動警察パトレイバー 狙われた街1990",
+    "title_ko": "기동경찰 패트레이버 표적이 된 도시 1990",
+    "kind": "translated"
+  },
+  {
+    "platform": "gb",
+    "catalog_key": "gb-list-0084",
+    "title_ja": "バトルピンポン",
+    "title_ko": "배틀 핑퐁",
+    "kind": "translated"
+  },
+  {
+    "platform": "gb",
+    "catalog_key": "gb-list-0085",
+    "title_ja": "ボンバーボーイ",
+    "title_ko": "봄버 보이",
+    "kind": "translated"
+  },
+  {
+    "platform": "gb",
+    "catalog_key": "gb-list-0086",
+    "title_ja": "ファミスタ",
+    "title_ko": "패미스타",
+    "kind": "translated"
+  },
+  {
+    "platform": "gb",
+    "catalog_key": "gb-list-0087",
+    "title_ja": "プロレス",
+    "title_ko": "프로레슬링",
+    "kind": "translated"
+  },
+  {
+    "platform": "gb",
+    "catalog_key": "gb-list-0088",
+    "title_ja": "サイドポケット",
+    "title_ko": "사이드 포켓",
+    "kind": "translated"
+  },
+  {
+    "platform": "gb",
+    "catalog_key": "gb-list-0089",
+    "title_ja": "ダックテールス",
+    "title_ko": "덕테일즈",
+    "kind": "translated"
+  },
+  {
+    "platform": "gb",
+    "catalog_key": "gb-list-0090",
+    "title_ja": "バルダーダッシュ",
+    "title_ko": "볼더 대시",
+    "kind": "translated"
+  },
+  {
+    "platform": "gb",
+    "catalog_key": "gb-list-0091",
+    "title_ja": "ルナランダー",
+    "title_ko": "루나 랜더",
+    "kind": "translated"
+  },
+  {
+    "platform": "gb",
+    "catalog_key": "gb-list-0092",
+    "title_ja": "F1ボーイ",
+    "title_ko": "F1 보이",
+    "kind": "translated"
+  },
+  {
+    "platform": "gb",
+    "catalog_key": "gb-list-0093",
+    "title_ja": "おいらじゃじゃ丸!世界大冒険",
+    "title_ko": "나는 자자마루! 세계 대모험",
+    "kind": "translated"
+  },
+  {
+    "platform": "gb",
+    "catalog_key": "gb-list-0094",
+    "title_ja": "うおーズ",
+    "title_ko": "우오즈",
+    "kind": "translated"
+  },
+  {
+    "platform": "gb",
+    "catalog_key": "gb-list-0095",
+    "title_ja": "SDガンダム外伝 ラクロアンヒーローズ",
+    "title_ko": "SD 건담 외전 라크로아의 영웅들",
+    "kind": "translated"
+  },
+  {
+    "platform": "gb",
+    "catalog_key": "gb-list-0096",
+    "title_ja": "信長の野望 ゲームボーイ版",
+    "title_ko": "노부나가의 야망 게임보이판",
+    "kind": "translated"
+  },
+  {
+    "platform": "gb",
+    "catalog_key": "gb-list-0097",
+    "title_ja": "アストロラビー",
+    "title_ko": "아스트로 라비",
+    "kind": "translated"
+  },
+  {
+    "platform": "gb",
+    "catalog_key": "gb-list-0098",
+    "title_ja": "ツインビーだ!",
+    "title_ko": "트윈비다!",
+    "kind": "translated"
+  },
+  {
+    "platform": "gb",
+    "catalog_key": "gb-list-0099",
+    "title_ja": "パラメデス",
+    "title_ko": "팔라메데스",
+    "kind": "translated"
+  },
+  {
+    "platform": "gb",
+    "catalog_key": "gb-list-0100",
+    "title_ja": "ゴーストバスターズ2",
+    "title_ko": "고스트버스터즈 2",
+    "kind": "translated"
+  },
+  {
+    "platform": "gb",
+    "catalog_key": "gb-list-0101",
+    "title_ja": "モンスタートラック",
+    "title_ko": "몬스터 트럭",
+    "kind": "translated"
+  },
+  {
+    "platform": "gb",
+    "catalog_key": "gb-list-0102",
+    "title_ja": "ロードスター",
+    "title_ko": "로드스터",
+    "kind": "translated"
+  },
+  {
+    "platform": "gb",
+    "catalog_key": "gb-list-0104",
+    "title_ja": "それ行け! アミーダ君",
+    "title_ko": "가라! 아미다 군",
+    "kind": "translated"
+  },
+  {
+    "platform": "gb",
+    "catalog_key": "gb-list-0105",
+    "title_ja": "アフターバースト",
+    "title_ko": "애프터 버스트",
+    "kind": "translated"
+  },
+  {
+    "platform": "gb",
+    "catalog_key": "gb-list-0106",
+    "title_ja": "ベリウス ローラン城の魔獣",
+    "title_ko": "벨리우스 로랑성의 마수",
+    "kind": "translated"
+  },
+  {
+    "platform": "gb",
+    "catalog_key": "gb-list-0108",
+    "title_ja": "トランプボーイII",
+    "title_ko": "트럼프 보이 II",
+    "kind": "translated"
+  },
+  {
+    "platform": "gb",
+    "catalog_key": "gb-list-0109",
+    "title_ja": "ふしぎなブロビー 〜プリンセス・ブロブを救え!〜",
+    "title_ko": "이상한 블로비 ~블롭 공주를 구하라!~",
+    "kind": "translated"
+  },
+  {
+    "platform": "gb",
+    "catalog_key": "gb-list-0110",
+    "title_ja": "アレサ",
+    "title_ko": "아레사",
+    "kind": "translated"
+  },
+  {
+    "platform": "gb",
+    "catalog_key": "gb-list-0111",
+    "title_ja": "パックマン",
+    "title_ko": "팩맨",
+    "kind": "translated"
+  },
+  {
+    "platform": "gb",
+    "catalog_key": "gb-list-0112",
+    "title_ja": "パラソルヘンべえ",
+    "title_ko": "파라솔 헨베에",
+    "kind": "translated"
+  },
+  {
+    "platform": "gb",
+    "catalog_key": "gb-list-0113",
+    "title_ja": "キャデラックII",
+    "title_ko": "캐딜락 II",
+    "kind": "translated"
+  },
+  {
+    "platform": "gb",
+    "catalog_key": "gb-list-0114",
+    "title_ja": "GO!GO!TANK",
+    "title_ko": "GO! GO! 탱크",
+    "kind": "translated"
+  },
+  {
+    "platform": "gb",
+    "catalog_key": "gb-list-0115",
+    "title_ja": "バトル・ブル",
+    "title_ko": "배틀 불",
+    "kind": "translated"
+  },
+  {
+    "platform": "gb",
+    "catalog_key": "gb-list-0116",
+    "title_ja": "海戦ゲーム NAVYBLUE 90",
+    "title_ko": "해전 게임 네이비 블루 90",
+    "kind": "translated"
+  },
+  {
+    "platform": "gb",
+    "catalog_key": "gb-list-0117",
+    "title_ja": "ころダイス",
+    "title_ko": "코로 다이스",
+    "kind": "translated"
+  },
+  {
+    "platform": "gb",
+    "catalog_key": "gb-list-0118",
+    "title_ja": "スコットランドヤード",
+    "title_ko": "스코틀랜드 야드",
+    "kind": "translated"
+  },
+  {
+    "platform": "gb",
+    "catalog_key": "gb-list-0119",
+    "title_ja": "ちびまる子ちゃん おこづかい大作戦!",
+    "title_ko": "마루코는 아홉 살 용돈 대작전!",
+    "kind": "translated"
+  },
+  {
+    "platform": "gb",
+    "catalog_key": "gb-list-0120",
+    "title_ja": "熱血硬派くにおくん 番外乱闘編",
+    "title_ko": "열혈경파 쿠니오군 번외 난투편",
+    "kind": "translated"
+  },
+  {
+    "platform": "gb",
+    "catalog_key": "gb-list-0121",
+    "title_ja": "バブルボブル",
+    "title_ko": "버블보블",
+    "kind": "translated"
+  },
+  {
+    "platform": "gb",
+    "catalog_key": "gb-list-0122",
+    "title_ja": "ペインターモモピー",
+    "title_ko": "페인터 모모피",
+    "kind": "translated"
+  },
+  {
+    "platform": "gb",
+    "catalog_key": "gb-list-0123",
+    "title_ja": "ヘッドオン",
+    "title_ko": "헤드 온",
+    "kind": "translated"
+  },
+  {
+    "platform": "gb",
+    "catalog_key": "gb-list-0124",
+    "title_ja": "鬼忍降魔録 ONI",
+    "title_ko": "귀인강마록 ONI",
+    "kind": "translated"
+  },
+  {
+    "platform": "gb",
+    "catalog_key": "gb-list-0125",
+    "title_ja": "スパルタンX",
+    "title_ko": "스파르탄 X",
+    "kind": "translated"
+  },
+  {
+    "platform": "gb",
+    "catalog_key": "gb-list-0126",
+    "title_ja": "プリプリ PRIMITIVE PRINCESS!",
+    "title_ko": "프리프리 PRIMITIVE PRINCESS!",
+    "kind": "translated"
+  },
+  {
+    "platform": "gb",
+    "catalog_key": "gb-list-0127",
+    "title_ja": "ドラゴンテール",
+    "title_ko": "드래곤 테일",
+    "kind": "translated"
+  },
+  {
+    "platform": "gb",
+    "catalog_key": "gb-list-0128",
+    "title_ja": "カード＆パズル コレクション 銀河",
+    "title_ko": "카드 & 퍼즐 컬렉션 은하",
+    "kind": "translated"
+  },
+  {
+    "platform": "gb",
+    "catalog_key": "gb-list-0129",
+    "title_ja": "クラックス",
+    "title_ko": "클랙스",
+    "kind": "translated"
+  },
+  {
+    "platform": "gb",
+    "catalog_key": "gb-list-0130",
+    "title_ja": "Sa・Ga2 秘宝伝説",
+    "title_ko": "사가 2 비보전설",
+    "kind": "translated"
+  },
+  {
+    "platform": "gb",
+    "catalog_key": "gb-list-0131",
+    "title_ja": "ネコジャラ物語",
+    "title_ko": "네코자라 이야기",
+    "kind": "translated"
+  },
+  {
+    "platform": "gb",
+    "catalog_key": "gb-list-0132",
+    "title_ja": "ポケットスタジアム",
+    "title_ko": "포켓 스타디움",
+    "kind": "translated"
+  },
+  {
+    "platform": "gb",
+    "catalog_key": "gb-list-0133",
+    "title_ja": "ゴジラくん 怪獣大行進",
+    "title_ko": "고질라 군 괴수 대행진",
+    "kind": "translated"
+  },
+  {
+    "platform": "gb",
+    "catalog_key": "gb-list-0134",
+    "title_ja": "ポン太とヒナ子の珍道中 〜友情編〜",
+    "title_ko": "폰타와 히나코의 기묘한 여행 ~우정편~",
+    "kind": "translated"
+  },
+  {
+    "platform": "gb",
+    "catalog_key": "gb-list-0135",
+    "title_ja": "石田芳夫 詰碁パラダイス",
+    "title_ko": "이시다 요시오 사활 퍼즐 파라다이스",
+    "kind": "translated"
+  },
+  {
+    "platform": "gb",
+    "catalog_key": "gb-list-0136",
+    "title_ja": "カプコンクイズ ハテナ?の大冒険",
+    "title_ko": "캡콤 퀴즈 하테나?의 대모험",
+    "kind": "translated"
+  },
+  {
+    "platform": "gb",
+    "catalog_key": "gb-list-0137",
+    "title_ja": "グレムリン2 -新・種・誕・生-",
+    "title_ko": "그렘린 2 -신종 탄생-",
+    "kind": "translated"
+  },
+  {
+    "platform": "gb",
+    "catalog_key": "gb-list-0138",
+    "title_ja": "バトルユニットZEOTH",
+    "title_ko": "배틀 유닛 ZEOTH",
+    "kind": "translated"
+  },
+  {
+    "platform": "gb",
+    "catalog_key": "gb-list-0139",
+    "title_ja": "バブルゴースト",
+    "title_ko": "버블 고스트",
+    "kind": "translated"
+  },
+  {
+    "platform": "gb",
+    "catalog_key": "gb-list-0140",
+    "title_ja": "飛龍の拳外伝",
+    "title_ko": "비룡의 권 외전",
+    "kind": "translated"
+  },
+  {
+    "platform": "gb",
+    "catalog_key": "gb-list-0141",
+    "title_ja": "モンスターメーカー",
+    "title_ko": "몬스터 메이커",
+    "kind": "translated"
+  },
+  {
+    "platform": "gb",
+    "catalog_key": "gb-list-0142",
+    "title_ja": "アメリカ横断ウルトラクイズ",
+    "title_ko": "미국 횡단 울트라 퀴즈",
+    "kind": "translated"
+  },
+  {
+    "platform": "gb",
+    "catalog_key": "gb-list-0143",
+    "title_ja": "ドルアーガの塔",
+    "title_ko": "드루아가의 탑",
+    "kind": "translated"
+  },
+  {
+    "platform": "gb",
+    "catalog_key": "gb-list-0144",
+    "title_ja": "コントラ",
+    "title_ko": "콘트라",
+    "kind": "translated"
+  },
+  {
+    "platform": "gb",
+    "catalog_key": "gb-list-0145",
+    "title_ja": "突撃!ポンコツタンク",
+    "title_ko": "돌격! 폰코츠 탱크",
+    "kind": "translated"
+  },
+  {
+    "platform": "gb",
+    "catalog_key": "gb-list-0146",
+    "title_ja": "タイトーチェイスH.Q.",
+    "title_ko": "타이토 체이스 H.Q.",
+    "kind": "translated"
+  },
+  {
+    "platform": "gb",
+    "catalog_key": "gb-list-0147",
+    "title_ja": "突撃ばれいしょんず",
+    "title_ko": "돌격 바리에이션즈",
+    "kind": "translated"
+  },
+  {
+    "platform": "gb",
+    "catalog_key": "gb-list-0148",
+    "title_ja": "鬼ヶ島パチンコ店",
+    "title_ko": "오니가시마 파친코점",
+    "kind": "translated"
+  },
+  {
+    "platform": "gb",
+    "catalog_key": "gb-list-0149",
+    "title_ja": "ライサンダー",
+    "title_ko": "라이샌더",
+    "kind": "translated"
+  },
+  {
+    "platform": "gb",
+    "catalog_key": "gb-list-0150",
+    "title_ja": "バーガータイム・デラックス",
+    "title_ko": "버거 타임 디럭스",
+    "kind": "translated"
+  },
+  {
+    "platform": "gb",
+    "catalog_key": "gb-list-0151",
+    "title_ja": "三毛猫ホームズの騎士道",
+    "title_ko": "삼색 고양이 홈즈의 기사도",
+    "kind": "translated"
+  }
+]
