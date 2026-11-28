@@ -191,6 +191,9 @@ WITH proposed(id,platform,title,status,reason,candidates,url) AS (VALUES {values
  ON CONFLICT(game_id) DO UPDATE SET status=excluded.status,reason=excluded.reason,
  candidates=excluded.candidates,matched_url=excluded.matched_url,updated_at=now()
  WHERE public.libretro_cover_matches.status NOT IN ('matched','rejected')
+ AND NOT (public.libretro_cover_matches.status='pending_review'
+ AND jsonb_array_length(public.libretro_cover_matches.candidates)>0
+ AND excluded.status<>'matched')
  RETURNING status;
 """
     return sql(query)
@@ -241,6 +244,18 @@ def main():
             results.append((g,status,reason,candidates))
     claimed=collections.Counter(c[0]["url"] for _,s,_,c in results if s=="matched")
     results=[(g,"pending_review","candidate_url_collision",c) if s=="matched" and (claimed[c[0]["url"]]>1 or c[0]["url"] in used) else (g,s,r,c) for g,s,r,c in results]
+    # Check actual PNG signature before automatic writes, not just the directory listing.
+    verified=[]
+    for g,s,r,c in results:
+        if s=="matched":
+            try:
+                with request(c[0]["url"]) as response:
+                    if response.read(8)!=bytes.fromhex("89504e470d0a1a0a"):
+                        raise ValueError("Invalid PNG signature")
+            except (OSError,ValueError) as ex:
+                s,r="pending_review","image_verification_failed: "+str(ex)
+        verified.append((g,s,r,c))
+    results=verified
     report=[{"game_id":g["id"],"catalog_key":g["catalog_key"],"platform":g["platform_id"],"title_ja":g["title_ja"],"status":s,"reason":r,"candidates":c} for g,s,r,c in results]
     with open(args.report,"w",encoding="utf-8") as f:
         json.dump(report,f,ensure_ascii=False,indent=2)
