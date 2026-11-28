@@ -1,0 +1,354 @@
+[
+  {
+    "catalog_key": "3ds-jp-late-001-0001",
+    "platform_id": "3ds",
+    "title_ja": "ポチと! ヨッシー ウールワールド",
+    "title_ko": "포치와! 요시 울 월드",
+    "title_ko_kind": "translated",
+    "release_jp": "2017-01-19",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "japan_released": true,
+    "nintendo_published": true,
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3995.html"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-late-001-0002",
+    "platform_id": "3ds",
+    "title_ja": "ハコボーイ! ハコづめBOX",
+    "title_ko": "하코보이! 상자 모음 BOX",
+    "title_ko_kind": "translated",
+    "release_jp": "2017-02-02",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "japan_released": true,
+    "nintendo_published": true,
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3995.html"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-late-001-0003",
+    "platform_id": "3ds",
+    "title_ja": "ドラえもん のび太の南極カチコチ大冒険",
+    "title_ko": "도라에몽 노비타의 남극 꽁꽁 대모험",
+    "title_ko_kind": "translated",
+    "release_jp": "2017-03-02",
+    "release_precision": "day",
+    "publisher": "フリュー",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://retrogamebm.com/c-g/3ds/act/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-late-001-0004",
+    "platform_id": "3ds",
+    "title_ja": "まんが家デビュー物語 ステキなまんがをえがこう",
+    "title_ko": "만화가 데뷔 이야기 멋진 만화를 그리자",
+    "title_ko_kind": "translated",
+    "release_jp": "2017-03-16",
+    "release_precision": "day",
+    "publisher": "日本コロムビア",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2017-2018-2019-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-late-001-0005",
+    "platform_id": "3ds",
+    "title_ja": "マリオスポーツ スーパースターズ",
+    "title_ko": "마리오 스포츠 슈퍼스타즈",
+    "title_ko_kind": "translated",
+    "release_jp": "2017-03-30",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "japan_released": true,
+    "nintendo_published": true,
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3995.html"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-late-001-0006",
+    "platform_id": "3ds",
+    "title_ja": "ドラゴンボールヒーローズ アルティメットミッションX",
+    "title_ko": "드래곤볼 히어로즈 얼티밋 미션 X",
+    "title_ko_kind": "translated",
+    "release_jp": "2017-04-27",
+    "release_precision": "day",
+    "publisher": "バンダイナムコエンターテインメント",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2017-2018-2019-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-late-001-0007",
+    "platform_id": "3ds",
+    "title_ja": "Ever Oasis 精霊とタネビトの蜃気楼",
+    "title_ko": "에버 오아시스 정령과 씨앗족의 신기루",
+    "title_ko_kind": "translated",
+    "release_jp": "2017-07-13",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "japan_released": true,
+    "nintendo_published": true,
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3995.html"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-late-001-0008",
+    "platform_id": "3ds",
+    "title_ja": "100%パスカル先生 完璧ペイントボンバーズ",
+    "title_ko": "100% 파스칼 선생님 완벽 페인트 봄버즈",
+    "title_ko_kind": "translated",
+    "release_jp": "2017-07-13",
+    "release_precision": "day",
+    "publisher": "コナミデジタルエンタテインメント",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://retrogamebm.com/c-g/3ds/act/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-late-001-0009",
+    "platform_id": "3ds",
+    "title_ja": "レイトン ミステリージャーニー カトリーエイルと大富豪の陰謀",
+    "title_ko": "레이튼 미스터리 저니 카트리에일과 대부호의 음모",
+    "title_ko_kind": "translated",
+    "release_jp": "2017-07-20",
+    "release_precision": "day",
+    "publisher": "レベルファイブ",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://maru-chang.com/gamedb/gamelist.php/3DSLineup_new/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-late-001-0010",
+    "platform_id": "3ds",
+    "title_ja": "大逆転裁判2 -成歩堂龍ノ介の覺悟-",
+    "title_ko": "대역전재판 2 -나루호도 류노스케의 각오-",
+    "title_ko_kind": "translated",
+    "release_jp": "2017-08-03",
+    "release_precision": "day",
+    "publisher": "カプコン",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2017-2018-2019-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-late-001-0011",
+    "platform_id": "3ds",
+    "title_ja": "ファイアーエムブレム無双",
+    "title_ko": "파이어 엠블렘 무쌍",
+    "title_ko_kind": "translated",
+    "release_jp": "2017-09-28",
+    "release_precision": "day",
+    "publisher": "コーエーテクモゲームス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3995.html"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-late-001-0012",
+    "platform_id": "3ds",
+    "title_ja": "Girls Mode 4 スター☆スタイリスト",
+    "title_ko": "걸즈 모드 4 스타☆스타일리스트",
+    "title_ko_kind": "translated",
+    "release_jp": "2017-11-02",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "japan_released": true,
+    "nintendo_published": true,
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3995.html"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-late-001-0013",
+    "platform_id": "3ds",
+    "title_ja": "たまごっちのプチプチおみせっち 〜にんきのおみせあつめました〜",
+    "title_ko": "다마고치의 프치프치 가게 ~인기 가게를 모았어요~",
+    "title_ko_kind": "translated",
+    "release_jp": "2017-11-16",
+    "release_precision": "day",
+    "publisher": "バンダイナムコエンターテインメント",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2017-2018-2019-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-late-001-0014",
+    "platform_id": "3ds",
+    "title_ja": "カービィ バトルデラックス!",
+    "title_ko": "커비 배틀 디럭스!",
+    "title_ko_kind": "translated",
+    "release_jp": "2017-11-30",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "japan_released": true,
+    "nintendo_published": true,
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3995.html"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-late-001-0015",
+    "platform_id": "3ds",
+    "title_ja": "マリオパーティ100 ミニゲームコレクション",
+    "title_ko": "마리오 파티 100 미니게임 컬렉션",
+    "title_ko_kind": "translated",
+    "release_jp": "2017-12-28",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "japan_released": true,
+    "nintendo_published": true,
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3995.html"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-late-001-0016",
+    "platform_id": "3ds",
+    "title_ja": "わんニャンどうぶつ病院 ペットのお医者さんになろう!",
+    "title_ko": "멍냥 동물병원 반려동물 의사가 되자!",
+    "title_ko_kind": "translated",
+    "release_jp": "2018-03-15",
+    "release_precision": "day",
+    "publisher": "日本コロムビア",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://www.gamechara.com/ja/character-7379-17-3-2-2-2-2-3-2-2-2/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-late-001-0017",
+    "platform_id": "3ds",
+    "title_ja": "名探偵ピカチュウ",
+    "title_ko": "명탐정 피카츄",
+    "title_ko_kind": "translated",
+    "release_jp": "2018-03-23",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "japan_released": true,
+    "nintendo_published": true,
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3995.html"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-late-001-0018",
+    "platform_id": "3ds",
+    "title_ja": "ザ・デッドヒートブレイカーズ",
+    "title_ko": "더 데드히트 브레이커즈",
+    "title_ko_kind": "translated",
+    "release_jp": "2018-04-26",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "japan_released": true,
+    "nintendo_published": true,
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3995.html"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-late-001-0019",
+    "platform_id": "3ds",
+    "title_ja": "超回転 寿司ストライカー The Way of Sushido",
+    "title_ko": "초회전 스시 스트라이커 The Way of Sushido",
+    "title_ko_kind": "translated",
+    "release_jp": "2018-06-08",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "japan_released": true,
+    "nintendo_published": true,
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3995.html"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-late-001-0020",
+    "platform_id": "3ds",
+    "title_ja": "ペルソナQ2 ニュー シネマ ラビリンス",
+    "title_ko": "페르소나 Q2 뉴 시네마 래버린스",
+    "title_ko_kind": "translated",
+    "release_jp": "2018-11-29",
+    "release_precision": "day",
+    "publisher": "アトラス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://www.nintendo.co.jp/software/3ds/index.html?sfq=%E3%82%A2%E3%83%88%E3%83%A9%E3%82%B9&sftab=all"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-late-001-0021",
+    "platform_id": "3ds",
+    "title_ja": "毛糸のカービィ プラス",
+    "title_ko": "털실 커비 플러스",
+    "title_ko_kind": "translated",
+    "release_jp": "2019-03-07",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "japan_released": true,
+    "nintendo_published": true,
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3995.html"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-late-001-0022",
+    "platform_id": "3ds",
+    "title_ja": "大戦略 大東亜興亡史DX～第二次世界大戦～",
+    "title_ko": "대전략 대동아 흥망사 DX ~제2차 세계대전~",
+    "title_ko_kind": "translated",
+    "release_jp": "2019-05-23",
+    "release_precision": "day",
+    "publisher": "システムソフト・アルファー",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-software-catalog-list/"
+    ],
+    "release_format": "카트리지"
+  }
+]
