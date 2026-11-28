@@ -1,0 +1,529 @@
+[
+  {
+    "catalog_key": "gbc-jp-exp003-0001",
+    "platform_id": "gbc",
+    "title_ja": "あにまるぶり〜だ〜4",
+    "title_ko": "애니멀 브리더 4",
+    "title_ko_kind": "translated",
+    "release_jp": "2001-01-01",
+    "release_precision": "day",
+    "publisher": "J・ウィング",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://ja.wikipedia.org/wiki/ゲームボーイカラーのゲームタイトル一覧"
+    ],
+    "release_format": "카트리지",
+    "gb_compatibility": "exclusive"
+  },
+  {
+    "catalog_key": "gbc-jp-exp003-0002",
+    "platform_id": "gbc",
+    "title_ja": "桃太郎伝説1→2",
+    "title_ko": "모모타로 전설 1→2",
+    "title_ko_kind": "translated",
+    "release_jp": "2001-01-01",
+    "release_precision": "day",
+    "publisher": "ハドソン",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://ja.wikipedia.org/wiki/ゲームボーイカラーのゲームタイトル一覧"
+    ],
+    "release_format": "카트리지",
+    "gb_compatibility": "exclusive"
+  },
+  {
+    "catalog_key": "gbc-jp-exp003-0003",
+    "platform_id": "gbc",
+    "title_ja": "ドラえもんのスタディボーイ 学習漢字ゲーム",
+    "title_ko": "도라에몽의 스터디 보이 학습 한자 게임",
+    "title_ko_kind": "translated",
+    "release_jp": "2001-01-12",
+    "release_precision": "day",
+    "publisher": "小学館",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://ja.wikipedia.org/wiki/ゲームボーイカラーのゲームタイトル一覧"
+    ],
+    "release_format": "카트리지",
+    "gb_compatibility": "exclusive"
+  },
+  {
+    "catalog_key": "gbc-jp-exp003-0004",
+    "platform_id": "gbc",
+    "title_ja": "おしゃれ日記",
+    "title_ko": "패션 일기",
+    "title_ko_kind": "translated",
+    "release_jp": "2001-03-23",
+    "release_precision": "day",
+    "publisher": "ビクターインタラクティブソフトウェア",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://ja.wikipedia.org/wiki/ゲームボーイカラーのゲームタイトル一覧"
+    ],
+    "release_format": "카트리지",
+    "gb_compatibility": "exclusive"
+  },
+  {
+    "catalog_key": "gbc-jp-exp003-0005",
+    "platform_id": "gbc",
+    "title_ja": "ポケモンカードGB2 GR団参上!",
+    "title_ko": "포켓몬 카드 GB 2 GR단 등장!",
+    "title_ko_kind": "translated",
+    "release_jp": "2001-03-28",
+    "release_precision": "day",
+    "publisher": "ポケモン",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://ja.wikipedia.org/wiki/ゲームボーイカラーのゲームタイトル一覧"
+    ],
+    "release_format": "카트리지",
+    "gb_compatibility": "exclusive"
+  },
+  {
+    "catalog_key": "gbc-jp-exp003-0006",
+    "platform_id": "gbc",
+    "title_ja": "ダンスダンスレボリューションGB ディズニーミックス",
+    "title_ko": "댄스 댄스 레볼루션 GB 디즈니 믹스",
+    "title_ko_kind": "translated",
+    "release_jp": "2001-03-29",
+    "release_precision": "day",
+    "publisher": "コナミ",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://ja.wikipedia.org/wiki/ゲームボーイカラーのゲームタイトル一覧"
+    ],
+    "release_format": "카트리지",
+    "gb_compatibility": "exclusive"
+  },
+  {
+    "catalog_key": "gbc-jp-exp003-0007",
+    "platform_id": "gbc",
+    "title_ja": "ストリートファイターALPHA",
+    "title_ko": "스트리트 파이터 알파",
+    "title_ko_kind": "translated",
+    "release_jp": "2001-03-30",
+    "release_precision": "day",
+    "publisher": "カプコン",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://ja.wikipedia.org/wiki/ゲームボーイカラーのゲームタイトル一覧"
+    ],
+    "release_format": "카트리지",
+    "gb_compatibility": "exclusive"
+  },
+  {
+    "catalog_key": "gbc-jp-exp003-0008",
+    "platform_id": "gbc",
+    "title_ja": "ドキ×ドキさせて!!",
+    "title_ko": "두근두근하게 해줘!!",
+    "title_ko_kind": "translated",
+    "release_jp": "2001-10-26",
+    "release_precision": "day",
+    "publisher": "ビクターインタラクティブソフトウェア",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://ja.wikipedia.org/wiki/ゲームボーイカラーのゲームタイトル一覧"
+    ],
+    "release_format": "카트리지",
+    "gb_compatibility": "exclusive"
+  },
+  {
+    "catalog_key": "gbc-jp-exp003-0009",
+    "platform_id": "gbc",
+    "title_ja": "仰天人間バトシーラー ドクトル・ガイの野望",
+    "title_ko": "경악 인간 배틀 실러 닥터 가이의 야망",
+    "title_ko_kind": "translated",
+    "release_jp": "2001-11-01",
+    "release_precision": "day",
+    "publisher": "コナミ",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://ja.wikipedia.org/wiki/ゲームボーイカラーのゲームタイトル一覧"
+    ],
+    "release_format": "카트리지",
+    "gb_compatibility": "exclusive"
+  },
+  {
+    "catalog_key": "gbc-jp-exp003-0010",
+    "platform_id": "gbc",
+    "title_ja": "バグサイト アルファ",
+    "title_ko": "버그사이트 알파",
+    "title_ko_kind": "translated",
+    "release_jp": "2001-11-02",
+    "release_precision": "day",
+    "publisher": "スマイルソフト",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://ja.wikipedia.org/wiki/ゲームボーイカラーのゲームタイトル一覧"
+    ],
+    "release_format": "카트리지",
+    "gb_compatibility": "exclusive"
+  },
+  {
+    "catalog_key": "gbc-jp-exp003-0011",
+    "platform_id": "gbc",
+    "title_ja": "バグサイト ベータ",
+    "title_ko": "버그사이트 베타",
+    "title_ko_kind": "translated",
+    "release_jp": "2001-11-02",
+    "release_precision": "day",
+    "publisher": "スマイルソフト",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://ja.wikipedia.org/wiki/ゲームボーイカラーのゲームタイトル一覧"
+    ],
+    "release_format": "카트리지",
+    "gb_compatibility": "exclusive"
+  },
+  {
+    "catalog_key": "gbc-jp-exp003-0012",
+    "platform_id": "gbc",
+    "title_ja": "ポケットキング",
+    "title_ko": "포켓 킹",
+    "title_ko_kind": "translated",
+    "release_jp": "2001-02-23",
+    "release_precision": "day",
+    "publisher": "ナムコ",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://ja.wikipedia.org/wiki/ゲームボーイカラーのゲームタイトル一覧"
+    ],
+    "release_format": "카트리지",
+    "gb_compatibility": "compatible"
+  },
+  {
+    "catalog_key": "gbc-jp-exp003-0013",
+    "platform_id": "gbc",
+    "title_ja": "ドラえもん きみとペットの物語",
+    "title_ko": "도라에몽 너와 반려동물 이야기",
+    "title_ko_kind": "translated",
+    "release_jp": "2001-03-16",
+    "release_precision": "day",
+    "publisher": "エポック社",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://ja.wikipedia.org/wiki/ゲームボーイカラーのゲームタイトル一覧"
+    ],
+    "release_format": "카트리지",
+    "gb_compatibility": "compatible"
+  },
+  {
+    "catalog_key": "gbc-jp-exp003-0014",
+    "platform_id": "gbc",
+    "title_ja": "From TV animation ONE PIECE 夢のルフィ海賊団誕生!",
+    "title_ko": "원피스 꿈의 루피 해적단 탄생!",
+    "title_ko_kind": "translated",
+    "release_jp": "2001-04-27",
+    "release_precision": "day",
+    "publisher": "バンプレスト",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://ja.wikipedia.org/wiki/ゲームボーイカラーのゲームタイトル一覧"
+    ],
+    "release_format": "카트리지",
+    "gb_compatibility": "compatible"
+  },
+  {
+    "catalog_key": "gbc-jp-exp003-0015",
+    "platform_id": "gbc",
+    "title_ja": "DT Lords of Genomes",
+    "title_ko": "DT 로즈 오브 지놈스",
+    "title_ko_kind": "translated",
+    "release_jp": "2001-05-25",
+    "release_precision": "day",
+    "publisher": "メディアファクトリー",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://ja.wikipedia.org/wiki/ゲームボーイカラーのゲームタイトル一覧"
+    ],
+    "release_format": "카트리지",
+    "gb_compatibility": "compatible"
+  },
+  {
+    "catalog_key": "gbc-jp-exp003-0016",
+    "platform_id": "gbc",
+    "title_ja": "名探偵コナン 呪われた航路",
+    "title_ko": "명탐정 코난 저주받은 항로",
+    "title_ko_kind": "translated",
+    "release_jp": "2001-06-01",
+    "release_precision": "day",
+    "publisher": "バンプレスト",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://ja.wikipedia.org/wiki/ゲームボーイカラーのゲームタイトル一覧"
+    ],
+    "release_format": "카트리지",
+    "gb_compatibility": "compatible"
+  },
+  {
+    "catalog_key": "gbc-jp-exp003-0017",
+    "platform_id": "gbc",
+    "title_ja": "将棋3",
+    "title_ko": "쇼기 3",
+    "title_ko_kind": "translated",
+    "release_jp": "2001-12-24",
+    "release_precision": "day",
+    "publisher": "ポニーキャニオン",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://ja.wikipedia.org/wiki/ゲームボーイカラーのゲームタイトル一覧"
+    ],
+    "release_format": "카트리지",
+    "gb_compatibility": "compatible"
+  },
+  {
+    "catalog_key": "gbc-jp-exp003-0018",
+    "platform_id": "gbc",
+    "title_ja": "超GALS! 寿蘭2 〜ミラクル→ゲッティング〜",
+    "title_ko": "초 GALS! 고토부키 란 2 ~미라클→게팅~",
+    "title_ko_kind": "translated",
+    "release_jp": "2002-02-07",
+    "release_precision": "day",
+    "publisher": "コナミ",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://ja.wikipedia.org/wiki/ゲームボーイカラーのゲームタイトル一覧"
+    ],
+    "release_format": "카트리지",
+    "gb_compatibility": "exclusive"
+  },
+  {
+    "catalog_key": "gbc-jp-exp003-0019",
+    "platform_id": "gbc",
+    "title_ja": "Dr.リンにきいてみて! 恋のリン風水!",
+    "title_ko": "닥터 린에게 물어봐! 사랑의 린 풍수!",
+    "title_ko_kind": "translated",
+    "release_jp": "2002-02-21",
+    "release_precision": "day",
+    "publisher": "ハドソン",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://ja.wikipedia.org/wiki/ゲームボーイカラーのゲームタイトル一覧"
+    ],
+    "release_format": "카트리지",
+    "gb_compatibility": "exclusive"
+  },
+  {
+    "catalog_key": "gbc-jp-exp003-0020",
+    "platform_id": "gbc",
+    "title_ja": "ハローキティのハッピーハウス",
+    "title_ko": "헬로키티의 해피 하우스",
+    "title_ko_kind": "translated",
+    "release_jp": "2002-03-02",
+    "release_precision": "day",
+    "publisher": "エム・ティー・オー",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://ja.wikipedia.org/wiki/ゲームボーイカラーのゲームタイトル一覧"
+    ],
+    "release_format": "카트리지",
+    "gb_compatibility": "exclusive"
+  },
+  {
+    "catalog_key": "gbc-jp-exp003-0021",
+    "platform_id": "gbc",
+    "title_ja": "モン★スタートラベラー",
+    "title_ko": "몬★스타 트래블러",
+    "title_ko_kind": "translated",
+    "release_jp": "2002-03-08",
+    "release_precision": "day",
+    "publisher": "タイトー",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://ja.wikipedia.org/wiki/ゲームボーイカラーのゲームタイトル一覧"
+    ],
+    "release_format": "카트리지",
+    "gb_compatibility": "exclusive"
+  },
+  {
+    "catalog_key": "gbc-jp-exp003-0022",
+    "platform_id": "gbc",
+    "title_ja": "BIOHAZARD GAIDEN",
+    "title_ko": "바이오하자드 외전",
+    "title_ko_kind": "translated",
+    "release_jp": "2002-03-29",
+    "release_precision": "day",
+    "publisher": "カプコン",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://ja.wikipedia.org/wiki/ゲームボーイカラーのゲームタイトル一覧"
+    ],
+    "release_format": "카트리지",
+    "gb_compatibility": "exclusive"
+  },
+  {
+    "catalog_key": "gbc-jp-exp003-0023",
+    "platform_id": "gbc",
+    "title_ja": "あざらし戦隊イナズマ 〜どきどき大作戦!?〜",
+    "title_ko": "물범전대 이나즈마 ~두근두근 대작전!?~",
+    "title_ko_kind": "translated",
+    "release_jp": "2002-03-29",
+    "release_precision": "day",
+    "publisher": "オメガ・プロジェクト",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://ja.wikipedia.org/wiki/ゲームボーイカラーのゲームタイトル一覧"
+    ],
+    "release_format": "카트리지",
+    "gb_compatibility": "exclusive"
+  },
+  {
+    "catalog_key": "gbc-jp-exp003-0024",
+    "platform_id": "gbc",
+    "title_ja": "なかよしクッキングシリーズ5 こむぎちゃんのケーキをつくろう!",
+    "title_ko": "사이좋은 쿠킹 시리즈 5 코무기짱의 케이크를 만들자!",
+    "title_ko_kind": "translated",
+    "release_jp": "2002-04-05",
+    "release_precision": "day",
+    "publisher": "エム・ティー・オー",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://ja.wikipedia.org/wiki/ゲームボーイカラーのゲームタイトル一覧"
+    ],
+    "release_format": "카트리지",
+    "gb_compatibility": "exclusive"
+  },
+  {
+    "catalog_key": "gbc-jp-exp003-0025",
+    "platform_id": "gbc",
+    "title_ja": "冒険!ドンドコ島",
+    "title_ko": "모험! 돈도코섬",
+    "title_ko_kind": "translated",
+    "release_jp": "2002-04-18",
+    "release_precision": "day",
+    "publisher": "グローバル・A・エンタテインメント",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://ja.wikipedia.org/wiki/ゲームボーイカラーのゲームタイトル一覧"
+    ],
+    "release_format": "카트리지",
+    "gb_compatibility": "exclusive"
+  },
+  {
+    "catalog_key": "gbc-jp-exp003-0026",
+    "platform_id": "gbc",
+    "title_ja": "わたしのレストラン",
+    "title_ko": "나의 레스토랑",
+    "title_ko_kind": "translated",
+    "release_jp": "2002-04-26",
+    "release_precision": "day",
+    "publisher": "キラット",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://ja.wikipedia.org/wiki/ゲームボーイカラーのゲームタイトル一覧"
+    ],
+    "release_format": "카트리지",
+    "gb_compatibility": "exclusive"
+  },
+  {
+    "catalog_key": "gbc-jp-exp003-0027",
+    "platform_id": "gbc",
+    "title_ja": "昆虫ファイターズ",
+    "title_ko": "곤충 파이터즈",
+    "title_ko_kind": "translated",
+    "release_jp": "2002-07-26",
+    "release_precision": "day",
+    "publisher": "デジタルキッズ",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://ja.wikipedia.org/wiki/ゲームボーイカラーのゲームタイトル一覧"
+    ],
+    "release_format": "카트리지",
+    "gb_compatibility": "exclusive"
+  },
+  {
+    "catalog_key": "gbc-jp-exp003-0028",
+    "platform_id": "gbc",
+    "title_ja": "ドラゴンボールZ 伝説の超戦士たち",
+    "title_ko": "드래곤볼 Z 전설의 초전사들",
+    "title_ko_kind": "translated",
+    "release_jp": "2002-08-09",
+    "release_precision": "day",
+    "publisher": "バンプレスト",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://ja.wikipedia.org/wiki/ゲームボーイカラーのゲームタイトル一覧"
+    ],
+    "release_format": "카트리지",
+    "gb_compatibility": "exclusive"
+  },
+  {
+    "catalog_key": "gbc-jp-exp003-0029",
+    "platform_id": "gbc",
+    "title_ja": "ハムスター物語GB+マジハームの魔法少女",
+    "title_ko": "햄스터 이야기 GB + 매지햄의 마법소녀",
+    "title_ko_kind": "translated",
+    "release_jp": "2002-08-09",
+    "release_precision": "day",
+    "publisher": "カルチャーブレーン",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://ja.wikipedia.org/wiki/ゲームボーイカラーのゲームタイトル一覧"
+    ],
+    "release_format": "카트리지",
+    "gb_compatibility": "exclusive"
+  },
+  {
+    "catalog_key": "gbc-jp-exp003-0030",
+    "platform_id": "gbc",
+    "title_ja": "ドラえもんのクイズボーイ2",
+    "title_ko": "도라에몽의 퀴즈 보이 2",
+    "title_ko_kind": "translated",
+    "release_jp": "2002-10-04",
+    "release_precision": "day",
+    "publisher": "小学館",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://ja.wikipedia.org/wiki/ゲームボーイカラーのゲームタイトル一覧"
+    ],
+    "release_format": "카트리지",
+    "gb_compatibility": "exclusive"
+  },
+  {
+    "catalog_key": "gbc-jp-exp003-0031",
+    "platform_id": "gbc",
+    "title_ja": "From TV animation ONE PIECE 幻のグランドライン冒険記!",
+    "title_ko": "원피스 환상의 그랜드라인 모험기!",
+    "title_ko_kind": "translated",
+    "release_jp": "2002-06-28",
+    "release_precision": "day",
+    "publisher": "バンプレスト",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://ja.wikipedia.org/wiki/ゲームボーイカラーのゲームタイトル一覧"
+    ],
+    "release_format": "카트리지",
+    "gb_compatibility": "compatible"
+  }
+]
