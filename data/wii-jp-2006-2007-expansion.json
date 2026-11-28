@@ -1,0 +1,1410 @@
+[
+  {
+    "catalog_key": "wii-jp-early-0001",
+    "platform_id": "wii",
+    "title_ja": "クレヨンしんちゃん 最強家族カスカベキング うぃ〜",
+    "title_ko": "크레용 신짱 최강 가족 카스카베 킹 Wii",
+    "title_ko_kind": "translated",
+    "release_jp": "2006-12-02",
+    "release_precision": "day",
+    "publisher": "バンプレスト",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-early-0002",
+    "platform_id": "wii",
+    "title_ja": "GT pro series",
+    "title_ko": "GT 프로 시리즈",
+    "title_ko_kind": "translated",
+    "release_jp": "2007-01-11",
+    "release_precision": "day",
+    "publisher": "エム・ティー・オー",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-early-0003",
+    "platform_id": "wii",
+    "title_ja": "ボンバーマンランド Wii",
+    "title_ko": "봄버맨 랜드 Wii",
+    "title_ko_kind": "translated",
+    "release_jp": "2007-03-08",
+    "release_precision": "day",
+    "publisher": "ハドソン",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-early-0004",
+    "platform_id": "wii",
+    "title_ja": "ジーワンジョッキーWii",
+    "title_ko": "G1 조키 Wii",
+    "title_ko_kind": "translated",
+    "release_jp": "2007-03-15",
+    "release_precision": "day",
+    "publisher": "コーエー",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-early-0005",
+    "platform_id": "wii",
+    "title_ja": "ソニックと秘密のリング",
+    "title_ko": "소닉과 비밀의 링",
+    "title_ko_kind": "translated",
+    "release_jp": "2007-03-15",
+    "release_precision": "day",
+    "publisher": "セガ",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-early-0006",
+    "platform_id": "wii",
+    "title_ja": "スポンジ・ボブ",
+    "title_ko": "스폰지밥",
+    "title_ko_kind": "translated",
+    "release_jp": "2007-03-15",
+    "release_precision": "day",
+    "publisher": "THQジャパン",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-early-0007",
+    "platform_id": "wii",
+    "title_ja": "三國志11 withパワーアップキット",
+    "title_ko": "삼국지 11 with 파워업 키트",
+    "title_ko_kind": "translated",
+    "release_jp": "2007-03-21",
+    "release_precision": "day",
+    "publisher": "コーエー",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-early-0008",
+    "platform_id": "wii",
+    "title_ja": "SUDOKU 数独",
+    "title_ko": "스도쿠",
+    "title_ko_kind": "translated",
+    "release_jp": "2007-03-21",
+    "release_precision": "day",
+    "publisher": "ハドソン",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-early-0009",
+    "platform_id": "wii",
+    "title_ja": "カーズ",
+    "title_ko": "카",
+    "title_ko_kind": "translated",
+    "release_jp": "2007-03-22",
+    "release_precision": "day",
+    "publisher": "THQジャパン",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-early-0010",
+    "platform_id": "wii",
+    "title_ja": "めざせ!!釣りマスター",
+    "title_ko": "목표는!! 낚시 마스터",
+    "title_ko_kind": "translated",
+    "release_jp": "2007-03-29",
+    "release_precision": "day",
+    "publisher": "ハドソン",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-early-0011",
+    "platform_id": "wii",
+    "title_ja": "バーンヤード 〜主役はオレ、牛〜",
+    "title_ko": "반야드 ~주인공은 나, 소~",
+    "title_ko_kind": "translated",
+    "release_jp": "2007-04-05",
+    "release_precision": "day",
+    "publisher": "THQジャパン",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-early-0012",
+    "platform_id": "wii",
+    "title_ja": "ふるふるぱーく",
+    "title_ko": "후루후루 파크",
+    "title_ko_kind": "translated",
+    "release_jp": "2007-04-19",
+    "release_precision": "day",
+    "publisher": "タイトー",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-early-0013",
+    "platform_id": "wii",
+    "title_ja": "ONE PIECE アンリミテッドアドベンチャー",
+    "title_ko": "원피스 언리미티드 어드벤처",
+    "title_ko_kind": "translated",
+    "release_jp": "2007-04-26",
+    "release_precision": "day",
+    "publisher": "バンダイナムコゲームス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-early-0014",
+    "platform_id": "wii",
+    "title_ja": "THE DOG ISLAND ひとつの花の物語",
+    "title_ko": "더 도그 아일랜드 한 송이 꽃 이야기",
+    "title_ko_kind": "translated",
+    "release_jp": "2007-04-26",
+    "release_precision": "day",
+    "publisher": "ユークス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-early-0015",
+    "platform_id": "wii",
+    "title_ja": "マーベル アルティメット アライアンス",
+    "title_ko": "마블 얼티밋 얼라이언스",
+    "title_ko_kind": "translated",
+    "release_jp": "2007-05-17",
+    "release_precision": "day",
+    "publisher": "インターチャネル・ホロン",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-early-0016",
+    "platform_id": "wii",
+    "title_ja": "名探偵コナン 追憶の幻想",
+    "title_ko": "명탐정 코난 추억의 환상",
+    "title_ko_kind": "translated",
+    "release_jp": "2007-05-17",
+    "release_precision": "day",
+    "publisher": "マーベラスインタラクティブ",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-early-0017",
+    "platform_id": "wii",
+    "title_ja": "実戦パチスロ・パチンコ必勝法!Sammy's Collection 北斗の拳 Wii",
+    "title_ko": "실전 파치슬로·파친코 필승법! 새미 컬렉션 북두의 권 Wii",
+    "title_ko_kind": "translated",
+    "release_jp": "2007-05-24",
+    "release_precision": "day",
+    "publisher": "セガ",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-early-0018",
+    "platform_id": "wii",
+    "title_ja": "バイオハザード4 Wii edition",
+    "title_ko": "바이오하자드 4 Wii 에디션",
+    "title_ko_kind": "translated",
+    "release_jp": "2007-05-31",
+    "release_precision": "day",
+    "publisher": "カプコン",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-early-0019",
+    "platform_id": "wii",
+    "title_ja": "パイレーツ・オブ・カリビアン/ワールド・エンド",
+    "title_ko": "캐리비안의 해적: 세상의 끝에서",
+    "title_ko_kind": "translated",
+    "release_jp": "2007-06-07",
+    "release_precision": "day",
+    "publisher": "ディズニー・インタラクティブ・スタジオ",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-early-0020",
+    "platform_id": "wii",
+    "title_ja": "牧場物語 やすらぎの樹",
+    "title_ko": "목장이야기 평온의 나무",
+    "title_ko_kind": "translated",
+    "release_jp": "2007-06-07",
+    "release_precision": "day",
+    "publisher": "マーベラスインタラクティブ",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-early-0021",
+    "platform_id": "wii",
+    "title_ja": "ネギま!? ネオ・パクティオーファイト!!",
+    "title_ko": "네기마!? 네오 팍티오 파이트!!",
+    "title_ko_kind": "translated",
+    "release_jp": "2007-06-14",
+    "release_precision": "day",
+    "publisher": "マーベラスインタラクティブ",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-early-0022",
+    "platform_id": "wii",
+    "title_ja": "はじめの一歩 レボリューション",
+    "title_ko": "더 파이팅 레볼루션",
+    "title_ko_kind": "translated",
+    "release_jp": "2007-06-21",
+    "release_precision": "day",
+    "publisher": "AQインタラクティブ",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-early-0023",
+    "platform_id": "wii",
+    "title_ja": "Go!Go!ミノン",
+    "title_ko": "고! 고! 미논",
+    "title_ko_kind": "translated",
+    "release_jp": "2007-06-21",
+    "release_precision": "day",
+    "publisher": "サクセス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-early-0024",
+    "platform_id": "wii",
+    "title_ja": "ドンキーコング たるジェットレース",
+    "title_ko": "동키콩 타루 제트 레이스",
+    "title_ko_kind": "translated",
+    "release_jp": "2007-06-28",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "japan_released": true,
+    "nintendo_published": true,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-early-0025",
+    "platform_id": "wii",
+    "title_ja": "ドラゴンクエストソード 仮面の女王と鏡の塔",
+    "title_ko": "드래곤 퀘스트 소드 가면의 여왕과 거울의 탑",
+    "title_ko_kind": "translated",
+    "release_jp": "2007-07-12",
+    "release_precision": "day",
+    "publisher": "スクウェア・エニックス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-early-0026",
+    "platform_id": "wii",
+    "title_ja": "実況パワフルプロ野球Wii",
+    "title_ko": "실황 파워풀 프로야구 Wii",
+    "title_ko_kind": "translated",
+    "release_jp": "2007-07-19",
+    "release_precision": "day",
+    "publisher": "コナミデジタルエンタテインメント",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-early-0027",
+    "platform_id": "wii",
+    "title_ja": "桃太郎電鉄16 北海道大移動の巻!",
+    "title_ko": "모모타로 전철 16 홋카이도 대이동 편!",
+    "title_ko_kind": "translated",
+    "release_jp": "2007-07-19",
+    "release_precision": "day",
+    "publisher": "ハドソン",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-early-0028",
+    "platform_id": "wii",
+    "title_ja": "GUILTY GEAR XX Λ CORE -ACCENT CORE-",
+    "title_ko": "길티 기어 XX 액센트 코어",
+    "title_ko_kind": "translated",
+    "release_jp": "2007-07-26",
+    "release_precision": "day",
+    "publisher": "アークシステムワークス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-early-0029",
+    "platform_id": "wii",
+    "title_ja": "Dewy's Adventure 水精デューイの大冒険!!",
+    "title_ko": "듀이의 어드벤처 물의 정령 듀이의 대모험!!",
+    "title_ko_kind": "translated",
+    "release_jp": "2007-07-26",
+    "release_precision": "day",
+    "publisher": "コナミデジタルエンタテインメント",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-early-0030",
+    "platform_id": "wii",
+    "title_ja": "ぷよぷよ! Puyopuyo 15th anniversary",
+    "title_ko": "뿌요뿌요! 15주년 기념",
+    "title_ko_kind": "translated",
+    "release_jp": "2007-07-26",
+    "release_precision": "day",
+    "publisher": "セガ",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-early-0031",
+    "platform_id": "wii",
+    "title_ja": "ジグソーパズル きょうのわんこ",
+    "title_ko": "직소 퍼즐 오늘의 강아지",
+    "title_ko_kind": "translated",
+    "release_jp": "2007-07-26",
+    "release_precision": "day",
+    "publisher": "ハドソン",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-early-0032",
+    "platform_id": "wii",
+    "title_ja": "機動戦士ガンダム MS戦線0079",
+    "title_ko": "기동전사 건담 MS 전선 0079",
+    "title_ko_kind": "translated",
+    "release_jp": "2007-07-26",
+    "release_precision": "day",
+    "publisher": "バンダイナムコゲームス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-early-0033",
+    "platform_id": "wii",
+    "title_ja": "FOREVER BLUE",
+    "title_ko": "포에버 블루",
+    "title_ko_kind": "translated",
+    "release_jp": "2007-08-02",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "japan_released": true,
+    "nintendo_published": true,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-early-0034",
+    "platform_id": "wii",
+    "title_ja": "ハリー・ポッターと不死鳥の騎士団",
+    "title_ko": "해리 포터와 불사조 기사단",
+    "title_ko_kind": "translated",
+    "release_jp": "2007-08-02",
+    "release_precision": "day",
+    "publisher": "エレクトロニック・アーツ",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-early-0035",
+    "platform_id": "wii",
+    "title_ja": "レミーのおいしいレストラン",
+    "title_ko": "라따뚜이",
+    "title_ko_kind": "translated",
+    "release_jp": "2007-08-02",
+    "release_precision": "day",
+    "publisher": "THQジャパン",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-early-0036",
+    "platform_id": "wii",
+    "title_ja": "しゃるうぃ〜☆たころん",
+    "title_ko": "셸 위☆타코론",
+    "title_ko_kind": "translated",
+    "release_jp": "2007-08-23",
+    "release_precision": "day",
+    "publisher": "コンパイルハート",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-early-0037",
+    "platform_id": "wii",
+    "title_ja": "新・中華大仙 マイケルとメイメイの冒険",
+    "title_ko": "신 중화대선 마이클과 메이메이의 모험",
+    "title_ko_kind": "translated",
+    "release_jp": "2007-09-06",
+    "release_precision": "day",
+    "publisher": "スターフィッシュ・エスディ",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-early-0038",
+    "platform_id": "wii",
+    "title_ja": "SSXブラー",
+    "title_ko": "SSX 블러",
+    "title_ko_kind": "translated",
+    "release_jp": "2007-09-13",
+    "release_precision": "day",
+    "publisher": "エレクトロニック・アーツ",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-early-0039",
+    "platform_id": "wii",
+    "title_ja": "戦国無双KATANA",
+    "title_ko": "전국무쌍 KATANA",
+    "title_ko_kind": "translated",
+    "release_jp": "2007-09-20",
+    "release_precision": "day",
+    "publisher": "コーエー",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-early-0040",
+    "platform_id": "wii",
+    "title_ja": "バスフィッシングWii 〜ロクマル伝説〜",
+    "title_ko": "배스 피싱 Wii ~60cm 전설~",
+    "title_ko_kind": "translated",
+    "release_jp": "2007-09-27",
+    "release_precision": "day",
+    "publisher": "アークシステムワークス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-early-0041",
+    "platform_id": "wii",
+    "title_ja": "ぼくとシムのまち",
+    "title_ko": "나와 심의 마을",
+    "title_ko_kind": "translated",
+    "release_jp": "2007-09-27",
+    "release_precision": "day",
+    "publisher": "エレクトロニック・アーツ",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-early-0042",
+    "platform_id": "wii",
+    "title_ja": "結界師 黒芒楼の影",
+    "title_ko": "결계사 흑망루의 그림자",
+    "title_ko_kind": "translated",
+    "release_jp": "2007-09-27",
+    "release_precision": "day",
+    "publisher": "バンダイナムコゲームス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-early-0043",
+    "platform_id": "wii",
+    "title_ja": "実況パワフルメジャーリーグ2 Wii",
+    "title_ko": "실황 파워풀 메이저리그 2 Wii",
+    "title_ko_kind": "translated",
+    "release_jp": "2007-10-04",
+    "release_precision": "day",
+    "publisher": "コナミデジタルエンタテインメント",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-early-0044",
+    "platform_id": "wii",
+    "title_ja": "ドラゴンボールZ Sparking! METEOR",
+    "title_ko": "드래곤볼 Z 스파킹! 메테오",
+    "title_ko_kind": "translated",
+    "release_jp": "2007-10-04",
+    "release_precision": "day",
+    "publisher": "バンダイナムコゲームス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-early-0045",
+    "platform_id": "wii",
+    "title_ja": "宝島Z バルバロスの秘宝",
+    "title_ko": "보물섬 Z 바르바로스의 비보",
+    "title_ko_kind": "translated",
+    "release_jp": "2007-10-25",
+    "release_precision": "day",
+    "publisher": "カプコン",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-early-0046",
+    "platform_id": "wii",
+    "title_ja": "Dance Dance Revolution HOTTEST PARTY",
+    "title_ko": "댄스 댄스 레볼루션 하티스트 파티",
+    "title_ko_kind": "translated",
+    "release_jp": "2007-10-25",
+    "release_precision": "day",
+    "publisher": "コナミデジタルエンタテインメント",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-early-0047",
+    "platform_id": "wii",
+    "title_ja": "ゴースト・スカッド",
+    "title_ko": "고스트 스쿼드",
+    "title_ko_kind": "translated",
+    "release_jp": "2007-10-25",
+    "release_precision": "day",
+    "publisher": "セガ",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-early-0048",
+    "platform_id": "wii",
+    "title_ja": "SIMPLE Wiiシリーズ Vol.1 THE みんなでカート・レース",
+    "title_ko": "심플 Wii 시리즈 Vol.1 THE 다 함께 카트 레이스",
+    "title_ko_kind": "translated",
+    "release_jp": "2007-10-25",
+    "release_precision": "day",
+    "publisher": "ディースリー・パブリッシャー",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-early-0049",
+    "platform_id": "wii",
+    "title_ja": "SIMPLE Wiiシリーズ Vol.2 THE みんなでバス釣り大会",
+    "title_ko": "심플 Wii 시리즈 Vol.2 THE 다 함께 배스 낚시 대회",
+    "title_ko_kind": "translated",
+    "release_jp": "2007-10-25",
+    "release_precision": "day",
+    "publisher": "ディースリー・パブリッシャー",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-early-0050",
+    "platform_id": "wii",
+    "title_ja": "銀魂 万事屋ちゅ〜ぶ ツッコマブル動画",
+    "title_ko": "은혼 해결사 튜브 츳코미 동영상",
+    "title_ko_kind": "translated",
+    "release_jp": "2007-10-25",
+    "release_precision": "day",
+    "publisher": "バンダイナムコゲームス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-early-0051",
+    "platform_id": "wii",
+    "title_ja": "オプーナ",
+    "title_ko": "오푸나",
+    "title_ko_kind": "translated",
+    "release_jp": "2007-11-01",
+    "release_precision": "day",
+    "publisher": "コーエー",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-early-0052",
+    "platform_id": "wii",
+    "title_ja": "タイガーウッズ PGA TOUR 08",
+    "title_ko": "타이거 우즈 PGA 투어 08",
+    "title_ko_kind": "translated",
+    "release_jp": "2007-11-08",
+    "release_precision": "day",
+    "publisher": "エレクトロニック・アーツ",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-early-0053",
+    "platform_id": "wii",
+    "title_ja": "バイオハザード アンブレラ・クロニクルズ",
+    "title_ko": "바이오하자드 엄브렐러 크로니클즈",
+    "title_ko_kind": "translated",
+    "release_jp": "2007-11-15",
+    "release_precision": "day",
+    "publisher": "カプコン",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-early-0054",
+    "platform_id": "wii",
+    "title_ja": "マリオ&ソニック AT 北京オリンピック",
+    "title_ko": "마리오와 소닉 베이징 올림픽",
+    "title_ko_kind": "translated",
+    "release_jp": "2007-11-22",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "japan_released": true,
+    "nintendo_published": true,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-early-0055",
+    "platform_id": "wii",
+    "title_ja": "ドラゴンブレイド",
+    "title_ko": "드래곤 블레이드",
+    "title_ko_kind": "translated",
+    "release_jp": "2007-11-22",
+    "release_precision": "day",
+    "publisher": "ディースリー・パブリッシャー",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-early-0056",
+    "platform_id": "wii",
+    "title_ja": "ゲゲゲの鬼太郎 妖怪大運動会",
+    "title_ko": "게게게의 키타로 요괴 대운동회",
+    "title_ko_kind": "translated",
+    "release_jp": "2007-11-22",
+    "release_precision": "day",
+    "publisher": "バンダイナムコゲームス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-early-0057",
+    "platform_id": "wii",
+    "title_ja": "戦国BASARA2 英雄外伝(HEROES) ダブルパック",
+    "title_ko": "전국 바사라 2 영웅외전 더블 팩",
+    "title_ko_kind": "translated",
+    "release_jp": "2007-11-29",
+    "release_precision": "day",
+    "publisher": "カプコン",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-early-0058",
+    "platform_id": "wii",
+    "title_ja": "NARUTO -ナルト- 疾風伝 激闘忍者大戦!EX2",
+    "title_ko": "나루토 질풍전 격투 닌자대전! EX 2",
+    "title_ko_kind": "translated",
+    "release_jp": "2007-11-29",
+    "release_precision": "day",
+    "publisher": "タカラトミー",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-early-0059",
+    "platform_id": "wii",
+    "title_ja": "スイングゴルフ パンヤ 2ndショット!",
+    "title_ko": "스윙 골프 팡야 2nd 샷!",
+    "title_ko_kind": "translated",
+    "release_jp": "2007-11-29",
+    "release_precision": "day",
+    "publisher": "テクモ",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-early-0060",
+    "platform_id": "wii",
+    "title_ja": "ドラえもんWii ひみつ道具王決定戦!",
+    "title_ko": "도라에몽 Wii 비밀도구왕 결정전!",
+    "title_ko_kind": "translated",
+    "release_jp": "2007-12-06",
+    "release_precision": "day",
+    "publisher": "セガ",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-early-0061",
+    "platform_id": "wii",
+    "title_ja": "ディズニープリンセス 魔法の世界へ",
+    "title_ko": "디즈니 프린세스 마법의 세계로",
+    "title_ko_kind": "translated",
+    "release_jp": "2007-12-06",
+    "release_precision": "day",
+    "publisher": "ディズニー・インタラクティブ・スタジオ",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-early-0062",
+    "platform_id": "wii",
+    "title_ja": "たまごっちのフリフリ歌劇団",
+    "title_ko": "다마고치의 흔들흔들 가극단",
+    "title_ko_kind": "translated",
+    "release_jp": "2007-12-06",
+    "release_precision": "day",
+    "publisher": "バンダイナムコゲームス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-early-0063",
+    "platform_id": "wii",
+    "title_ja": "はねるのトびらWii ギリギリッス",
+    "title_ko": "하네루노 토비라 Wii 기리기리스",
+    "title_ko_kind": "translated",
+    "release_jp": "2007-12-06",
+    "release_precision": "day",
+    "publisher": "バンダイナムコゲームス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-early-0064",
+    "platform_id": "wii",
+    "title_ja": "みんなで遊ぼう!ナムコカーニバル",
+    "title_ko": "다 함께 놀자! 남코 카니발",
+    "title_ko_kind": "translated",
+    "release_jp": "2007-12-06",
+    "release_precision": "day",
+    "publisher": "バンダイナムコゲームス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-early-0065",
+    "platform_id": "wii",
+    "title_ja": "NO MORE HEROES",
+    "title_ko": "노 모어 히어로즈",
+    "title_ko_kind": "translated",
+    "release_jp": "2007-12-06",
+    "release_precision": "day",
+    "publisher": "マーベラスエンターテイメント",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-early-0066",
+    "platform_id": "wii",
+    "title_ja": "ラビッツ・パーティー リターンズ",
+    "title_ko": "래비드 파티 리턴즈",
+    "title_ko_kind": "translated",
+    "release_jp": "2007-12-06",
+    "release_precision": "day",
+    "publisher": "ユービーアイソフト",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-early-0067",
+    "platform_id": "wii",
+    "title_ja": "式神の城III",
+    "title_ko": "식신의 성 III",
+    "title_ko_kind": "translated",
+    "release_jp": "2007-12-13",
+    "release_precision": "day",
+    "publisher": "アークシステムワークス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-early-0068",
+    "platform_id": "wii",
+    "title_ja": "プチコプターWii アドベンチャーフライト",
+    "title_ko": "쁘띠콥터 Wii 어드벤처 플라이트",
+    "title_ko_kind": "translated",
+    "release_jp": "2007-12-13",
+    "release_precision": "day",
+    "publisher": "アークシステムワークス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-early-0069",
+    "platform_id": "wii",
+    "title_ja": "WE LOVE GOLF!",
+    "title_ko": "위 러브 골프!",
+    "title_ko_kind": "translated",
+    "release_jp": "2007-12-13",
+    "release_precision": "day",
+    "publisher": "カプコン",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-early-0070",
+    "platform_id": "wii",
+    "title_ja": "上海",
+    "title_ko": "상하이",
+    "title_ko_kind": "translated",
+    "release_jp": "2007-12-13",
+    "release_precision": "day",
+    "publisher": "サクセス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-early-0071",
+    "platform_id": "wii",
+    "title_ja": "チョコボの不思議なダンジョン 時忘れの迷宮",
+    "title_ko": "초코보의 이상한 던전 시간을 잊은 미궁",
+    "title_ko_kind": "translated",
+    "release_jp": "2007-12-13",
+    "release_precision": "day",
+    "publisher": "スクウェア・エニックス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-early-0072",
+    "platform_id": "wii",
+    "title_ja": "ナイツ 〜星降る夜の物語〜",
+    "title_ko": "나이츠 ~별이 내리는 밤 이야기~",
+    "title_ko_kind": "translated",
+    "release_jp": "2007-12-13",
+    "release_precision": "day",
+    "publisher": "セガ",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-early-0073",
+    "platform_id": "wii",
+    "title_ja": "ソウルキャリバー レジェンズ",
+    "title_ko": "소울칼리버 레전즈",
+    "title_ko_kind": "translated",
+    "release_jp": "2007-12-13",
+    "release_precision": "day",
+    "publisher": "バンダイナムコゲームス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-early-0074",
+    "platform_id": "wii",
+    "title_ja": "FIFA 08 ワールドクラス サッカー",
+    "title_ko": "FIFA 08 월드 클래스 사커",
+    "title_ko_kind": "translated",
+    "release_jp": "2007-12-20",
+    "release_precision": "day",
+    "publisher": "エレクトロニック・アーツ",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-early-0075",
+    "platform_id": "wii",
+    "title_ja": "実況パワフルプロ野球Wii決定版",
+    "title_ko": "실황 파워풀 프로야구 Wii 결정판",
+    "title_ko_kind": "translated",
+    "release_jp": "2007-12-20",
+    "release_precision": "day",
+    "publisher": "コナミデジタルエンタテインメント",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-early-0076",
+    "platform_id": "wii",
+    "title_ja": "雪ん娘大旋風 〜さゆきとこゆきのひえひえ大騒動〜",
+    "title_ko": "눈 소녀 대선풍 ~사유키와 코유키의 꽁꽁 대소동~",
+    "title_ko_kind": "translated",
+    "release_jp": "2007-12-20",
+    "release_precision": "day",
+    "publisher": "スターフィッシュ・エスディ",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-early-0077",
+    "platform_id": "wii",
+    "title_ja": "スポンジ・ボブとなかまたち トイボッツのこうげき",
+    "title_ko": "스폰지밥과 친구들 토이봇의 공격",
+    "title_ko_kind": "translated",
+    "release_jp": "2007-12-20",
+    "release_precision": "day",
+    "publisher": "THQジャパン",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-early-0078",
+    "platform_id": "wii",
+    "title_ja": "ルイスと未来泥棒 ウィルバーの危険な時間旅行",
+    "title_ko": "루이스와 미래 도둑 윌버의 위험한 시간 여행",
+    "title_ko_kind": "translated",
+    "release_jp": "2007-12-20",
+    "release_precision": "day",
+    "publisher": "ディズニー・インタラクティブ・スタジオ",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-early-0079",
+    "platform_id": "wii",
+    "title_ja": "クレイジークライマーWii",
+    "title_ko": "크레이지 클라이머 Wii",
+    "title_ko_kind": "translated",
+    "release_jp": "2007-12-20",
+    "release_precision": "day",
+    "publisher": "日本システム",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-early-0080",
+    "platform_id": "wii",
+    "title_ja": "にゃんこと魔法のぼうし",
+    "title_ko": "고양이와 마법의 모자",
+    "title_ko_kind": "translated",
+    "release_jp": "2007-12-20",
+    "release_precision": "day",
+    "publisher": "ユービーアイソフト",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-early-0081",
+    "platform_id": "wii",
+    "title_ja": "わんこと魔法のぼうし",
+    "title_ko": "강아지와 마법의 모자",
+    "title_ko_kind": "translated",
+    "release_jp": "2007-12-20",
+    "release_precision": "day",
+    "publisher": "ユービーアイソフト",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-early-0082",
+    "platform_id": "wii",
+    "title_ja": "メタルスラッグコンプリート",
+    "title_ko": "메탈슬러그 컴플리트",
+    "title_ko_kind": "translated",
+    "release_jp": "2007-12-27",
+    "release_precision": "day",
+    "publisher": "SNKプレイモア",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-early-0083",
+    "platform_id": "wii",
+    "title_ja": "人生ゲームWii",
+    "title_ko": "인생 게임 Wii",
+    "title_ko_kind": "translated",
+    "release_jp": "2007-12-27",
+    "release_precision": "day",
+    "publisher": "タカラトミー",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-early-0084",
+    "platform_id": "wii",
+    "title_ja": "SIMPLE Wiiシリーズ Vol.3 遊んで覚える THE パーティー・カジノ",
+    "title_ko": "심플 Wii 시리즈 Vol.3 놀면서 배우는 THE 파티 카지노",
+    "title_ko_kind": "translated",
+    "release_jp": "2007-12-27",
+    "release_precision": "day",
+    "publisher": "ディースリー・パブリッシャー",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-early-0085",
+    "platform_id": "wii",
+    "title_ja": "SIMPLE Wiiシリーズ Vol.4 誰でも遊べる THE シューティング・アクション",
+    "title_ko": "심플 Wii 시리즈 Vol.4 누구나 즐기는 THE 슈팅 액션",
+    "title_ko_kind": "translated",
+    "release_jp": "2007-12-27",
+    "release_precision": "day",
+    "publisher": "ディースリー・パブリッシャー",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-early-0086",
+    "platform_id": "wii",
+    "title_ja": "アニメスロットレボリューション パチスロ「機動戦士ガンダムII 〜哀・戦士編〜」",
+    "title_ko": "애니 슬롯 레볼루션 파치슬로 기동전사 건담 II ~애전사 편~",
+    "title_ko_kind": "translated",
+    "release_jp": "2007-12-27",
+    "release_precision": "day",
+    "publisher": "バンダイナムコゲームス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-early-0087",
+    "platform_id": "wii",
+    "title_ja": "のだめカンタービレ ドリーム☆オーケストラ",
+    "title_ko": "노다메 칸타빌레 드림☆오케스트라",
+    "title_ko_kind": "translated",
+    "release_jp": "2007-12-27",
+    "release_precision": "day",
+    "publisher": "バンダイナムコゲームス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-early-0088",
+    "platform_id": "wii",
+    "title_ja": "財団法人日本漢字能力検定協会公認 漢検Wii 〜漢字王決定戦〜",
+    "title_ko": "일본 한자능력검정협회 공인 한검 Wii ~한자왕 결정전~",
+    "title_ko_kind": "translated",
+    "release_jp": "2007-12-27",
+    "release_precision": "day",
+    "publisher": "ロケットカンパニー",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  }
+]
