@@ -1,0 +1,2244 @@
+[
+  {
+    "catalog_key": "switch-jp-core-0001",
+    "platform_id": "switch",
+    "title_ja": "ゼルダの伝説 ブレス オブ ザ ワイルド",
+    "title_ko": "젤다의 전설 브레스 오브 더 와일드",
+    "title_ko_kind": "translated",
+    "release_jp": "2017-03-03",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "developer": "Nintendo EPD",
+    "nintendo_published": true,
+    "nintendo_developed": true,
+    "japan_released": true,
+    "release_format": "카트리지 / 다운로드",
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games"
+    ]
+  },
+  {
+    "catalog_key": "switch-jp-core-0002",
+    "platform_id": "switch",
+    "title_ja": "1-2-Switch",
+    "title_ko": "원 투 스위치",
+    "title_ko_kind": "translated",
+    "release_jp": "2017-03-03",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "developer": "Nintendo EPD",
+    "nintendo_published": true,
+    "nintendo_developed": true,
+    "japan_released": true,
+    "release_format": "카트리지 / 다운로드",
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games"
+    ]
+  },
+  {
+    "catalog_key": "switch-jp-core-0003",
+    "platform_id": "switch",
+    "title_ja": "いっしょにチョキッと スニッパーズ",
+    "title_ko": "스니퍼클립스",
+    "title_ko_kind": "translated",
+    "release_jp": "2017-03-03",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "developer": "SFB Games",
+    "nintendo_published": true,
+    "nintendo_developed": null,
+    "japan_released": true,
+    "release_format": "다운로드",
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games"
+    ]
+  },
+  {
+    "catalog_key": "switch-jp-core-0004",
+    "platform_id": "switch",
+    "title_ja": "マリオカート8 デラックス",
+    "title_ko": "마리오 카트 8 디럭스",
+    "title_ko_kind": "translated",
+    "release_jp": "2017-04-28",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "developer": "Nintendo EPD",
+    "nintendo_published": true,
+    "nintendo_developed": true,
+    "japan_released": true,
+    "release_format": "카트리지 / 다운로드",
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games"
+    ]
+  },
+  {
+    "catalog_key": "switch-jp-core-0005",
+    "platform_id": "switch",
+    "title_ja": "ARMS",
+    "title_ko": "암즈",
+    "title_ko_kind": "translated",
+    "release_jp": "2017-06-16",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "developer": "Nintendo EPD",
+    "nintendo_published": true,
+    "nintendo_developed": true,
+    "japan_released": true,
+    "release_format": "카트리지 / 다운로드",
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games"
+    ]
+  },
+  {
+    "catalog_key": "switch-jp-core-0006",
+    "platform_id": "switch",
+    "title_ja": "スプラトゥーン2",
+    "title_ko": "스플래툰 2",
+    "title_ko_kind": "translated",
+    "release_jp": "2017-07-21",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "developer": "Nintendo EPD",
+    "nintendo_published": true,
+    "nintendo_developed": true,
+    "japan_released": true,
+    "release_format": "카트리지 / 다운로드",
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games"
+    ]
+  },
+  {
+    "catalog_key": "switch-jp-core-0007",
+    "platform_id": "switch",
+    "title_ja": "ポッ拳 POKKÉN TOURNAMENT DX",
+    "title_ko": "폭권 포켓몬 토너먼트 DX",
+    "title_ko_kind": "translated",
+    "release_jp": "2017-09-22",
+    "release_precision": "day",
+    "publisher": "株式会社ポケモン",
+    "developer": "Bandai Namco Studios",
+    "nintendo_published": false,
+    "nintendo_developed": null,
+    "japan_released": true,
+    "release_format": "카트리지 / 다운로드",
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games"
+    ]
+  },
+  {
+    "catalog_key": "switch-jp-core-0008",
+    "platform_id": "switch",
+    "title_ja": "スーパーマリオ オデッセイ",
+    "title_ko": "슈퍼 마리오 오디세이",
+    "title_ko_kind": "translated",
+    "release_jp": "2017-10-27",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "developer": "Nintendo EPD",
+    "nintendo_published": true,
+    "nintendo_developed": true,
+    "japan_released": true,
+    "release_format": "카트리지 / 다운로드",
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games"
+    ]
+  },
+  {
+    "catalog_key": "switch-jp-core-0009",
+    "platform_id": "switch",
+    "title_ja": "いっしょにチョキッと スニッパーズ プラス",
+    "title_ko": "스니퍼클립스 플러스",
+    "title_ko_kind": "translated",
+    "release_jp": "2017-11-10",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "developer": "SFB Games",
+    "nintendo_published": true,
+    "nintendo_developed": null,
+    "japan_released": true,
+    "release_format": "카트리지 / 다운로드",
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games"
+    ]
+  },
+  {
+    "catalog_key": "switch-jp-core-0010",
+    "platform_id": "switch",
+    "title_ja": "ゼノブレイド2",
+    "title_ko": "제노블레이드 2",
+    "title_ko_kind": "translated",
+    "release_jp": "2017-12-01",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "developer": "Monolith Soft",
+    "nintendo_published": true,
+    "nintendo_developed": null,
+    "japan_released": true,
+    "release_format": "카트리지 / 다운로드",
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games"
+    ]
+  },
+  {
+    "catalog_key": "switch-jp-core-0011",
+    "platform_id": "switch",
+    "title_ja": "カラオケJOYSOUND for Nintendo Switch",
+    "title_ko": "가라오케 JOYSOUND for 닌텐도 스위치",
+    "title_ko_kind": "translated",
+    "release_jp": "2017-12-06",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "developer": null,
+    "nintendo_published": true,
+    "nintendo_developed": null,
+    "japan_released": true,
+    "release_format": "다운로드",
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games"
+    ]
+  },
+  {
+    "catalog_key": "switch-jp-core-0012",
+    "platform_id": "switch",
+    "title_ja": "マリオ+ラビッツ キングダムバトル",
+    "title_ko": "마리오 + 래비드 킹덤 배틀",
+    "title_ko_kind": "translated",
+    "release_jp": "2018-01-18",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "developer": "Ubisoft Paris / Ubisoft Milan",
+    "nintendo_published": true,
+    "nintendo_developed": null,
+    "japan_released": true,
+    "release_format": "카트리지 / 다운로드",
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games"
+    ]
+  },
+  {
+    "catalog_key": "switch-jp-core-0013",
+    "platform_id": "switch",
+    "title_ja": "ベヨネッタ",
+    "title_ko": "베요네타",
+    "title_ko_kind": "translated",
+    "release_jp": "2018-02-17",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "developer": "PlatinumGames",
+    "nintendo_published": true,
+    "nintendo_developed": null,
+    "japan_released": true,
+    "release_format": "카트리지 / 다운로드",
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games"
+    ]
+  },
+  {
+    "catalog_key": "switch-jp-core-0014",
+    "platform_id": "switch",
+    "title_ja": "ベヨネッタ2",
+    "title_ko": "베요네타 2",
+    "title_ko_kind": "translated",
+    "release_jp": "2018-02-17",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "developer": "PlatinumGames",
+    "nintendo_published": true,
+    "nintendo_developed": null,
+    "japan_released": true,
+    "release_format": "카트리지 / 다운로드",
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games"
+    ]
+  },
+  {
+    "catalog_key": "switch-jp-core-0015",
+    "platform_id": "switch",
+    "title_ja": "星のカービィ スターアライズ",
+    "title_ko": "별의 커비 스타 얼라이즈",
+    "title_ko_kind": "translated",
+    "release_jp": "2018-03-16",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "developer": "HAL Laboratory",
+    "nintendo_published": true,
+    "nintendo_developed": null,
+    "japan_released": true,
+    "release_format": "카트리지 / 다운로드",
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games"
+    ]
+  },
+  {
+    "catalog_key": "switch-jp-core-0016",
+    "platform_id": "switch",
+    "title_ja": "Nintendo Labo Toy-Con 01: Variety Kit",
+    "title_ko": "닌텐도 라보 토이콘 01 버라이어티 키트",
+    "title_ko_kind": "translated",
+    "release_jp": "2018-04-20",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "developer": "Nintendo EPD",
+    "nintendo_published": true,
+    "nintendo_developed": true,
+    "japan_released": true,
+    "release_format": "카트리지 / 다운로드",
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games"
+    ]
+  },
+  {
+    "catalog_key": "switch-jp-core-0017",
+    "platform_id": "switch",
+    "title_ja": "Nintendo Labo Toy-Con 02: Robot Kit",
+    "title_ko": "닌텐도 라보 토이콘 02 로봇 키트",
+    "title_ko_kind": "translated",
+    "release_jp": "2018-04-20",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "developer": "Nintendo EPD",
+    "nintendo_published": true,
+    "nintendo_developed": true,
+    "japan_released": true,
+    "release_format": "카트리지 / 다운로드",
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games"
+    ]
+  },
+  {
+    "catalog_key": "switch-jp-core-0018",
+    "platform_id": "switch",
+    "title_ja": "ドンキーコング トロピカルフリーズ",
+    "title_ko": "동키콩 트로피컬 프리즈",
+    "title_ko_kind": "translated",
+    "release_jp": "2018-05-03",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "developer": "Retro Studios",
+    "nintendo_published": true,
+    "nintendo_developed": null,
+    "japan_released": true,
+    "release_format": "카트리지 / 다운로드",
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games"
+    ]
+  },
+  {
+    "catalog_key": "switch-jp-core-0019",
+    "platform_id": "switch",
+    "title_ja": "ポケモンクエスト",
+    "title_ko": "포켓몬 퀘스트",
+    "title_ko_kind": "translated",
+    "release_jp": "2018-05-30",
+    "release_precision": "day",
+    "publisher": "株式会社ポケモン",
+    "developer": "Game Freak",
+    "nintendo_published": false,
+    "nintendo_developed": null,
+    "japan_released": true,
+    "release_format": "다운로드",
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games"
+    ]
+  },
+  {
+    "catalog_key": "switch-jp-core-0020",
+    "platform_id": "switch",
+    "title_ja": "超回転 寿司ストライカー The Way of Sushido",
+    "title_ko": "초회전 스시 스트라이커",
+    "title_ko_kind": "translated",
+    "release_jp": "2018-06-08",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "developer": "indieszero",
+    "nintendo_published": true,
+    "nintendo_developed": null,
+    "japan_released": true,
+    "release_format": "카트리지 / 다운로드",
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games"
+    ]
+  },
+  {
+    "catalog_key": "switch-jp-core-0021",
+    "platform_id": "switch",
+    "title_ja": "マリオテニス エース",
+    "title_ko": "마리오 테니스 에이스",
+    "title_ko_kind": "translated",
+    "release_jp": "2018-06-22",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "developer": "Camelot",
+    "nintendo_published": true,
+    "nintendo_developed": null,
+    "japan_released": true,
+    "release_format": "카트리지 / 다운로드",
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games"
+    ]
+  },
+  {
+    "catalog_key": "switch-jp-core-0022",
+    "platform_id": "switch",
+    "title_ja": "進め!キノピオ隊長",
+    "title_ko": "전진! 키노피오대장",
+    "title_ko_kind": "translated",
+    "release_jp": "2018-07-13",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "developer": "Nintendo EPD / Nintendo Software Technology",
+    "nintendo_published": true,
+    "nintendo_developed": true,
+    "japan_released": true,
+    "release_format": "카트리지 / 다운로드",
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games"
+    ]
+  },
+  {
+    "catalog_key": "switch-jp-core-0023",
+    "platform_id": "switch",
+    "title_ja": "Nintendo Labo Toy-Con 03: Drive Kit",
+    "title_ko": "닌텐도 라보 토이콘 03 드라이브 키트",
+    "title_ko_kind": "translated",
+    "release_jp": "2018-09-14",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "developer": "Nintendo EPD",
+    "nintendo_published": true,
+    "nintendo_developed": true,
+    "japan_released": true,
+    "release_format": "카트리지 / 다운로드",
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games"
+    ]
+  },
+  {
+    "catalog_key": "switch-jp-core-0024",
+    "platform_id": "switch",
+    "title_ja": "ゼノブレイド2 黄金の国イーラ",
+    "title_ko": "제노블레이드 2 황금의 나라 이라",
+    "title_ko_kind": "translated",
+    "release_jp": "2018-09-21",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "developer": "Monolith Soft",
+    "nintendo_published": true,
+    "nintendo_developed": null,
+    "japan_released": true,
+    "release_format": "카트리지 / 다운로드",
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games"
+    ]
+  },
+  {
+    "catalog_key": "switch-jp-core-0025",
+    "platform_id": "switch",
+    "title_ja": "スーパー マリオパーティ",
+    "title_ko": "슈퍼 마리오 파티",
+    "title_ko_kind": "translated",
+    "release_jp": "2018-10-05",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "developer": "NDcube",
+    "nintendo_published": true,
+    "nintendo_developed": null,
+    "japan_released": true,
+    "release_format": "카트리지 / 다운로드",
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games"
+    ]
+  },
+  {
+    "catalog_key": "switch-jp-core-0026",
+    "platform_id": "switch",
+    "title_ja": "ポケットモンスター Let's Go! ピカチュウ",
+    "title_ko": "포켓몬스터 레츠고! 피카츄",
+    "title_ko_kind": "translated",
+    "release_jp": "2018-11-16",
+    "release_precision": "day",
+    "publisher": "株式会社ポケモン",
+    "developer": "Game Freak",
+    "nintendo_published": false,
+    "nintendo_developed": null,
+    "japan_released": true,
+    "release_format": "카트리지 / 다운로드",
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games"
+    ]
+  },
+  {
+    "catalog_key": "switch-jp-core-0027",
+    "platform_id": "switch",
+    "title_ja": "ポケットモンスター Let's Go! イーブイ",
+    "title_ko": "포켓몬스터 레츠고! 이브이",
+    "title_ko_kind": "translated",
+    "release_jp": "2018-11-16",
+    "release_precision": "day",
+    "publisher": "株式会社ポケモン",
+    "developer": "Game Freak",
+    "nintendo_published": false,
+    "nintendo_developed": null,
+    "japan_released": true,
+    "release_format": "카트리지 / 다운로드",
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games"
+    ]
+  },
+  {
+    "catalog_key": "switch-jp-core-0028",
+    "platform_id": "switch",
+    "title_ja": "大乱闘スマッシュブラザーズ SPECIAL",
+    "title_ko": "슈퍼 스매시브라더스 얼티밋",
+    "title_ko_kind": "translated",
+    "release_jp": "2018-12-07",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "developer": "Bandai Namco Studios / Sora Ltd.",
+    "nintendo_published": true,
+    "nintendo_developed": null,
+    "japan_released": true,
+    "release_format": "카트리지 / 다운로드",
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games"
+    ]
+  },
+  {
+    "catalog_key": "switch-jp-core-0029",
+    "platform_id": "switch",
+    "title_ja": "New スーパーマリオブラザーズ U デラックス",
+    "title_ko": "뉴 슈퍼 마리오브라더스 U 디럭스",
+    "title_ko_kind": "translated",
+    "release_jp": "2019-01-11",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "developer": "Nintendo EPD",
+    "nintendo_published": true,
+    "nintendo_developed": true,
+    "japan_released": true,
+    "release_format": "카트리지 / 다운로드",
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games"
+    ]
+  },
+  {
+    "catalog_key": "switch-jp-core-0030",
+    "platform_id": "switch",
+    "title_ja": "TETRIS 99",
+    "title_ko": "테트리스 99",
+    "title_ko_kind": "translated",
+    "release_jp": "2019-02-14",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "developer": "Arika",
+    "nintendo_published": true,
+    "nintendo_developed": null,
+    "japan_released": true,
+    "release_format": "다운로드",
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games"
+    ]
+  },
+  {
+    "catalog_key": "switch-jp-core-0031",
+    "platform_id": "switch",
+    "title_ja": "ヨッシークラフトワールド",
+    "title_ko": "요시 크래프트 월드",
+    "title_ko_kind": "translated",
+    "release_jp": "2019-03-29",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "developer": "Good-Feel",
+    "nintendo_published": true,
+    "nintendo_developed": null,
+    "japan_released": true,
+    "release_format": "카트리지 / 다운로드",
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games"
+    ]
+  },
+  {
+    "catalog_key": "switch-jp-core-0032",
+    "platform_id": "switch",
+    "title_ja": "Nintendo Labo Toy-Con 04: VR Kit",
+    "title_ko": "닌텐도 라보 토이콘 04 VR 키트",
+    "title_ko_kind": "translated",
+    "release_jp": "2019-04-12",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "developer": "Nintendo EPD",
+    "nintendo_published": true,
+    "nintendo_developed": true,
+    "japan_released": true,
+    "release_format": "카트리지 / 다운로드",
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games"
+    ]
+  },
+  {
+    "catalog_key": "switch-jp-core-0033",
+    "platform_id": "switch",
+    "title_ja": "ハコボーイ!&ハコガール!",
+    "title_ko": "하코보이! & 하코걸!",
+    "title_ko_kind": "translated",
+    "release_jp": "2019-04-26",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "developer": "HAL Laboratory",
+    "nintendo_published": true,
+    "nintendo_developed": null,
+    "japan_released": true,
+    "release_format": "다운로드",
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games"
+    ]
+  },
+  {
+    "catalog_key": "switch-jp-core-0034",
+    "platform_id": "switch",
+    "title_ja": "スーパーマリオメーカー 2",
+    "title_ko": "슈퍼 마리오 메이커 2",
+    "title_ko_kind": "translated",
+    "release_jp": "2019-06-28",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "developer": "Nintendo EPD",
+    "nintendo_published": true,
+    "nintendo_developed": true,
+    "japan_released": true,
+    "release_format": "카트리지 / 다운로드",
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games"
+    ]
+  },
+  {
+    "catalog_key": "switch-jp-core-0035",
+    "platform_id": "switch",
+    "title_ja": "MARVEL ULTIMATE ALLIANCE 3: The Black Order",
+    "title_ko": "마블 얼티밋 얼라이언스 3 블랙 오더",
+    "title_ko_kind": "translated",
+    "release_jp": "2019-07-19",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "developer": "Team Ninja",
+    "nintendo_published": true,
+    "nintendo_developed": null,
+    "japan_released": true,
+    "release_format": "카트리지 / 다운로드",
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games"
+    ]
+  },
+  {
+    "catalog_key": "switch-jp-core-0036",
+    "platform_id": "switch",
+    "title_ja": "ファイアーエムブレム 風花雪月",
+    "title_ko": "파이어 엠블렘 풍화설월",
+    "title_ko_kind": "translated",
+    "release_jp": "2019-07-26",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "developer": "Intelligent Systems / Koei Tecmo",
+    "nintendo_published": true,
+    "nintendo_developed": null,
+    "japan_released": true,
+    "release_format": "카트리지 / 다운로드",
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games"
+    ]
+  },
+  {
+    "catalog_key": "switch-jp-core-0037",
+    "platform_id": "switch",
+    "title_ja": "ASTRAL CHAIN",
+    "title_ko": "애스트럴 체인",
+    "title_ko_kind": "translated",
+    "release_jp": "2019-08-30",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "developer": "PlatinumGames",
+    "nintendo_published": true,
+    "nintendo_developed": null,
+    "japan_released": true,
+    "release_format": "카트리지 / 다운로드",
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games"
+    ]
+  },
+  {
+    "catalog_key": "switch-jp-core-0038",
+    "platform_id": "switch",
+    "title_ja": "スーパーカービィハンターズ",
+    "title_ko": "슈퍼 커비 헌터즈",
+    "title_ko_kind": "translated",
+    "release_jp": "2019-09-05",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "developer": "HAL Laboratory",
+    "nintendo_published": true,
+    "nintendo_developed": null,
+    "japan_released": true,
+    "release_format": "다운로드",
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games"
+    ]
+  },
+  {
+    "catalog_key": "switch-jp-core-0039",
+    "platform_id": "switch",
+    "title_ja": "ゼルダの伝説 夢をみる島",
+    "title_ko": "젤다의 전설 꿈꾸는 섬",
+    "title_ko_kind": "translated",
+    "release_jp": "2019-09-20",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "developer": "Grezzo",
+    "nintendo_published": true,
+    "nintendo_developed": null,
+    "japan_released": true,
+    "release_format": "카트리지 / 다운로드",
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games"
+    ]
+  },
+  {
+    "catalog_key": "switch-jp-core-0040",
+    "platform_id": "switch",
+    "title_ja": "リングフィット アドベンチャー",
+    "title_ko": "링 피트 어드벤처",
+    "title_ko_kind": "translated",
+    "release_jp": "2019-10-18",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "developer": "Nintendo EPD",
+    "nintendo_published": true,
+    "nintendo_developed": true,
+    "japan_released": true,
+    "release_format": "카트리지 / 다운로드",
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games"
+    ]
+  },
+  {
+    "catalog_key": "switch-jp-core-0041",
+    "platform_id": "switch",
+    "title_ja": "ルイージマンション3",
+    "title_ko": "루이지 맨션 3",
+    "title_ko_kind": "translated",
+    "release_jp": "2019-10-31",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "developer": "Next Level Games",
+    "nintendo_published": true,
+    "nintendo_developed": null,
+    "japan_released": true,
+    "release_format": "카트리지 / 다운로드",
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games"
+    ]
+  },
+  {
+    "catalog_key": "switch-jp-core-0042",
+    "platform_id": "switch",
+    "title_ja": "ストレッチャーズ",
+    "title_ko": "스트레처스",
+    "title_ko_kind": "translated",
+    "release_jp": "2019-11-08",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "developer": "Tarsier Studios",
+    "nintendo_published": true,
+    "nintendo_developed": null,
+    "japan_released": true,
+    "release_format": "다운로드",
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games"
+    ]
+  },
+  {
+    "catalog_key": "switch-jp-core-0043",
+    "platform_id": "switch",
+    "title_ja": "ポケットモンスター ソード",
+    "title_ko": "포켓몬스터 소드",
+    "title_ko_kind": "translated",
+    "release_jp": "2019-11-15",
+    "release_precision": "day",
+    "publisher": "株式会社ポケモン",
+    "developer": "Game Freak",
+    "nintendo_published": false,
+    "nintendo_developed": null,
+    "japan_released": true,
+    "release_format": "카트리지 / 다운로드",
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games"
+    ]
+  },
+  {
+    "catalog_key": "switch-jp-core-0044",
+    "platform_id": "switch",
+    "title_ja": "ポケットモンスター シールド",
+    "title_ko": "포켓몬스터 실드",
+    "title_ko_kind": "translated",
+    "release_jp": "2019-11-15",
+    "release_precision": "day",
+    "publisher": "株式会社ポケモン",
+    "developer": "Game Freak",
+    "nintendo_published": false,
+    "nintendo_developed": null,
+    "japan_released": true,
+    "release_format": "카트리지 / 다운로드",
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games"
+    ]
+  },
+  {
+    "catalog_key": "switch-jp-core-0045",
+    "platform_id": "switch",
+    "title_ja": "東北大学加齢医学研究所 川島隆太教授監修 脳を鍛える大人のNintendo Switchトレーニング",
+    "title_ko": "뇌를 단련하는 어른의 닌텐도 스위치 트레이닝",
+    "title_ko_kind": "translated",
+    "release_jp": "2019-12-27",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "developer": null,
+    "nintendo_published": true,
+    "nintendo_developed": null,
+    "japan_released": true,
+    "release_format": "카트리지 / 다운로드",
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games"
+    ]
+  },
+  {
+    "catalog_key": "switch-jp-core-0046",
+    "platform_id": "switch",
+    "title_ja": "幻影異聞録♯FE Encore",
+    "title_ko": "환영이문록 ♯FE 앙코르",
+    "title_ko_kind": "translated",
+    "release_jp": "2020-01-17",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "developer": "Atlus",
+    "nintendo_published": true,
+    "nintendo_developed": null,
+    "japan_released": true,
+    "release_format": "카트리지 / 다운로드",
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games"
+    ]
+  },
+  {
+    "catalog_key": "switch-jp-core-0047",
+    "platform_id": "switch",
+    "title_ja": "ポケモン不思議のダンジョン 救助隊DX",
+    "title_ko": "포켓몬 불가사의 던전 구조대 DX",
+    "title_ko_kind": "translated",
+    "release_jp": "2020-03-06",
+    "release_precision": "day",
+    "publisher": "株式会社ポケモン",
+    "developer": "Spike Chunsoft",
+    "nintendo_published": false,
+    "nintendo_developed": null,
+    "japan_released": true,
+    "release_format": "카트리지 / 다운로드",
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games"
+    ]
+  },
+  {
+    "catalog_key": "switch-jp-core-0048",
+    "platform_id": "switch",
+    "title_ja": "あつまれ どうぶつの森",
+    "title_ko": "모여봐요 동물의 숲",
+    "title_ko_kind": "translated",
+    "release_jp": "2020-03-20",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "developer": "Nintendo EPD",
+    "nintendo_published": true,
+    "nintendo_developed": true,
+    "japan_released": true,
+    "release_format": "카트리지 / 다운로드",
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games"
+    ]
+  },
+  {
+    "catalog_key": "switch-jp-core-0049",
+    "platform_id": "switch",
+    "title_ja": "Good Job!",
+    "title_ko": "굿 잡!",
+    "title_ko_kind": "translated",
+    "release_jp": "2020-03-26",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "developer": "Paladin Studios",
+    "nintendo_published": true,
+    "nintendo_developed": null,
+    "japan_released": true,
+    "release_format": "다운로드",
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games"
+    ]
+  },
+  {
+    "catalog_key": "switch-jp-core-0050",
+    "platform_id": "switch",
+    "title_ja": "ゼノブレイド ディフィニティブ・エディション",
+    "title_ko": "제노블레이드 디피니티브 에디션",
+    "title_ko_kind": "translated",
+    "release_jp": "2020-05-29",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "developer": "Monolith Soft",
+    "nintendo_published": true,
+    "nintendo_developed": null,
+    "japan_released": true,
+    "release_format": "카트리지 / 다운로드",
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games"
+    ]
+  },
+  {
+    "catalog_key": "switch-jp-core-0051",
+    "platform_id": "switch",
+    "title_ja": "世界のアソビ大全51",
+    "title_ko": "세계 놀이 대전 51",
+    "title_ko_kind": "translated",
+    "release_jp": "2020-06-05",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "developer": "NDcube",
+    "nintendo_published": true,
+    "nintendo_developed": null,
+    "japan_released": true,
+    "release_format": "카트리지 / 다운로드",
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games"
+    ]
+  },
+  {
+    "catalog_key": "switch-jp-core-0052",
+    "platform_id": "switch",
+    "title_ja": "ジャンプロープ チャレンジ",
+    "title_ko": "점프 로프 챌린지",
+    "title_ko_kind": "translated",
+    "release_jp": "2020-06-16",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "developer": "Nintendo EPD",
+    "nintendo_published": true,
+    "nintendo_developed": true,
+    "japan_released": true,
+    "release_format": "다운로드",
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games"
+    ]
+  },
+  {
+    "catalog_key": "switch-jp-core-0053",
+    "platform_id": "switch",
+    "title_ja": "Pokémon Café Mix",
+    "title_ko": "포켓몬 카페 믹스",
+    "title_ko_kind": "translated",
+    "release_jp": "2020-06-24",
+    "release_precision": "day",
+    "publisher": "株式会社ポケモン",
+    "developer": "Genius Sonority",
+    "nintendo_published": false,
+    "nintendo_developed": null,
+    "japan_released": true,
+    "release_format": "다운로드",
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games"
+    ]
+  },
+  {
+    "catalog_key": "switch-jp-core-0054",
+    "platform_id": "switch",
+    "title_ja": "ペーパーマリオ オリガミキング",
+    "title_ko": "페이퍼 마리오 종이접기 킹",
+    "title_ko_kind": "translated",
+    "release_jp": "2020-07-17",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "developer": "Intelligent Systems",
+    "nintendo_published": true,
+    "nintendo_developed": null,
+    "japan_released": true,
+    "release_format": "카트리지 / 다운로드",
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games"
+    ]
+  },
+  {
+    "catalog_key": "switch-jp-core-0055",
+    "platform_id": "switch",
+    "title_ja": "スーパーマリオ 3Dコレクション",
+    "title_ko": "슈퍼 마리오 3D 컬렉션",
+    "title_ko_kind": "translated",
+    "release_jp": "2020-09-18",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "developer": "Nintendo EPD",
+    "nintendo_published": true,
+    "nintendo_developed": true,
+    "japan_released": true,
+    "release_format": "카트리지 / 다운로드",
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games"
+    ]
+  },
+  {
+    "catalog_key": "switch-jp-core-0056",
+    "platform_id": "switch",
+    "title_ja": "カービィファイターズ2",
+    "title_ko": "커비 파이터즈 2",
+    "title_ko_kind": "translated",
+    "release_jp": "2020-09-24",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "developer": "HAL Laboratory",
+    "nintendo_published": true,
+    "nintendo_developed": null,
+    "japan_released": true,
+    "release_format": "다운로드",
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games"
+    ]
+  },
+  {
+    "catalog_key": "switch-jp-core-0057",
+    "platform_id": "switch",
+    "title_ja": "スーパーマリオブラザーズ 35",
+    "title_ko": "슈퍼 마리오브라더스 35",
+    "title_ko_kind": "translated",
+    "release_jp": "2020-10-01",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "developer": "Arika",
+    "nintendo_published": true,
+    "nintendo_developed": null,
+    "japan_released": true,
+    "release_format": "다운로드",
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games"
+    ]
+  },
+  {
+    "catalog_key": "switch-jp-core-0058",
+    "platform_id": "switch",
+    "title_ja": "マリオカート ライブ ホームサーキット",
+    "title_ko": "마리오 카트 라이브 홈 서킷",
+    "title_ko_kind": "translated",
+    "release_jp": "2020-10-16",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "developer": "Velan Studios",
+    "nintendo_published": true,
+    "nintendo_developed": null,
+    "japan_released": true,
+    "release_format": "카트리지 / 다운로드",
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games"
+    ]
+  },
+  {
+    "catalog_key": "switch-jp-core-0059",
+    "platform_id": "switch",
+    "title_ja": "はたらくUFO",
+    "title_ko": "일하는 UFO",
+    "title_ko_kind": "translated",
+    "release_jp": "2020-10-28",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "developer": "HAL Laboratory",
+    "nintendo_published": true,
+    "nintendo_developed": null,
+    "japan_released": true,
+    "release_format": "다운로드",
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games"
+    ]
+  },
+  {
+    "catalog_key": "switch-jp-core-0060",
+    "platform_id": "switch",
+    "title_ja": "ピクミン3 デラックス",
+    "title_ko": "피크민 3 디럭스",
+    "title_ko_kind": "translated",
+    "release_jp": "2020-10-30",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "developer": "Nintendo EPD / Eighting",
+    "nintendo_published": true,
+    "nintendo_developed": true,
+    "japan_released": true,
+    "release_format": "카트리지 / 다운로드",
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games"
+    ]
+  },
+  {
+    "catalog_key": "switch-jp-core-0061",
+    "platform_id": "switch",
+    "title_ja": "バディミッション BOND",
+    "title_ko": "버디 미션 BOND",
+    "title_ko_kind": "translated",
+    "release_jp": "2021-01-29",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "developer": "Koei Tecmo",
+    "nintendo_published": true,
+    "nintendo_developed": null,
+    "japan_released": true,
+    "release_format": "카트리지 / 다운로드",
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games"
+    ]
+  },
+  {
+    "catalog_key": "switch-jp-core-0062",
+    "platform_id": "switch",
+    "title_ja": "スーパーマリオ 3Dワールド + フューリーワールド",
+    "title_ko": "슈퍼 마리오 3D 월드 + 퓨리 월드",
+    "title_ko_kind": "translated",
+    "release_jp": "2021-02-12",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "developer": "Nintendo EPD / Nintendo Software Technology",
+    "nintendo_published": true,
+    "nintendo_developed": true,
+    "japan_released": true,
+    "release_format": "카트리지 / 다운로드",
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games"
+    ]
+  },
+  {
+    "catalog_key": "switch-jp-core-0063",
+    "platform_id": "switch",
+    "title_ja": "New ポケモンスナップ",
+    "title_ko": "뉴 포켓몬 스냅",
+    "title_ko_kind": "translated",
+    "release_jp": "2021-04-30",
+    "release_precision": "day",
+    "publisher": "株式会社ポケモン",
+    "developer": "Bandai Namco Studios",
+    "nintendo_published": false,
+    "nintendo_developed": null,
+    "japan_released": true,
+    "release_format": "카트리지 / 다운로드",
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games"
+    ]
+  },
+  {
+    "catalog_key": "switch-jp-core-0064",
+    "platform_id": "switch",
+    "title_ja": "ファミコン探偵倶楽部 消えた後継者",
+    "title_ko": "패미컴 탐정 클럽 사라진 후계자",
+    "title_ko_kind": "translated",
+    "release_jp": "2021-05-14",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "developer": "MAGES.",
+    "nintendo_published": true,
+    "nintendo_developed": null,
+    "japan_released": true,
+    "release_format": "다운로드",
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games"
+    ]
+  },
+  {
+    "catalog_key": "switch-jp-core-0065",
+    "platform_id": "switch",
+    "title_ja": "ファミコン探偵倶楽部 うしろに立つ少女",
+    "title_ko": "패미컴 탐정 클럽 뒤에 서 있는 소녀",
+    "title_ko_kind": "translated",
+    "release_jp": "2021-05-14",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "developer": "MAGES.",
+    "nintendo_published": true,
+    "nintendo_developed": null,
+    "japan_released": true,
+    "release_format": "다운로드",
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games"
+    ]
+  },
+  {
+    "catalog_key": "switch-jp-core-0066",
+    "platform_id": "switch",
+    "title_ja": "ミートピア",
+    "title_ko": "미토피아",
+    "title_ko_kind": "translated",
+    "release_jp": "2021-05-21",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "developer": "Grezzo",
+    "nintendo_published": true,
+    "nintendo_developed": null,
+    "japan_released": true,
+    "release_format": "카트리지 / 다운로드",
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games"
+    ]
+  },
+  {
+    "catalog_key": "switch-jp-core-0067",
+    "platform_id": "switch",
+    "title_ja": "DCスーパーヒーローガールズ ティーンパワー",
+    "title_ko": "DC 슈퍼 히어로 걸즈 틴 파워",
+    "title_ko_kind": "translated",
+    "release_jp": "2021-06-04",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "developer": "Toybox",
+    "nintendo_published": true,
+    "nintendo_developed": null,
+    "japan_released": true,
+    "release_format": "카트리지 / 다운로드",
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games"
+    ]
+  },
+  {
+    "catalog_key": "switch-jp-core-0068",
+    "platform_id": "switch",
+    "title_ja": "ナビつき! つくってわかる はじめてゲームプログラミング",
+    "title_ko": "차근차근 게임 코딩",
+    "title_ko_kind": "translated",
+    "release_jp": "2021-06-11",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "developer": "Nintendo EPD",
+    "nintendo_published": true,
+    "nintendo_developed": true,
+    "japan_released": true,
+    "release_format": "카트리지 / 다운로드",
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games"
+    ]
+  },
+  {
+    "catalog_key": "switch-jp-core-0069",
+    "platform_id": "switch",
+    "title_ja": "マリオゴルフ スーパーラッシュ",
+    "title_ko": "마리오 골프 슈퍼 러시",
+    "title_ko_kind": "translated",
+    "release_jp": "2021-06-25",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "developer": "Camelot",
+    "nintendo_published": true,
+    "nintendo_developed": null,
+    "japan_released": true,
+    "release_format": "카트리지 / 다운로드",
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games"
+    ]
+  },
+  {
+    "catalog_key": "switch-jp-core-0070",
+    "platform_id": "switch",
+    "title_ja": "ゼルダの伝説 スカイウォードソード HD",
+    "title_ko": "젤다의 전설 스카이워드 소드 HD",
+    "title_ko_kind": "translated",
+    "release_jp": "2021-07-16",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "developer": "Tantalus",
+    "nintendo_published": true,
+    "nintendo_developed": null,
+    "japan_released": true,
+    "release_format": "카트리지 / 다운로드",
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games"
+    ]
+  },
+  {
+    "catalog_key": "switch-jp-core-0071",
+    "platform_id": "switch",
+    "title_ja": "Pokémon UNITE",
+    "title_ko": "포켓몬 유나이트",
+    "title_ko_kind": "translated",
+    "release_jp": "2021-07-21",
+    "release_precision": "day",
+    "publisher": "株式会社ポケモン",
+    "developer": "TiMi Studio Group",
+    "nintendo_published": false,
+    "nintendo_developed": null,
+    "japan_released": true,
+    "release_format": "다운로드",
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games"
+    ]
+  },
+  {
+    "catalog_key": "switch-jp-core-0072",
+    "platform_id": "switch",
+    "title_ja": "おすそわける メイド イン ワリオ",
+    "title_ko": "즐거움을 나눠라 메이드 인 와리오",
+    "title_ko_kind": "translated",
+    "release_jp": "2021-09-10",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "developer": "Nintendo EPD / Intelligent Systems",
+    "nintendo_published": true,
+    "nintendo_developed": true,
+    "japan_released": true,
+    "release_format": "카트리지 / 다운로드",
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games"
+    ]
+  },
+  {
+    "catalog_key": "switch-jp-core-0073",
+    "platform_id": "switch",
+    "title_ja": "メトロイド ドレッド",
+    "title_ko": "메트로이드 드레드",
+    "title_ko_kind": "translated",
+    "release_jp": "2021-10-08",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "developer": "MercurySteam / Nintendo EPD",
+    "nintendo_published": true,
+    "nintendo_developed": true,
+    "japan_released": true,
+    "release_format": "카트리지 / 다운로드",
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games"
+    ]
+  },
+  {
+    "catalog_key": "switch-jp-core-0074",
+    "platform_id": "switch",
+    "title_ja": "マリオパーティ スーパースターズ",
+    "title_ko": "마리오 파티 슈퍼스타즈",
+    "title_ko_kind": "translated",
+    "release_jp": "2021-10-29",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "developer": "NDcube",
+    "nintendo_published": true,
+    "nintendo_developed": null,
+    "japan_released": true,
+    "release_format": "카트리지 / 다운로드",
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games"
+    ]
+  },
+  {
+    "catalog_key": "switch-jp-core-0075",
+    "platform_id": "switch",
+    "title_ja": "ポケットモンスター ブリリアントダイヤモンド",
+    "title_ko": "포켓몬스터 브릴리언트 다이아몬드",
+    "title_ko_kind": "translated",
+    "release_jp": "2021-11-19",
+    "release_precision": "day",
+    "publisher": "株式会社ポケモン",
+    "developer": "ILCA",
+    "nintendo_published": false,
+    "nintendo_developed": null,
+    "japan_released": true,
+    "release_format": "카트리지 / 다운로드",
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games"
+    ]
+  },
+  {
+    "catalog_key": "switch-jp-core-0076",
+    "platform_id": "switch",
+    "title_ja": "ポケットモンスター シャイニングパール",
+    "title_ko": "포켓몬스터 샤이닝 펄",
+    "title_ko_kind": "translated",
+    "release_jp": "2021-11-19",
+    "release_precision": "day",
+    "publisher": "株式会社ポケモン",
+    "developer": "ILCA",
+    "nintendo_published": false,
+    "nintendo_developed": null,
+    "japan_released": true,
+    "release_format": "카트리지 / 다운로드",
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games"
+    ]
+  },
+  {
+    "catalog_key": "switch-jp-core-0077",
+    "platform_id": "switch",
+    "title_ja": "やわらかあたま塾 いっしょにあたまのストレッチ",
+    "title_ko": "말랑말랑 두뇌학원",
+    "title_ko_kind": "translated",
+    "release_jp": "2021-12-03",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "developer": "Nintendo EPD / indieszero",
+    "nintendo_published": true,
+    "nintendo_developed": true,
+    "japan_released": true,
+    "release_format": "카트리지 / 다운로드",
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games"
+    ]
+  },
+  {
+    "catalog_key": "switch-jp-core-0078",
+    "platform_id": "switch",
+    "title_ja": "Pokémon LEGENDS アルセウス",
+    "title_ko": "포켓몬 레전드 아르세우스",
+    "title_ko_kind": "translated",
+    "release_jp": "2022-01-28",
+    "release_precision": "day",
+    "publisher": "株式会社ポケモン",
+    "developer": "Game Freak",
+    "nintendo_published": false,
+    "nintendo_developed": null,
+    "japan_released": true,
+    "release_format": "카트리지 / 다운로드",
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games"
+    ]
+  },
+  {
+    "catalog_key": "switch-jp-core-0079",
+    "platform_id": "switch",
+    "title_ja": "星のカービィ ディスカバリー",
+    "title_ko": "별의 커비 디스커버리",
+    "title_ko_kind": "translated",
+    "release_jp": "2022-03-25",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "developer": "HAL Laboratory",
+    "nintendo_published": true,
+    "nintendo_developed": null,
+    "japan_released": true,
+    "release_format": "카트리지 / 다운로드",
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games"
+    ]
+  },
+  {
+    "catalog_key": "switch-jp-core-0080",
+    "platform_id": "switch",
+    "title_ja": "Nintendo Switch Sports",
+    "title_ko": "닌텐도 스위치 스포츠",
+    "title_ko_kind": "translated",
+    "release_jp": "2022-04-29",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "developer": "Nintendo EPD",
+    "nintendo_published": true,
+    "nintendo_developed": true,
+    "japan_released": true,
+    "release_format": "카트리지 / 다운로드",
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games"
+    ]
+  },
+  {
+    "catalog_key": "switch-jp-core-0081",
+    "platform_id": "switch",
+    "title_ja": "マリオストライカーズ バトルリーグ",
+    "title_ko": "마리오 스트라이커즈 배틀 리그",
+    "title_ko_kind": "translated",
+    "release_jp": "2022-06-10",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "developer": "Next Level Games",
+    "nintendo_published": true,
+    "nintendo_developed": null,
+    "japan_released": true,
+    "release_format": "카트리지 / 다운로드",
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games"
+    ]
+  },
+  {
+    "catalog_key": "switch-jp-core-0082",
+    "platform_id": "switch",
+    "title_ja": "ゼノブレイド3",
+    "title_ko": "제노블레이드 3",
+    "title_ko_kind": "translated",
+    "release_jp": "2022-07-29",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "developer": "Monolith Soft",
+    "nintendo_published": true,
+    "nintendo_developed": null,
+    "japan_released": true,
+    "release_format": "카트리지 / 다운로드",
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games"
+    ]
+  },
+  {
+    "catalog_key": "switch-jp-core-0083",
+    "platform_id": "switch",
+    "title_ja": "カービィのグルメフェス",
+    "title_ko": "커비의 드림 뷔페",
+    "title_ko_kind": "translated",
+    "release_jp": "2022-08-17",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "developer": "HAL Laboratory",
+    "nintendo_published": true,
+    "nintendo_developed": null,
+    "japan_released": true,
+    "release_format": "다운로드",
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games"
+    ]
+  },
+  {
+    "catalog_key": "switch-jp-core-0084",
+    "platform_id": "switch",
+    "title_ja": "スプラトゥーン3",
+    "title_ko": "스플래툰 3",
+    "title_ko_kind": "translated",
+    "release_jp": "2022-09-09",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "developer": "Nintendo EPD",
+    "nintendo_published": true,
+    "nintendo_developed": true,
+    "japan_released": true,
+    "release_format": "카트리지 / 다운로드",
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games"
+    ]
+  },
+  {
+    "catalog_key": "switch-jp-core-0085",
+    "platform_id": "switch",
+    "title_ja": "ベヨネッタ3",
+    "title_ko": "베요네타 3",
+    "title_ko_kind": "translated",
+    "release_jp": "2022-10-28",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "developer": "PlatinumGames",
+    "nintendo_published": true,
+    "nintendo_developed": null,
+    "japan_released": true,
+    "release_format": "카트리지 / 다운로드",
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games"
+    ]
+  },
+  {
+    "catalog_key": "switch-jp-core-0086",
+    "platform_id": "switch",
+    "title_ja": "ポケットモンスター スカーレット",
+    "title_ko": "포켓몬스터 스칼렛",
+    "title_ko_kind": "translated",
+    "release_jp": "2022-11-18",
+    "release_precision": "day",
+    "publisher": "株式会社ポケモン",
+    "developer": "Game Freak",
+    "nintendo_published": false,
+    "nintendo_developed": null,
+    "japan_released": true,
+    "release_format": "카트리지 / 다운로드",
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games"
+    ]
+  },
+  {
+    "catalog_key": "switch-jp-core-0087",
+    "platform_id": "switch",
+    "title_ja": "ポケットモンスター バイオレット",
+    "title_ko": "포켓몬스터 바이올렛",
+    "title_ko_kind": "translated",
+    "release_jp": "2022-11-18",
+    "release_precision": "day",
+    "publisher": "株式会社ポケモン",
+    "developer": "Game Freak",
+    "nintendo_published": false,
+    "nintendo_developed": null,
+    "japan_released": true,
+    "release_format": "카트리지 / 다운로드",
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games"
+    ]
+  },
+  {
+    "catalog_key": "switch-jp-core-0088",
+    "platform_id": "switch",
+    "title_ja": "マリオ+ラビッツ ギャラクシーバトル",
+    "title_ko": "마리오 + 래비드 반짝이는 희망",
+    "title_ko_kind": "translated",
+    "release_jp": "2022-12-02",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "developer": "Ubisoft Milan / Ubisoft Paris",
+    "nintendo_published": true,
+    "nintendo_developed": null,
+    "japan_released": true,
+    "release_format": "카트리지 / 다운로드",
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games"
+    ]
+  },
+  {
+    "catalog_key": "switch-jp-core-0089",
+    "platform_id": "switch",
+    "title_ja": "ファイアーエムブレム エンゲージ",
+    "title_ko": "파이어 엠블렘 인게이지",
+    "title_ko_kind": "translated",
+    "release_jp": "2023-01-20",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "developer": "Intelligent Systems",
+    "nintendo_published": true,
+    "nintendo_developed": null,
+    "japan_released": true,
+    "release_format": "카트리지 / 다운로드",
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games"
+    ]
+  },
+  {
+    "catalog_key": "switch-jp-core-0090",
+    "platform_id": "switch",
+    "title_ja": "メトロイドプライム リマスタード",
+    "title_ko": "메트로이드 프라임 리마스터",
+    "title_ko_kind": "translated",
+    "release_jp": "2023-02-09",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "developer": "Retro Studios",
+    "nintendo_published": true,
+    "nintendo_developed": null,
+    "japan_released": true,
+    "release_format": "카트리지 / 다운로드",
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games"
+    ]
+  },
+  {
+    "catalog_key": "switch-jp-core-0091",
+    "platform_id": "switch",
+    "title_ja": "星のカービィ Wii デラックス",
+    "title_ko": "별의 커비 Wii 디럭스",
+    "title_ko_kind": "translated",
+    "release_jp": "2023-02-24",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "developer": "HAL Laboratory / Vanpool",
+    "nintendo_published": true,
+    "nintendo_developed": null,
+    "japan_released": true,
+    "release_format": "카트리지 / 다운로드",
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games"
+    ]
+  },
+  {
+    "catalog_key": "switch-jp-core-0092",
+    "platform_id": "switch",
+    "title_ja": "ベヨネッタ オリジンズ: セレッサと迷子の悪魔",
+    "title_ko": "베요네타 오리진 세레자와 길을 잃은 악마",
+    "title_ko_kind": "translated",
+    "release_jp": "2023-03-17",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "developer": "PlatinumGames",
+    "nintendo_published": true,
+    "nintendo_developed": null,
+    "japan_released": true,
+    "release_format": "카트리지 / 다운로드",
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games"
+    ]
+  },
+  {
+    "catalog_key": "switch-jp-core-0093",
+    "platform_id": "switch",
+    "title_ja": "ゼルダの伝説 ティアーズ オブ ザ キングダム",
+    "title_ko": "젤다의 전설 티어스 오브 더 킹덤",
+    "title_ko_kind": "translated",
+    "release_jp": "2023-05-12",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "developer": "Nintendo EPD",
+    "nintendo_published": true,
+    "nintendo_developed": true,
+    "japan_released": true,
+    "release_format": "카트리지 / 다운로드",
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games"
+    ]
+  },
+  {
+    "catalog_key": "switch-jp-core-0094",
+    "platform_id": "switch",
+    "title_ja": "ピクミン1",
+    "title_ko": "피크민 1",
+    "title_ko_kind": "translated",
+    "release_jp": "2023-06-22",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "developer": "Nintendo European Research & Development",
+    "nintendo_published": true,
+    "nintendo_developed": null,
+    "japan_released": true,
+    "release_format": "다운로드",
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games"
+    ]
+  },
+  {
+    "catalog_key": "switch-jp-core-0095",
+    "platform_id": "switch",
+    "title_ja": "ピクミン2",
+    "title_ko": "피크민 2",
+    "title_ko_kind": "translated",
+    "release_jp": "2023-06-22",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "developer": "Nintendo European Research & Development",
+    "nintendo_published": true,
+    "nintendo_developed": null,
+    "japan_released": true,
+    "release_format": "다운로드",
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games"
+    ]
+  },
+  {
+    "catalog_key": "switch-jp-core-0096",
+    "platform_id": "switch",
+    "title_ja": "エブリバディ 1-2-Switch!",
+    "title_ko": "에브리바디 원 투 스위치!",
+    "title_ko_kind": "translated",
+    "release_jp": "2023-06-30",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "developer": "Nintendo EPD / NDcube",
+    "nintendo_published": true,
+    "nintendo_developed": true,
+    "japan_released": true,
+    "release_format": "카트리지 / 다운로드",
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games"
+    ]
+  },
+  {
+    "catalog_key": "switch-jp-core-0097",
+    "platform_id": "switch",
+    "title_ja": "ピクミン4",
+    "title_ko": "피크민 4",
+    "title_ko_kind": "translated",
+    "release_jp": "2023-07-21",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "developer": "Nintendo EPD / Eighting",
+    "nintendo_published": true,
+    "nintendo_developed": true,
+    "japan_released": true,
+    "release_format": "카트리지 / 다운로드",
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games"
+    ]
+  },
+  {
+    "catalog_key": "switch-jp-core-0098",
+    "platform_id": "switch",
+    "title_ja": "F-ZERO 99",
+    "title_ko": "에프제로 99",
+    "title_ko_kind": "translated",
+    "release_jp": "2023-09-15",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "developer": null,
+    "nintendo_published": true,
+    "nintendo_developed": null,
+    "japan_released": true,
+    "release_format": "다운로드",
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games"
+    ]
+  },
+  {
+    "catalog_key": "switch-jp-core-0099",
+    "platform_id": "switch",
+    "title_ja": "帰ってきた 名探偵ピカチュウ",
+    "title_ko": "돌아온 명탐정 피카츄",
+    "title_ko_kind": "translated",
+    "release_jp": "2023-10-06",
+    "release_precision": "day",
+    "publisher": "株式会社ポケモン",
+    "developer": "Creatures Inc.",
+    "nintendo_published": false,
+    "nintendo_developed": null,
+    "japan_released": true,
+    "release_format": "카트리지 / 다운로드",
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games"
+    ]
+  },
+  {
+    "catalog_key": "switch-jp-core-0100",
+    "platform_id": "switch",
+    "title_ja": "スーパーマリオブラザーズ ワンダー",
+    "title_ko": "슈퍼 마리오브라더스 원더",
+    "title_ko_kind": "translated",
+    "release_jp": "2023-10-20",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "developer": "Nintendo EPD",
+    "nintendo_published": true,
+    "nintendo_developed": true,
+    "japan_released": true,
+    "release_format": "카트리지 / 다운로드",
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games"
+    ]
+  },
+  {
+    "catalog_key": "switch-jp-core-0101",
+    "platform_id": "switch",
+    "title_ja": "超おどる メイド イン ワリオ",
+    "title_ko": "춤춰라 메이드 인 와리오",
+    "title_ko_kind": "translated",
+    "release_jp": "2023-11-03",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "developer": "Nintendo EPD / Intelligent Systems",
+    "nintendo_published": true,
+    "nintendo_developed": true,
+    "japan_released": true,
+    "release_format": "카트리지 / 다운로드",
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games"
+    ]
+  },
+  {
+    "catalog_key": "switch-jp-core-0102",
+    "platform_id": "switch",
+    "title_ja": "スーパーマリオRPG",
+    "title_ko": "슈퍼 마리오 RPG",
+    "title_ko_kind": "translated",
+    "release_jp": "2023-11-17",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "developer": "ArtePiazza",
+    "nintendo_published": true,
+    "nintendo_developed": null,
+    "japan_released": true,
+    "release_format": "카트리지 / 다운로드",
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games"
+    ]
+  },
+  {
+    "catalog_key": "switch-jp-core-0103",
+    "platform_id": "switch",
+    "title_ja": "アナザーコード リコレクション:2つの記憶 ／ 記憶の扉",
+    "title_ko": "어나더 코드 리컬렉션 두 개의 기억 / 기억의 문",
+    "title_ko_kind": "translated",
+    "release_jp": "2024-01-19",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "developer": "Arc System Works",
+    "nintendo_published": true,
+    "nintendo_developed": null,
+    "japan_released": true,
+    "release_format": "카트리지 / 다운로드",
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games"
+    ]
+  },
+  {
+    "catalog_key": "switch-jp-core-0104",
+    "platform_id": "switch",
+    "title_ja": "マリオvs.ドンキーコング",
+    "title_ko": "마리오 vs. 동키콩",
+    "title_ko_kind": "translated",
+    "release_jp": "2024-02-16",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "developer": "Nintendo Software Technology",
+    "nintendo_published": true,
+    "nintendo_developed": null,
+    "japan_released": true,
+    "release_format": "카트리지 / 다운로드",
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games"
+    ]
+  },
+  {
+    "catalog_key": "switch-jp-core-0105",
+    "platform_id": "switch",
+    "title_ja": "プリンセスピーチ Showtime!",
+    "title_ko": "프린세스 피치 쇼타임!",
+    "title_ko_kind": "translated",
+    "release_jp": "2024-03-22",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "developer": "Good-Feel",
+    "nintendo_published": true,
+    "nintendo_developed": null,
+    "japan_released": true,
+    "release_format": "카트리지 / 다운로드",
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games"
+    ]
+  },
+  {
+    "catalog_key": "switch-jp-core-0106",
+    "platform_id": "switch",
+    "title_ja": "フォーエバーブルー ルミナス",
+    "title_ko": "포에버 블루 루미너스",
+    "title_ko_kind": "translated",
+    "release_jp": "2024-05-02",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "developer": "Arika",
+    "nintendo_published": true,
+    "nintendo_developed": null,
+    "japan_released": true,
+    "release_format": "카트리지 / 다운로드",
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games"
+    ]
+  },
+  {
+    "catalog_key": "switch-jp-core-0107",
+    "platform_id": "switch",
+    "title_ja": "ペーパーマリオRPG",
+    "title_ko": "페이퍼 마리오 천년의 문",
+    "title_ko_kind": "translated",
+    "release_jp": "2024-05-23",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "developer": "Intelligent Systems",
+    "nintendo_published": true,
+    "nintendo_developed": null,
+    "japan_released": true,
+    "release_format": "카트리지 / 다운로드",
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games"
+    ]
+  },
+  {
+    "catalog_key": "switch-jp-core-0108",
+    "platform_id": "switch",
+    "title_ja": "ルイージマンション2 HD",
+    "title_ko": "루이지 맨션 2 HD",
+    "title_ko_kind": "translated",
+    "release_jp": "2024-06-27",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "developer": "Tantalus Media",
+    "nintendo_published": true,
+    "nintendo_developed": null,
+    "japan_released": true,
+    "release_format": "카트리지 / 다운로드",
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games"
+    ]
+  },
+  {
+    "catalog_key": "switch-jp-core-0109",
+    "platform_id": "switch",
+    "title_ja": "Nintendo World Championships ファミコン世界大会",
+    "title_ko": "닌텐도 월드 챔피언십 패미컴 세계대회",
+    "title_ko_kind": "translated",
+    "release_jp": "2024-07-18",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "developer": "Nintendo EPD / indieszero",
+    "nintendo_published": true,
+    "nintendo_developed": true,
+    "japan_released": true,
+    "release_format": "카트리지 / 다운로드",
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games"
+    ]
+  },
+  {
+    "catalog_key": "switch-jp-core-0110",
+    "platform_id": "switch",
+    "title_ja": "ファミコン探偵倶楽部 笑み男",
+    "title_ko": "패미컴 탐정 클럽 웃는 남자",
+    "title_ko_kind": "translated",
+    "release_jp": "2024-08-29",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "developer": "Nintendo EPD / MAGES.",
+    "nintendo_published": true,
+    "nintendo_developed": true,
+    "japan_released": true,
+    "release_format": "카트리지 / 다운로드",
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games"
+    ]
+  },
+  {
+    "catalog_key": "switch-jp-core-0111",
+    "platform_id": "switch",
+    "title_ja": "ゼルダの伝説 知恵のかりもの",
+    "title_ko": "젤다의 전설 지혜의 투영",
+    "title_ko_kind": "translated",
+    "release_jp": "2024-09-26",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "developer": "Nintendo EPD / Grezzo",
+    "nintendo_published": true,
+    "nintendo_developed": true,
+    "japan_released": true,
+    "release_format": "카트리지 / 다운로드",
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games"
+    ]
+  },
+  {
+    "catalog_key": "switch-jp-core-0112",
+    "platform_id": "switch",
+    "title_ja": "スーパー マリオパーティ ジャンボリー",
+    "title_ko": "슈퍼 마리오 파티 잼버리",
+    "title_ko_kind": "translated",
+    "release_jp": "2024-10-17",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "developer": "Nintendo Cube",
+    "nintendo_published": true,
+    "nintendo_developed": null,
+    "japan_released": true,
+    "release_format": "카트리지 / 다운로드",
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games"
+    ]
+  },
+  {
+    "catalog_key": "switch-jp-core-0113",
+    "platform_id": "switch",
+    "title_ja": "マリオ&ルイージRPG ブラザーシップ!",
+    "title_ko": "마리오&루이지 RPG 브라더십!",
+    "title_ko_kind": "translated",
+    "release_jp": "2024-11-07",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "developer": "Acquire",
+    "nintendo_published": true,
+    "nintendo_developed": null,
+    "japan_released": true,
+    "release_format": "카트리지 / 다운로드",
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games"
+    ]
+  },
+  {
+    "catalog_key": "switch-jp-core-0114",
+    "platform_id": "switch",
+    "title_ja": "ドンキーコング リターンズ HD",
+    "title_ko": "동키콩 리턴즈 HD",
+    "title_ko_kind": "translated",
+    "release_jp": "2025-01-16",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "developer": "Forever Entertainment",
+    "nintendo_published": true,
+    "nintendo_developed": null,
+    "japan_released": true,
+    "release_format": "카트리지 / 다운로드",
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games"
+    ]
+  },
+  {
+    "catalog_key": "switch-jp-core-0115",
+    "platform_id": "switch",
+    "title_ja": "ゼノブレイドクロス ディフィニティブエディション",
+    "title_ko": "제노블레이드 크로스 디피니티브 에디션",
+    "title_ko_kind": "translated",
+    "release_jp": "2025-03-20",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "developer": "Monolith Soft",
+    "nintendo_published": true,
+    "nintendo_developed": null,
+    "japan_released": true,
+    "release_format": "카트리지 / 다운로드",
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games"
+    ]
+  },
+  {
+    "catalog_key": "switch-jp-core-0116",
+    "platform_id": "switch",
+    "title_ja": "スーパーマリオギャラクシー",
+    "title_ko": "슈퍼 마리오 갤럭시",
+    "title_ko_kind": "translated",
+    "release_jp": "2025-10-02",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "developer": "Nintendo EPD / Nintendo Software Technology",
+    "nintendo_published": true,
+    "nintendo_developed": true,
+    "japan_released": true,
+    "release_format": "다운로드",
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games"
+    ]
+  },
+  {
+    "catalog_key": "switch-jp-core-0117",
+    "platform_id": "switch",
+    "title_ja": "スーパーマリオギャラクシー 2",
+    "title_ko": "슈퍼 마리오 갤럭시 2",
+    "title_ko_kind": "translated",
+    "release_jp": "2025-10-02",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "developer": "Nintendo EPD / Nintendo Software Technology",
+    "nintendo_published": true,
+    "nintendo_developed": true,
+    "japan_released": true,
+    "release_format": "다운로드",
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games"
+    ]
+  },
+  {
+    "catalog_key": "switch-jp-core-0118",
+    "platform_id": "switch",
+    "title_ja": "Pokémon LEGENDS Z-A",
+    "title_ko": "포켓몬 레전드 Z-A",
+    "title_ko_kind": "translated",
+    "release_jp": "2025-10-16",
+    "release_precision": "day",
+    "publisher": "株式会社ポケモン",
+    "developer": "Game Freak",
+    "nintendo_published": false,
+    "nintendo_developed": null,
+    "japan_released": true,
+    "release_format": "카트리지 / 다운로드",
+    "source_urls": [
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games"
+    ]
+  }
+]
