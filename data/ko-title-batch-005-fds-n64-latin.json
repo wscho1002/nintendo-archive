@@ -1,0 +1,135 @@
+[
+  {
+    "platform": "fds",
+    "catalog_key": "fds-list-0179",
+    "title_ja": "LUTTER",
+    "title_ko": "러터",
+    "kind": "translated"
+  },
+  {
+    "platform": "n64",
+    "catalog_key": "n64-list-0025",
+    "title_ja": "DOOM64",
+    "title_ko": "둠 64",
+    "kind": "translated"
+  },
+  {
+    "platform": "n64",
+    "catalog_key": "n64-list-0041",
+    "title_ja": "TOP GEAR RALLY",
+    "title_ko": "탑 기어 랠리",
+    "kind": "translated"
+  },
+  {
+    "platform": "n64",
+    "catalog_key": "n64-list-0055",
+    "title_ja": "NBA IN THE ZONE'98",
+    "title_ko": "NBA 인 더 존 '98",
+    "kind": "translated"
+  },
+  {
+    "platform": "n64",
+    "catalog_key": "n64-list-0060",
+    "title_ja": "G.A.S.P!! Fighter's NEXTream",
+    "title_ko": "G.A.S.P!! 파이터즈 넥스트림",
+    "kind": "translated"
+  },
+  {
+    "platform": "n64",
+    "catalog_key": "n64-list-0074",
+    "title_ja": "F-ZERO X",
+    "title_ko": "에프제로 X",
+    "kind": "translated"
+  },
+  {
+    "platform": "n64",
+    "catalog_key": "n64-list-0078",
+    "title_ja": "RAKUGAKIDS",
+    "title_ko": "라쿠가키즈",
+    "kind": "translated"
+  },
+  {
+    "platform": "n64",
+    "catalog_key": "n64-list-0086",
+    "title_ja": "TETRIS64",
+    "title_ko": "테트리스 64",
+    "kind": "translated"
+  },
+  {
+    "platform": "n64",
+    "catalog_key": "n64-list-0099",
+    "title_ja": "BUCK BUMBLE",
+    "title_ko": "벅 범블",
+    "kind": "translated"
+  },
+  {
+    "platform": "n64",
+    "catalog_key": "n64-list-0106",
+    "title_ja": "SNOW SPEEDER",
+    "title_ko": "스노 스피더",
+    "kind": "translated"
+  },
+  {
+    "platform": "n64",
+    "catalog_key": "n64-list-0117",
+    "title_ja": "TOP GEAR OVERDRIVE",
+    "title_ko": "탑 기어 오버드라이브",
+    "kind": "translated"
+  },
+  {
+    "platform": "n64",
+    "catalog_key": "n64-list-0127",
+    "title_ja": "NBA IN THE ZONE 2",
+    "title_ko": "NBA 인 더 존 2",
+    "kind": "translated"
+  },
+  {
+    "platform": "n64",
+    "catalog_key": "n64-list-0139",
+    "title_ja": "HYBRID HEAVEN",
+    "title_ko": "하이브리드 헤븐",
+    "kind": "translated"
+  },
+  {
+    "platform": "n64",
+    "catalog_key": "n64-list-0140",
+    "title_ja": "Rally'99",
+    "title_ko": "랠리 '99",
+    "kind": "translated"
+  },
+  {
+    "platform": "n64",
+    "catalog_key": "n64-list-0141",
+    "title_ja": "SHADOWGATE64",
+    "title_ko": "섀도게이트 64",
+    "kind": "translated"
+  },
+  {
+    "platform": "n64",
+    "catalog_key": "n64-list-0146",
+    "title_ja": "WIN BACK",
+    "title_ko": "윈백",
+    "kind": "translated"
+  },
+  {
+    "platform": "n64",
+    "catalog_key": "n64-list-0148",
+    "title_ja": "V-RALLY EDITION 99",
+    "title_ko": "V-랠리 에디션 99",
+    "kind": "translated"
+  },
+  {
+    "platform": "n64",
+    "catalog_key": "n64-list-0171",
+    "title_ja": "ＴＯＰ ＧＥＡＲ ＨＹＰＥＲ－ＢＩＫＥ",
+    "title_ko": "탑 기어 하이퍼 바이크",
+    "kind": "translated"
+  },
+  {
+    "platform": "n64",
+    "catalog_key": "n64-list-0180",
+    "title_ja": "Bass Rush～ECOGEAR",
+    "title_ko": "배스 러시 ~ECOGEAR",
+    "kind": "translated"
+  }
+]
