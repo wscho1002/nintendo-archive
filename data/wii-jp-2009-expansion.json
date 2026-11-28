@@ -1,0 +1,1602 @@
+[
+  {
+    "catalog_key": "wii-jp-2009-0001",
+    "platform_id": "wii",
+    "title_ja": "Wiiであそぶ マリオテニスGC",
+    "title_ko": "Wii로 즐기는 마리오 테니스 GC",
+    "title_ko_kind": "translated",
+    "release_jp": "2009-01-15",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "japan_released": true,
+    "nintendo_published": true,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-2009-0002",
+    "platform_id": "wii",
+    "title_ja": "悪魔城ドラキュラ ジャッジメント",
+    "title_ko": "악마성 드라큘라 저지먼트",
+    "title_ko_kind": "translated",
+    "release_jp": "2009-01-15",
+    "release_precision": "day",
+    "publisher": "コナミデジタルエンタテインメント",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-2009-0003",
+    "platform_id": "wii",
+    "title_ja": "涼宮ハルヒの激動",
+    "title_ko": "스즈미야 하루히의 격동",
+    "title_ko_kind": "translated",
+    "release_jp": "2009-01-22",
+    "release_precision": "day",
+    "publisher": "角川書店",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-2009-0004",
+    "platform_id": "wii",
+    "title_ja": "FRAGILE 〜さよなら月の廃墟〜",
+    "title_ko": "프래자일 ~안녕 달의 폐허~",
+    "title_ko_kind": "translated",
+    "release_jp": "2009-01-22",
+    "release_precision": "day",
+    "publisher": "バンダイナムコゲームス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-2009-0005",
+    "platform_id": "wii",
+    "title_ja": "ラビッツ・パーティー TV Party",
+    "title_ko": "래비드 파티 TV 파티",
+    "title_ko_kind": "translated",
+    "release_jp": "2009-01-22",
+    "release_precision": "day",
+    "publisher": "ユービーアイソフト",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-2009-0006",
+    "platform_id": "wii",
+    "title_ja": "ファイナルファンタジー・クリスタルクロニクル エコーズ・オブ・タイム",
+    "title_ko": "파이널 판타지 크리스탈 크로니클 에코즈 오브 타임",
+    "title_ko_kind": "translated",
+    "release_jp": "2009-01-29",
+    "release_precision": "day",
+    "publisher": "スクウェア・エニックス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-2009-0007",
+    "platform_id": "wii",
+    "title_ja": "アナザーコード: R 記憶の扉",
+    "title_ko": "어나더 코드 R 기억의 문",
+    "title_ko_kind": "translated",
+    "release_jp": "2009-02-05",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "japan_released": true,
+    "nintendo_published": true,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-2009-0008",
+    "platform_id": "wii",
+    "title_ja": "スケート イット",
+    "title_ko": "스케이트 잇",
+    "title_ko_kind": "translated",
+    "release_jp": "2009-02-12",
+    "release_precision": "day",
+    "publisher": "エレクトロニック・アーツ",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-2009-0009",
+    "platform_id": "wii",
+    "title_ja": "Wiiであそぶ メトロイドプライム",
+    "title_ko": "Wii로 즐기는 메트로이드 프라임",
+    "title_ko_kind": "translated",
+    "release_jp": "2009-02-19",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "japan_released": true,
+    "nintendo_published": true,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-2009-0010",
+    "platform_id": "wii",
+    "title_ja": "シムアニマル",
+    "title_ko": "심애니멀",
+    "title_ko_kind": "translated",
+    "release_jp": "2009-02-19",
+    "release_precision": "day",
+    "publisher": "エレクトロニック・アーツ",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-2009-0011",
+    "platform_id": "wii",
+    "title_ja": "デッドライジング ゾンビのいけにえ",
+    "title_ko": "데드 라이징 좀비의 제물",
+    "title_ko_kind": "translated",
+    "release_jp": "2009-02-19",
+    "release_precision": "day",
+    "publisher": "カプコン",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-2009-0012",
+    "platform_id": "wii",
+    "title_ja": "ハイスクール・ミュージカル DANCE!",
+    "title_ko": "하이 스쿨 뮤지컬 댄스!",
+    "title_ko_kind": "translated",
+    "release_jp": "2009-02-26",
+    "release_precision": "day",
+    "publisher": "ディズニー・インタラクティブ・スタジオ",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-2009-0013",
+    "platform_id": "wii",
+    "title_ja": "ONE PIECE アンリミテッドクルーズ エピソード2 目覚める勇者",
+    "title_ko": "원피스 언리미티드 크루즈 에피소드 2 깨어나는 용자",
+    "title_ko_kind": "translated",
+    "release_jp": "2009-02-26",
+    "release_precision": "day",
+    "publisher": "バンダイナムコゲームス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-2009-0014",
+    "platform_id": "wii",
+    "title_ja": "リラックマ みんなでごゆるり生活",
+    "title_ko": "리락쿠마 다 함께 느긋한 생활",
+    "title_ko_kind": "translated",
+    "release_jp": "2009-03-05",
+    "release_precision": "day",
+    "publisher": "エム・ティー・オー",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-2009-0015",
+    "platform_id": "wii",
+    "title_ja": "Wiiであそぶ ピクミン2",
+    "title_ko": "Wii로 즐기는 피크민 2",
+    "title_ko_kind": "translated",
+    "release_jp": "2009-03-12",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "japan_released": true,
+    "nintendo_published": true,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-2009-0016",
+    "platform_id": "wii",
+    "title_ja": "ぼくとシムのまち パーティー",
+    "title_ko": "나와 심의 마을 파티",
+    "title_ko_kind": "translated",
+    "release_jp": "2009-03-12",
+    "release_precision": "day",
+    "publisher": "エレクトロニック・アーツ",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-2009-0017",
+    "platform_id": "wii",
+    "title_ja": "ソニックと暗黒の騎士",
+    "title_ko": "소닉과 암흑의 기사",
+    "title_ko_kind": "translated",
+    "release_jp": "2009-03-12",
+    "release_precision": "day",
+    "publisher": "セガ",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-2009-0018",
+    "platform_id": "wii",
+    "title_ja": "ファントム・ブレイブWii",
+    "title_ko": "팬텀 브레이브 Wii",
+    "title_ko_kind": "translated",
+    "release_jp": "2009-03-12",
+    "release_precision": "day",
+    "publisher": "日本一ソフトウェア",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-2009-0019",
+    "platform_id": "wii",
+    "title_ja": "WE CHEER",
+    "title_ko": "위 치어",
+    "title_ko_kind": "translated",
+    "release_jp": "2009-03-12",
+    "release_precision": "day",
+    "publisher": "バンダイナムコゲームス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-2009-0020",
+    "platform_id": "wii",
+    "title_ja": "WINTER SPORTS 2009 THE NEXT CHALLENGE",
+    "title_ko": "윈터 스포츠 2009 더 넥스트 챌린지",
+    "title_ko_kind": "translated",
+    "release_jp": "2009-03-19",
+    "release_precision": "day",
+    "publisher": "アークシステムワークス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-2009-0021",
+    "platform_id": "wii",
+    "title_ja": "ダーツWii DX",
+    "title_ko": "다트 Wii DX",
+    "title_ko_kind": "translated",
+    "release_jp": "2009-03-19",
+    "release_precision": "day",
+    "publisher": "アルファ・ユニット",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-2009-0022",
+    "platform_id": "wii",
+    "title_ja": "実況パワフルプロ野球NEXT",
+    "title_ko": "실황 파워풀 프로야구 NEXT",
+    "title_ko_kind": "translated",
+    "release_jp": "2009-03-19",
+    "release_precision": "day",
+    "publisher": "コナミデジタルエンタテインメント",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-2009-0023",
+    "platform_id": "wii",
+    "title_ja": "タイガー・ウッズPGA TOUR 09",
+    "title_ko": "타이거 우즈 PGA 투어 09",
+    "title_ko_kind": "translated",
+    "release_jp": "2009-03-19",
+    "release_precision": "day",
+    "publisher": "エレクトロニック・アーツ",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-2009-0024",
+    "platform_id": "wii",
+    "title_ja": "モノポリー",
+    "title_ko": "모노폴리",
+    "title_ko_kind": "translated",
+    "release_jp": "2009-03-19",
+    "release_precision": "day",
+    "publisher": "エレクトロニック・アーツ",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-2009-0025",
+    "platform_id": "wii",
+    "title_ja": "遊☆戯☆王 ファイブディーズ ウィリーブレイカーズ",
+    "title_ko": "유희왕 5D's 휠리 브레이커즈",
+    "title_ko_kind": "translated",
+    "release_jp": "2009-03-26",
+    "release_precision": "day",
+    "publisher": "コナミデジタルエンタテインメント",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-2009-0026",
+    "platform_id": "wii",
+    "title_ja": "007 慰めの報酬",
+    "title_ko": "007 퀀텀 오브 솔러스",
+    "title_ko_kind": "translated",
+    "release_jp": "2009-03-26",
+    "release_precision": "day",
+    "publisher": "スクウェア・エニックス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-2009-0027",
+    "platform_id": "wii",
+    "title_ja": "涼宮ハルヒの並列",
+    "title_ko": "스즈미야 하루히의 병렬",
+    "title_ko_kind": "translated",
+    "release_jp": "2009-03-26",
+    "release_precision": "day",
+    "publisher": "セガ",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-2009-0028",
+    "platform_id": "wii",
+    "title_ja": "ウイニングポストワールド",
+    "title_ko": "위닝 포스트 월드",
+    "title_ko_kind": "translated",
+    "release_jp": "2009-04-02",
+    "release_precision": "day",
+    "publisher": "コーエー",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-2009-0029",
+    "platform_id": "wii",
+    "title_ja": "ドアラでWii",
+    "title_ko": "도아라로 Wii",
+    "title_ko_kind": "translated",
+    "release_jp": "2009-04-02",
+    "release_precision": "day",
+    "publisher": "テラボックス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-2009-0030",
+    "platform_id": "wii",
+    "title_ja": "朧村正",
+    "title_ko": "오보로 무라마사",
+    "title_ko_kind": "translated",
+    "release_jp": "2009-04-09",
+    "release_precision": "day",
+    "publisher": "マーベラスエンターテイメント",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-2009-0031",
+    "platform_id": "wii",
+    "title_ja": "Rockstar Games presents Table Tennis",
+    "title_ko": "록스타 게임즈 프레젠츠 테이블 테니스",
+    "title_ko_kind": "translated",
+    "release_jp": "2009-04-16",
+    "release_precision": "day",
+    "publisher": "スパイク",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-2009-0032",
+    "platform_id": "wii",
+    "title_ja": "DECA SPORTA2 Wiiでスポーツ\"10\"種目!",
+    "title_ko": "데카 스포르타 2 Wii로 스포츠 10종목!",
+    "title_ko_kind": "translated",
+    "release_jp": "2009-04-16",
+    "release_precision": "day",
+    "publisher": "ハドソン",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-2009-0033",
+    "platform_id": "wii",
+    "title_ja": "モンスターハンターG",
+    "title_ko": "몬스터 헌터 G",
+    "title_ko_kind": "translated",
+    "release_jp": "2009-04-23",
+    "release_precision": "day",
+    "publisher": "カプコン",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-2009-0034",
+    "platform_id": "wii",
+    "title_ja": "メジャマジ・マーチ",
+    "title_ko": "메이저 마이너즈 매지스틱 마치",
+    "title_ko_kind": "translated",
+    "release_jp": "2009-04-23",
+    "release_precision": "day",
+    "publisher": "スクウェア・エニックス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-2009-0035",
+    "platform_id": "wii",
+    "title_ja": "トゥームレイダー アンダーワールド",
+    "title_ko": "툼 레이더 언더월드",
+    "title_ko_kind": "translated",
+    "release_jp": "2009-04-23",
+    "release_precision": "day",
+    "publisher": "スパイク",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-2009-0036",
+    "platform_id": "wii",
+    "title_ja": "□いアタマを○くする。Wii",
+    "title_ko": "네모난 머리를 동그랗게 Wii",
+    "title_ko_kind": "translated",
+    "release_jp": "2009-04-29",
+    "release_precision": "day",
+    "publisher": "IEインスティテュート",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-2009-0037",
+    "platform_id": "wii",
+    "title_ja": "実況パワフルメジャーリーグ2009",
+    "title_ko": "실황 파워풀 메이저리그 2009",
+    "title_ko_kind": "translated",
+    "release_jp": "2009-04-29",
+    "release_precision": "day",
+    "publisher": "コナミデジタルエンタテインメント",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-2009-0038",
+    "platform_id": "wii",
+    "title_ja": "麻雀格闘倶楽部Wii Wi-Fi対応",
+    "title_ko": "마작 격투 클럽 Wii Wi-Fi 대응",
+    "title_ko_kind": "translated",
+    "release_jp": "2009-04-29",
+    "release_precision": "day",
+    "publisher": "コナミデジタルエンタテインメント",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-2009-0039",
+    "platform_id": "wii",
+    "title_ja": "フィッシュアイズWii",
+    "title_ko": "피시 아이즈 Wii",
+    "title_ko_kind": "translated",
+    "release_jp": "2009-04-30",
+    "release_precision": "day",
+    "publisher": "マーベラスエンターテイメント",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-2009-0040",
+    "platform_id": "wii",
+    "title_ja": "ウイニングイレブン プレーメーカー2009",
+    "title_ko": "위닝 일레븐 플레이메이커 2009",
+    "title_ko_kind": "translated",
+    "release_jp": "2009-05-14",
+    "release_precision": "day",
+    "publisher": "コナミデジタルエンタテインメント",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-2009-0041",
+    "platform_id": "wii",
+    "title_ja": "タクトオブマジック",
+    "title_ko": "택트 오브 매직",
+    "title_ko_kind": "translated",
+    "release_jp": "2009-05-21",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "japan_released": true,
+    "nintendo_published": true,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-2009-0042",
+    "platform_id": "wii",
+    "title_ja": "黄金の絆",
+    "title_ko": "황금의 인연",
+    "title_ko_kind": "translated",
+    "release_jp": "2009-05-28",
+    "release_precision": "day",
+    "publisher": "ジャレコ",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-2009-0043",
+    "platform_id": "wii",
+    "title_ja": "アークライズファンタジア",
+    "title_ko": "아크 라이즈 판타지아",
+    "title_ko_kind": "translated",
+    "release_jp": "2009-06-04",
+    "release_precision": "day",
+    "publisher": "マーベラスエンターテイメント",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-2009-0044",
+    "platform_id": "wii",
+    "title_ja": "Wiiであそぶ ちびロボ!",
+    "title_ko": "Wii로 즐기는 치비로보!",
+    "title_ko_kind": "translated",
+    "release_jp": "2009-06-11",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "japan_released": true,
+    "nintendo_published": true,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-2009-0045",
+    "platform_id": "wii",
+    "title_ja": "Wiiであそぶ メトロイドプライム2 ダークエコーズ",
+    "title_ko": "Wii로 즐기는 메트로이드 프라임 2 다크 에코즈",
+    "title_ko_kind": "translated",
+    "release_jp": "2009-06-11",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "japan_released": true,
+    "nintendo_published": true,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-2009-0046",
+    "platform_id": "wii",
+    "title_ja": "ぼくとシムのまち レーシング",
+    "title_ko": "나와 심의 마을 레이싱",
+    "title_ko_kind": "translated",
+    "release_jp": "2009-06-25",
+    "release_precision": "day",
+    "publisher": "エレクトロニック・アーツ",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-2009-0047",
+    "platform_id": "wii",
+    "title_ja": "EA SPORTS グランドスラムテニス",
+    "title_ko": "EA 스포츠 그랜드 슬램 테니스",
+    "title_ko_kind": "translated",
+    "release_jp": "2009-07-02",
+    "release_precision": "day",
+    "publisher": "エレクトロニック・アーツ",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-2009-0048",
+    "platform_id": "wii",
+    "title_ja": "(社)日本野球機構承認 バッティング レボリューション",
+    "title_ko": "일본야구기구 승인 배팅 레볼루션",
+    "title_ko_kind": "translated",
+    "release_jp": "2009-07-16",
+    "release_precision": "day",
+    "publisher": "アルファユニット",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-2009-0049",
+    "platform_id": "wii",
+    "title_ja": "パンチアウト!!",
+    "title_ko": "펀치 아웃!!",
+    "title_ko_kind": "translated",
+    "release_jp": "2009-07-23",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "japan_released": true,
+    "nintendo_published": true,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-2009-0050",
+    "platform_id": "wii",
+    "title_ja": "ドラゴンボール 天下一大冒険",
+    "title_ko": "드래곤볼 천하제일 대모험",
+    "title_ko_kind": "translated",
+    "release_jp": "2009-07-23",
+    "release_precision": "day",
+    "publisher": "バンダイナムコゲームス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-2009-0051",
+    "platform_id": "wii",
+    "title_ja": "恐怖体感 呪怨",
+    "title_ko": "공포 체감 주온",
+    "title_ko_kind": "translated",
+    "release_jp": "2009-07-30",
+    "release_precision": "day",
+    "publisher": "AQインタラクティブ",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-2009-0052",
+    "platform_id": "wii",
+    "title_ja": "テレしばいWii",
+    "title_ko": "텔레 연극 Wii",
+    "title_ko_kind": "translated",
+    "release_jp": "2009-07-30",
+    "release_precision": "day",
+    "publisher": "コナミデジタルエンタテインメント",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-2009-0053",
+    "platform_id": "wii",
+    "title_ja": "モンスターハンター3",
+    "title_ko": "몬스터 헌터 3",
+    "title_ko_kind": "translated",
+    "release_jp": "2009-08-01",
+    "release_precision": "day",
+    "publisher": "カプコン",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-2009-0054",
+    "platform_id": "wii",
+    "title_ja": "EA SPORTS アクティブ パーソナルトレーナーWii 30日生活改善プログラム",
+    "title_ko": "EA 스포츠 액티브 퍼스널 트레이너 Wii 30일 생활 개선 프로그램",
+    "title_ko_kind": "translated",
+    "release_jp": "2009-08-06",
+    "release_precision": "day",
+    "publisher": "エレクトロニック・アーツ",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-2009-0055",
+    "platform_id": "wii",
+    "title_ja": "ポップンミュージック",
+    "title_ko": "팝픈 뮤직",
+    "title_ko_kind": "translated",
+    "release_jp": "2009-08-06",
+    "release_precision": "day",
+    "publisher": "コナミデジタルエンタテインメント",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-2009-0056",
+    "platform_id": "wii",
+    "title_ja": "コロリンパ2 アンソニーと金色ひまわりのタネ",
+    "title_ko": "코로린파 2 앤서니와 황금 해바라기 씨앗",
+    "title_ko_kind": "translated",
+    "release_jp": "2009-08-06",
+    "release_precision": "day",
+    "publisher": "ハドソン",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-2009-0057",
+    "platform_id": "wii",
+    "title_ja": "SDガンダム Gジェネレーションウォーズ",
+    "title_ko": "SD 건담 G 제너레이션 워즈",
+    "title_ko_kind": "translated",
+    "release_jp": "2009-08-06",
+    "release_precision": "day",
+    "publisher": "バンダイナムコゲームス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-2009-0058",
+    "platform_id": "wii",
+    "title_ja": "鋼の錬金術師 FULLMETAL ALCHEMIST -暁の王子-",
+    "title_ko": "강철의 연금술사 풀메탈 알케미스트 -새벽의 왕자-",
+    "title_ko_kind": "translated",
+    "release_jp": "2009-08-13",
+    "release_precision": "day",
+    "publisher": "スクウェア・エニックス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-2009-0059",
+    "platform_id": "wii",
+    "title_ja": "たまらん",
+    "title_ko": "타마란",
+    "title_ko_kind": "translated",
+    "release_jp": "2009-08-27",
+    "release_precision": "day",
+    "publisher": "イグニッション・エンターテインメント・リミテッド",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-2009-0060",
+    "platform_id": "wii",
+    "title_ja": "トップスピン3",
+    "title_ko": "탑 스핀 3",
+    "title_ko_kind": "translated",
+    "release_jp": "2009-09-03",
+    "release_precision": "day",
+    "publisher": "ディースリー・パブリッシャー",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-2009-0061",
+    "platform_id": "wii",
+    "title_ja": "王様物語",
+    "title_ko": "왕 이야기",
+    "title_ko_kind": "translated",
+    "release_jp": "2009-09-03",
+    "release_precision": "day",
+    "publisher": "マーベラスエンターテイメント",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-2009-0062",
+    "platform_id": "wii",
+    "title_ja": "たべモン",
+    "title_ko": "타베몬",
+    "title_ko_kind": "translated",
+    "release_jp": "2009-09-03",
+    "release_precision": "day",
+    "publisher": "バンダイナムコゲームス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-2009-0063",
+    "platform_id": "wii",
+    "title_ja": "FOREVER BLUE 海の呼び声",
+    "title_ko": "포에버 블루 바다의 부름",
+    "title_ko_kind": "translated",
+    "release_jp": "2009-09-17",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "japan_released": true,
+    "nintendo_published": true,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-2009-0064",
+    "platform_id": "wii",
+    "title_ja": "ザ・ハウス・オブ・ザ・デッド オーバーキル",
+    "title_ko": "더 하우스 오브 더 데드 오버킬",
+    "title_ko_kind": "translated",
+    "release_jp": "2009-09-17",
+    "release_precision": "day",
+    "publisher": "セガ",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-2009-0065",
+    "platform_id": "wii",
+    "title_ja": "デッドスペース エクストラクション",
+    "title_ko": "데드 스페이스 익스트랙션",
+    "title_ko_kind": "translated",
+    "release_jp": "2009-10-01",
+    "release_precision": "day",
+    "publisher": "エレクトロニック・アーツ",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-2009-0066",
+    "platform_id": "wii",
+    "title_ja": "ぼくとシムのまち エージェント 〜極悪社長から世界をすくえ大作戦!〜",
+    "title_ko": "나와 심의 마을 에이전트 ~극악 사장으로부터 세계를 구하라 대작전!~",
+    "title_ko_kind": "translated",
+    "release_jp": "2009-10-01",
+    "release_precision": "day",
+    "publisher": "エレクトロニック・アーツ",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-2009-0067",
+    "platform_id": "wii",
+    "title_ja": "ヴァルハラナイツ エルダールサーガ",
+    "title_ko": "발할라 나이츠 엘다르 사가",
+    "title_ko_kind": "translated",
+    "release_jp": "2009-10-08",
+    "release_precision": "day",
+    "publisher": "マーベラスエンターテイメント",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-2009-0068",
+    "platform_id": "wii",
+    "title_ja": "大神",
+    "title_ko": "오오카미",
+    "title_ko_kind": "translated",
+    "release_jp": "2009-10-15",
+    "release_precision": "day",
+    "publisher": "カプコン",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-2009-0069",
+    "platform_id": "wii",
+    "title_ja": "Hula Wii 楽しくフラを踊ろう!!",
+    "title_ko": "훌라 Wii 즐겁게 훌라를 추자!!",
+    "title_ko_kind": "translated",
+    "release_jp": "2009-10-22",
+    "release_precision": "day",
+    "publisher": "マイルストーン",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-2009-0070",
+    "platform_id": "wii",
+    "title_ja": "FIFA10 ワールドクラスサッカー",
+    "title_ko": "FIFA 10 월드 클래스 사커",
+    "title_ko_kind": "translated",
+    "release_jp": "2009-10-22",
+    "release_precision": "day",
+    "publisher": "エレクトロニック・アーツ",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-2009-0071",
+    "platform_id": "wii",
+    "title_ja": "女番社長レナWii 猫社長、つかえる社員大募集。",
+    "title_ko": "여번 사장 레나 Wii 고양이 사장, 쓸 만한 사원 대모집",
+    "title_ko_kind": "translated",
+    "release_jp": "2009-10-22",
+    "release_precision": "day",
+    "publisher": "ジョルダン",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-2009-0072",
+    "platform_id": "wii",
+    "title_ja": "罪と罰 宇宙の後継者",
+    "title_ko": "죄와 벌 우주의 후계자",
+    "title_ko_kind": "translated",
+    "release_jp": "2009-10-29",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "japan_released": true,
+    "nintendo_published": true,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-2009-0073",
+    "platform_id": "wii",
+    "title_ja": "珍スポーツ",
+    "title_ko": "별난 스포츠",
+    "title_ko_kind": "translated",
+    "release_jp": "2009-10-29",
+    "release_precision": "day",
+    "publisher": "セガ",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-2009-0074",
+    "platform_id": "wii",
+    "title_ja": "スーパーロボット大戦NEO",
+    "title_ko": "슈퍼로봇대전 NEO",
+    "title_ko_kind": "translated",
+    "release_jp": "2009-10-29",
+    "release_precision": "day",
+    "publisher": "バンダイナムコゲームス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-2009-0075",
+    "platform_id": "wii",
+    "title_ja": "マリオ&ソニック AT バンクーバーオリンピック",
+    "title_ko": "마리오와 소닉 밴쿠버 올림픽",
+    "title_ko_kind": "translated",
+    "release_jp": "2009-11-05",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "japan_released": true,
+    "nintendo_published": true,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-2009-0076",
+    "platform_id": "wii",
+    "title_ja": "ファイナルファンタジー・クリスタルクロニクル クリスタルベアラー",
+    "title_ko": "파이널 판타지 크리스탈 크로니클 크리스탈 베어러",
+    "title_ko_kind": "translated",
+    "release_jp": "2009-11-12",
+    "release_precision": "day",
+    "publisher": "スクウェア・エニックス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-2009-0077",
+    "platform_id": "wii",
+    "title_ja": "ファミリーチャレンジWii",
+    "title_ko": "패밀리 챌린지 Wii",
+    "title_ko_kind": "translated",
+    "release_jp": "2009-11-19",
+    "release_precision": "day",
+    "publisher": "コナミデジタルエンタテインメント",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-2009-0078",
+    "platform_id": "wii",
+    "title_ja": "CALLING 〜黒き着信〜",
+    "title_ko": "콜링 ~검은 착신~",
+    "title_ko_kind": "translated",
+    "release_jp": "2009-11-19",
+    "release_precision": "day",
+    "publisher": "ハドソン",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-2009-0079",
+    "platform_id": "wii",
+    "title_ja": "メタルファイト ベイブレード ガチンコスタジアム",
+    "title_ko": "메탈 파이트 베이블레이드 진검승부 스타디움",
+    "title_ko_kind": "translated",
+    "release_jp": "2009-11-19",
+    "release_precision": "day",
+    "publisher": "ハドソン",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-2009-0080",
+    "platform_id": "wii",
+    "title_ja": "太鼓の達人Wii ドドーンと2代目!",
+    "title_ko": "태고의 달인 Wii 두둥! 2대째",
+    "title_ko_kind": "translated",
+    "release_jp": "2009-11-19",
+    "release_precision": "day",
+    "publisher": "バンダイナムコゲームス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-2009-0081",
+    "platform_id": "wii",
+    "title_ja": "シムアニマル アフリカ",
+    "title_ko": "심애니멀 아프리카",
+    "title_ko_kind": "translated",
+    "release_jp": "2009-11-26",
+    "release_precision": "day",
+    "publisher": "エレクトロニック・アーツ",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-2009-0082",
+    "platform_id": "wii",
+    "title_ja": "NARUTO-ナルト-疾風伝 龍刃記",
+    "title_ko": "나루토 질풍전 용인기",
+    "title_ko_kind": "translated",
+    "release_jp": "2009-11-26",
+    "release_precision": "day",
+    "publisher": "タカラトミー",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-2009-0083",
+    "platform_id": "wii",
+    "title_ja": "ぷよぷよ7",
+    "title_ko": "뿌요뿌요 7",
+    "title_ko_kind": "translated",
+    "release_jp": "2009-11-26",
+    "release_precision": "day",
+    "publisher": "セガ",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-2009-0084",
+    "platform_id": "wii",
+    "title_ja": "桃太郎電鉄2010 戦国・維新のヒーロー大集合!の巻",
+    "title_ko": "모모타로 전철 2010 전국·유신의 영웅 대집합! 편",
+    "title_ko_kind": "translated",
+    "release_jp": "2009-11-26",
+    "release_precision": "day",
+    "publisher": "ハドソン",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-2009-0085",
+    "platform_id": "wii",
+    "title_ja": "カラオケJOYSOUND Wii DX",
+    "title_ko": "가라오케 JOYSOUND Wii DX",
+    "title_ko_kind": "translated",
+    "release_jp": "2009-11-26",
+    "release_precision": "day",
+    "publisher": "ハドソン",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-2009-0086",
+    "platform_id": "wii",
+    "title_ja": "ラビッツ・ゴー・ホーム",
+    "title_ko": "래비드 고 홈",
+    "title_ko_kind": "translated",
+    "release_jp": "2009-11-26",
+    "release_precision": "day",
+    "publisher": "ユービーアイソフト",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-2009-0087",
+    "platform_id": "wii",
+    "title_ja": "アイソメトリック&カラテエクササイズ Wiiで骨盤Fitness",
+    "title_ko": "아이소메트릭 & 가라테 운동 Wii로 골반 피트니스",
+    "title_ko_kind": "translated",
+    "release_jp": "2009-12-03",
+    "release_precision": "day",
+    "publisher": "IEインスティテュート",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-2009-0088",
+    "platform_id": "wii",
+    "title_ja": "カールじいさんの空飛ぶ家",
+    "title_ko": "업",
+    "title_ko_kind": "translated",
+    "release_jp": "2009-12-03",
+    "release_precision": "day",
+    "publisher": "イーフロンティア",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-2009-0089",
+    "platform_id": "wii",
+    "title_ja": "戦国無双3",
+    "title_ko": "전국무쌍 3",
+    "title_ko_kind": "translated",
+    "release_jp": "2009-12-03",
+    "release_precision": "day",
+    "publisher": "コーエー",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-2009-0090",
+    "platform_id": "wii",
+    "title_ja": "東京フレンドパークII決定版 〜みんなで挑戦!体感アトラクション〜",
+    "title_ko": "도쿄 프렌드 파크 II 결정판 ~다 함께 도전! 체감 어트랙션~",
+    "title_ko_kind": "translated",
+    "release_jp": "2009-12-03",
+    "release_precision": "day",
+    "publisher": "スパイク",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-2009-0091",
+    "platform_id": "wii",
+    "title_ja": "匠レストランは大繁盛!",
+    "title_ko": "장인의 레스토랑은 대번창!",
+    "title_ko_kind": "translated",
+    "release_jp": "2009-12-03",
+    "release_precision": "day",
+    "publisher": "ドラス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-2009-0092",
+    "platform_id": "wii",
+    "title_ja": "仮面ライダー クライマックスヒーローズW",
+    "title_ko": "가면라이더 클라이맥스 히어로즈 W",
+    "title_ko_kind": "translated",
+    "release_jp": "2009-12-03",
+    "release_precision": "day",
+    "publisher": "バンダイナムコゲームス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-2009-0093",
+    "platform_id": "wii",
+    "title_ja": "ウイニングイレブン プレーメーカー2010",
+    "title_ko": "위닝 일레븐 플레이메이커 2010",
+    "title_ko_kind": "translated",
+    "release_jp": "2009-12-10",
+    "release_precision": "day",
+    "publisher": "コナミデジタルエンタテインメント",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-2009-0094",
+    "platform_id": "wii",
+    "title_ja": "鋼の錬金術師 FULLMETAL ALCHEMIST -黄昏の少女-",
+    "title_ko": "강철의 연금술사 풀메탈 알케미스트 -황혼의 소녀-",
+    "title_ko_kind": "translated",
+    "release_jp": "2009-12-10",
+    "release_precision": "day",
+    "publisher": "スクウェア・エニックス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-2009-0095",
+    "platform_id": "wii",
+    "title_ja": "闘真伝",
+    "title_ko": "투진전",
+    "title_ko_kind": "translated",
+    "release_jp": "2009-12-10",
+    "release_precision": "day",
+    "publisher": "タカラトミー",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-2009-0096",
+    "platform_id": "wii",
+    "title_ja": "テイルズ オブ グレイセス",
+    "title_ko": "테일즈 오브 그레이세스",
+    "title_ko_kind": "translated",
+    "release_jp": "2009-12-10",
+    "release_precision": "day",
+    "publisher": "バンダイナムコゲームス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-2009-0097",
+    "platform_id": "wii",
+    "title_ja": "ファミリートレーナー2",
+    "title_ko": "패밀리 트레이너 2",
+    "title_ko_kind": "translated",
+    "release_jp": "2009-12-10",
+    "release_precision": "day",
+    "publisher": "バンダイナムコゲームス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-2009-0098",
+    "platform_id": "wii",
+    "title_ja": "NHK紅白クイズ合戦",
+    "title_ko": "NHK 홍백 퀴즈 합전",
+    "title_ko_kind": "translated",
+    "release_jp": "2009-12-17",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "japan_released": true,
+    "nintendo_published": true,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-2009-0099",
+    "platform_id": "wii",
+    "title_ja": "ニード・フォー・スピード ナイトロ",
+    "title_ko": "니드 포 스피드 니트로",
+    "title_ko_kind": "translated",
+    "release_jp": "2009-12-17",
+    "release_precision": "day",
+    "publisher": "エレクトロニック・アーツ",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  },
+  {
+    "catalog_key": "wii-jp-2009-0100",
+    "platform_id": "wii",
+    "title_ja": "F1 2009",
+    "title_ko": "F1 2009 (에프원 2009)",
+    "title_ko_kind": "translated",
+    "release_jp": "2009-12-17",
+    "release_precision": "day",
+    "publisher": "コードマスターズ",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ],
+    "release_format": "physical"
+  }
+]
