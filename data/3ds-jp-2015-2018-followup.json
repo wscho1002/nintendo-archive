@@ -1,0 +1,546 @@
+[
+  {
+    "catalog_key": "3ds-jp-followup-001-0001",
+    "platform_id": "3ds",
+    "title_ja": "小林が可愛すぎてツライっ!!ゲームでもキュン萌えMAXが止まらないっ(*´ェ`*)",
+    "title_ko": "코바야시가 너무 귀여워서 괴로워!! 게임에서도 두근거림 MAX가 멈추지 않아",
+    "title_ko_kind": "translated",
+    "release_jp": "2015-08-27",
+    "release_precision": "day",
+    "publisher": "ハピネット",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://www.famitsu.com/news/201505/07078110.html"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-followup-001-0002",
+    "platform_id": "3ds",
+    "title_ja": "ディズニーアートアカデミー",
+    "title_ko": "디즈니 아트 아카데미",
+    "title_ko_kind": "translated",
+    "release_jp": "2016-04-07",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "japan_released": true,
+    "nintendo_published": true,
+    "source_urls": [
+      "https://www.nintendo.co.jp/3ds/bwdj/index.html"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-followup-001-0003",
+    "platform_id": "3ds",
+    "title_ja": "ドラゴンクエストモンスターズ ジョーカー3 プロフェッショナル",
+    "title_ko": "드래곤 퀘스트 몬스터즈 조커 3 프로페셔널",
+    "title_ko_kind": "translated",
+    "release_jp": "2017-02-09",
+    "release_precision": "day",
+    "publisher": "スクウェア・エニックス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://ja.wikipedia.org/wiki/ニンテンドー3DSのゲームタイトル一覧"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-followup-001-0004",
+    "platform_id": "3ds",
+    "title_ja": "フューチャーカード バディファイト 目指せ!バディチャンピオン!",
+    "title_ko": "퓨처 카드 버디파이트 목표는! 버디 챔피언!",
+    "title_ko_kind": "translated",
+    "release_jp": "2017-03-16",
+    "release_precision": "day",
+    "publisher": "フリュー",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://ja.wikipedia.org/wiki/ニンテンドー3DSのゲームタイトル一覧"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-followup-001-0005",
+    "platform_id": "3ds",
+    "title_ja": "かわいいペットとくらそう! わんニャン&ミニミニアニマル",
+    "title_ko": "귀여운 반려동물과 살자! 멍냥 & 미니미니 애니멀",
+    "title_ko_kind": "translated",
+    "release_jp": "2017-04-06",
+    "release_precision": "day",
+    "publisher": "日本コロムビア",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://ja.wikipedia.org/wiki/ニンテンドー3DSのゲームタイトル一覧"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-followup-001-0006",
+    "platform_id": "3ds",
+    "title_ja": "進撃の巨人 死地からの脱出",
+    "title_ko": "진격의 거인 사지에서의 탈출",
+    "title_ko_kind": "translated",
+    "release_jp": "2017-05-11",
+    "release_precision": "day",
+    "publisher": "コーエーテクモゲームス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://ja.wikipedia.org/wiki/ニンテンドー3DSのゲームタイトル一覧"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-followup-001-0007",
+    "platform_id": "3ds",
+    "title_ja": "アライアンス・アライブ",
+    "title_ko": "얼라이언스 얼라이브",
+    "title_ko_kind": "translated",
+    "release_jp": "2017-06-22",
+    "release_precision": "day",
+    "publisher": "フリュー",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://ja.wikipedia.org/wiki/ニンテンドー3DSのゲームタイトル一覧"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-followup-001-0008",
+    "platform_id": "3ds",
+    "title_ja": "ラジアントヒストリア パーフェクトクロノロジー",
+    "title_ko": "래디언트 히스토리아 퍼펙트 크로놀로지",
+    "title_ko_kind": "translated",
+    "release_jp": "2017-06-29",
+    "release_precision": "day",
+    "publisher": "アトラス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://ja.wikipedia.org/wiki/ニンテンドー3DSのゲームタイトル一覧"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-followup-001-0009",
+    "platform_id": "3ds",
+    "title_ja": "ファーミングシミュレーター18 ポケット農園4",
+    "title_ko": "파밍 시뮬레이터 18 포켓 농원 4",
+    "title_ko_kind": "translated",
+    "release_jp": "2017-07-20",
+    "release_precision": "day",
+    "publisher": "インターグロー",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://ja.wikipedia.org/wiki/ニンテンドー3DSのゲームタイトル一覧"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-followup-001-0010",
+    "platform_id": "3ds",
+    "title_ja": "公益財団法人 日本漢字能力検定協会 漢検トレーニング2",
+    "title_ko": "일본 한자능력검정협회 한검 트레이닝 2",
+    "title_ko_kind": "translated",
+    "release_jp": "2017-07-20",
+    "release_precision": "day",
+    "publisher": "イマジニア",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://ja.wikipedia.org/wiki/ニンテンドー3DSのゲームタイトル一覧"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-followup-001-0011",
+    "platform_id": "3ds",
+    "title_ja": "すみっコぐらし ここ、どこなんです?",
+    "title_ko": "스밋코구라시 여기, 어디인가요?",
+    "title_ko_kind": "translated",
+    "release_jp": "2017-07-20",
+    "release_precision": "day",
+    "publisher": "日本コロムビア",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://ja.wikipedia.org/wiki/ニンテンドー3DSのゲームタイトル一覧"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-followup-001-0012",
+    "platform_id": "3ds",
+    "title_ja": "探偵 神宮寺三郎 GHOST OF THE DUSK",
+    "title_ko": "탐정 진구지 사부로 고스트 오브 더 더스크",
+    "title_ko_kind": "translated",
+    "release_jp": "2017-08-31",
+    "release_precision": "day",
+    "publisher": "アークシステムワークス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://ja.wikipedia.org/wiki/ニンテンドー3DSのゲームタイトル一覧"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-followup-001-0013",
+    "platform_id": "3ds",
+    "title_ja": "世界樹と不思議のダンジョン2",
+    "title_ko": "세계수와 불가사의 던전 2",
+    "title_ko_kind": "translated",
+    "release_jp": "2017-08-31",
+    "release_precision": "day",
+    "publisher": "アトラス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://ja.wikipedia.org/wiki/ニンテンドー3DSのゲームタイトル一覧"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-followup-001-0014",
+    "platform_id": "3ds",
+    "title_ja": "真・女神転生 DEEP STRANGE JOURNEY",
+    "title_ko": "진 여신전생 딥 스트레인지 저니",
+    "title_ko_kind": "translated",
+    "release_jp": "2017-10-26",
+    "release_precision": "day",
+    "publisher": "アトラス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://ja.wikipedia.org/wiki/ニンテンドー3DSのゲームタイトル一覧"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-followup-001-0015",
+    "platform_id": "3ds",
+    "title_ja": "アイドルタイムプリパラ 夢オールスターライブ!",
+    "title_ko": "아이돌 타임 프리파라 꿈의 올스타 라이브!",
+    "title_ko_kind": "translated",
+    "release_jp": "2017-10-26",
+    "release_precision": "day",
+    "publisher": "タカラトミーアーツ",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://ja.wikipedia.org/wiki/ニンテンドー3DSのゲームタイトル一覧"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-followup-001-0016",
+    "platform_id": "3ds",
+    "title_ja": "12歳。 〜とろけるパズル♡ふたりのハーモニー",
+    "title_ko": "12살 ~사르르 녹는 퍼즐♡둘의 하모니",
+    "title_ko_kind": "translated",
+    "release_jp": "2017-10-26",
+    "release_precision": "day",
+    "publisher": "ハピネット",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://ja.wikipedia.org/wiki/ニンテンドー3DSのゲームタイトル一覧"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-followup-001-0017",
+    "platform_id": "3ds",
+    "title_ja": "ケーキ屋さん物語 おいしいスイーツをつくろう!",
+    "title_ko": "케이크 가게 이야기 맛있는 디저트를 만들자!",
+    "title_ko_kind": "translated",
+    "release_jp": "2017-11-09",
+    "release_precision": "day",
+    "publisher": "日本コロムビア",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://ja.wikipedia.org/wiki/ニンテンドー3DSのゲームタイトル一覧"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-followup-001-0018",
+    "platform_id": "3ds",
+    "title_ja": "アイドル×戦士 ミラクルちゅーんず! ゲームでチューンアップ!だプン!",
+    "title_ko": "아이돌×전사 미라클 튠즈! 게임으로 튠 업!",
+    "title_ko_kind": "translated",
+    "release_jp": "2017-11-09",
+    "release_precision": "day",
+    "publisher": "フリュー",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://ja.wikipedia.org/wiki/ニンテンドー3DSのゲームタイトル一覧"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-followup-001-0019",
+    "platform_id": "3ds",
+    "title_ja": "プリプリちぃちゃん!! プリプリ デコるーむ!",
+    "title_ko": "프리프리 치이짱!! 프리프리 데코 룸!",
+    "title_ko_kind": "translated",
+    "release_jp": "2017-11-16",
+    "release_precision": "day",
+    "publisher": "コナミデジタルエンタテインメント",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://ja.wikipedia.org/wiki/ニンテンドー3DSのゲームタイトル一覧"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-followup-001-0020",
+    "platform_id": "3ds",
+    "title_ja": "逆転裁判4",
+    "title_ko": "역전재판 4",
+    "title_ko_kind": "translated",
+    "release_jp": "2017-11-22",
+    "release_precision": "day",
+    "publisher": "カプコン",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://ja.wikipedia.org/wiki/ニンテンドー3DSのゲームタイトル一覧"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-followup-001-0021",
+    "platform_id": "3ds",
+    "title_ja": "ベイブレードバースト ゴッド",
+    "title_ko": "베이블레이드 버스트 갓",
+    "title_ko_kind": "translated",
+    "release_jp": "2017-11-23",
+    "release_precision": "day",
+    "publisher": "フリュー",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://ja.wikipedia.org/wiki/ニンテンドー3DSのゲームタイトル一覧"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-followup-001-0022",
+    "platform_id": "3ds",
+    "title_ja": "クレヨンしんちゃん 激アツ!おでんわ〜るど大コン乱!!",
+    "title_ko": "크레용 신짱 뜨거워! 오뎅 월드 대혼란!!",
+    "title_ko_kind": "translated",
+    "release_jp": "2017-11-30",
+    "release_precision": "day",
+    "publisher": "フリュー",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://ja.wikipedia.org/wiki/ニンテンドー3DSのゲームタイトル一覧"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-followup-001-0023",
+    "platform_id": "3ds",
+    "title_ja": "進撃の巨人2〜未来の座標〜",
+    "title_ko": "진격의 거인 2 ~미래의 좌표~",
+    "title_ko_kind": "translated",
+    "release_jp": "2017-11-30",
+    "release_precision": "day",
+    "publisher": "スパイク・チュンソフト",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://ja.wikipedia.org/wiki/ニンテンドー3DSのゲームタイトル一覧"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-followup-001-0024",
+    "platform_id": "3ds",
+    "title_ja": "スイキャラ スイーツ学校へようこそ!",
+    "title_ko": "스이캐러 디저트 학교에 어서 오세요!",
+    "title_ko_kind": "translated",
+    "release_jp": "2017-11-30",
+    "release_precision": "day",
+    "publisher": "フリュー",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://ja.wikipedia.org/wiki/ニンテンドー3DSのゲームタイトル一覧"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-followup-001-0025",
+    "platform_id": "3ds",
+    "title_ja": "牧場物語 ふたごの村＋",
+    "title_ko": "목장이야기 쌍둥이 마을 플러스",
+    "title_ko_kind": "translated",
+    "release_jp": "2017-12-14",
+    "release_precision": "day",
+    "publisher": "マーベラス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://ja.wikipedia.org/wiki/ニンテンドー3DSのゲームタイトル一覧"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-followup-001-0026",
+    "platform_id": "3ds",
+    "title_ja": "妖怪ウォッチバスターズ2 秘宝伝説バンバラヤー ソード",
+    "title_ko": "요괴워치 버스터즈 2 비보전설 밤바라야 소드",
+    "title_ko_kind": "translated",
+    "release_jp": "2017-12-16",
+    "release_precision": "day",
+    "publisher": "レベルファイブ",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://ja.wikipedia.org/wiki/ニンテンドー3DSのゲームタイトル一覧"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-followup-001-0027",
+    "platform_id": "3ds",
+    "title_ja": "妖怪ウォッチバスターズ2 秘宝伝説バンバラヤー マグナム",
+    "title_ko": "요괴워치 버스터즈 2 비보전설 밤바라야 매그넘",
+    "title_ko_kind": "translated",
+    "release_jp": "2017-12-16",
+    "release_precision": "day",
+    "publisher": "レベルファイブ",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://ja.wikipedia.org/wiki/ニンテンドー3DSのゲームタイトル一覧"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-followup-001-0028",
+    "platform_id": "3ds",
+    "title_ja": "ドラえもん のび太の宝島",
+    "title_ko": "도라에몽 노비타의 보물섬",
+    "title_ko_kind": "translated",
+    "release_jp": "2018-03-01",
+    "release_precision": "day",
+    "publisher": "フリュー",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://ja.wikipedia.org/wiki/ニンテンドー3DSのゲームタイトル一覧"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-followup-001-0029",
+    "platform_id": "3ds",
+    "title_ja": "フューチャーカード バディファイト 誕生!オレたちの最強バディ!",
+    "title_ko": "퓨처 카드 버디파이트 탄생! 우리의 최강 버디!",
+    "title_ko_kind": "translated",
+    "release_jp": "2018-03-15",
+    "release_precision": "day",
+    "publisher": "フリュー",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://ja.wikipedia.org/wiki/ニンテンドー3DSのゲームタイトル一覧"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-followup-001-0030",
+    "platform_id": "3ds",
+    "title_ja": "美容師デビュー物語 トップスタイリストをめざそう!",
+    "title_ko": "미용사 데뷔 이야기 톱 스타일리스트를 목표로!",
+    "title_ko_kind": "translated",
+    "release_jp": "2018-03-29",
+    "release_precision": "day",
+    "publisher": "日本コロムビア",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://ja.wikipedia.org/wiki/ニンテンドー3DSのゲームタイトル一覧"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-followup-001-0031",
+    "platform_id": "3ds",
+    "title_ja": "かわいいペットとくらそう! わんニャン&アイドルアニマル",
+    "title_ko": "귀여운 반려동물과 살자! 멍냥 & 아이돌 애니멀",
+    "title_ko_kind": "translated",
+    "release_jp": "2018-04-05",
+    "release_precision": "day",
+    "publisher": "日本コロムビア",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://ja.wikipedia.org/wiki/ニンテンドー3DSのゲームタイトル一覧"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-followup-001-0032",
+    "platform_id": "3ds",
+    "title_ja": "たのしく・おもしろく 漢検小学生",
+    "title_ko": "즐겁고 재미있게 한검 초등학생",
+    "title_ko_kind": "translated",
+    "release_jp": "2018-04-19",
+    "release_precision": "day",
+    "publisher": "小学館",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://ja.wikipedia.org/wiki/ニンテンドー3DSのゲームタイトル一覧"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-followup-001-0033",
+    "platform_id": "3ds",
+    "title_ja": "世界樹の迷宮X",
+    "title_ko": "세계수의 미궁 X",
+    "title_ko_kind": "translated",
+    "release_jp": "2018-08-02",
+    "release_precision": "day",
+    "publisher": "アトラス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://ja.wikipedia.org/wiki/ニンテンドー3DSのゲームタイトル一覧"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-followup-001-0034",
+    "platform_id": "3ds",
+    "title_ja": "ネコ・トモ",
+    "title_ko": "고양이 친구",
+    "title_ko_kind": "translated",
+    "release_jp": "2018-11-21",
+    "release_precision": "day",
+    "publisher": "バンダイナムコエンターテインメント",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://ja.wikipedia.org/wiki/ニンテンドー3DSのゲームタイトル一覧"
+    ],
+    "release_format": "카트리지"
+  }
+]
