@@ -1,0 +1,1186 @@
+[
+  {
+    "catalog_key": "3ds-jp-2011-0001",
+    "platform_id": "3ds",
+    "title_ja": "ウイニングイレブン 3DSoccer",
+    "title_ko": "위닝 일레븐 3D 사커",
+    "title_ko_kind": "translated",
+    "release_jp": "2011-02-26",
+    "release_precision": "day",
+    "publisher": "コナミデジタルエンタテインメント",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2011-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2011-0002",
+    "platform_id": "3ds",
+    "title_ja": "コンバット オブ ジャイアント ダイナソー3D",
+    "title_ko": "컴뱃 오브 자이언트 다이너소어 3D",
+    "title_ko_kind": "translated",
+    "release_jp": "2011-02-26",
+    "release_precision": "day",
+    "publisher": "ユービーアイソフト",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2011-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2011-0003",
+    "platform_id": "3ds",
+    "title_ja": "戦国無双 Chronicle",
+    "title_ko": "전국무쌍 크로니클",
+    "title_ko_kind": "translated",
+    "release_jp": "2011-02-26",
+    "release_precision": "day",
+    "publisher": "コーエーテクモゲームス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2011-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2011-0004",
+    "platform_id": "3ds",
+    "title_ja": "とびだす!パズルボブル 3D",
+    "title_ko": "튀어나오는! 퍼즐 보블 3D",
+    "title_ko_kind": "translated",
+    "release_jp": "2011-02-26",
+    "release_precision": "day",
+    "publisher": "スクウェア・エニックス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2011-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2011-0005",
+    "platform_id": "3ds",
+    "title_ja": "レイトン教授と奇跡の仮面",
+    "title_ko": "레이튼 교수와 기적의 가면",
+    "title_ko_kind": "translated",
+    "release_jp": "2011-02-26",
+    "release_precision": "day",
+    "publisher": "レベルファイブ",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2011-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2011-0006",
+    "platform_id": "3ds",
+    "title_ja": "上海3Dキューブ",
+    "title_ko": "상하이 3D 큐브",
+    "title_ko_kind": "translated",
+    "release_jp": "2011-03-03",
+    "release_precision": "day",
+    "publisher": "サンソフト",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2011-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2011-0007",
+    "platform_id": "3ds",
+    "title_ja": "スーパーモンキーボール3D",
+    "title_ko": "슈퍼 몽키볼 3D",
+    "title_ko_kind": "translated",
+    "release_jp": "2011-03-03",
+    "release_precision": "day",
+    "publisher": "セガ",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2011-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2011-0008",
+    "platform_id": "3ds",
+    "title_ja": "ASPHALT 3D:NITRO RACING",
+    "title_ko": "아스팔트 3D 니트로 레이싱",
+    "title_ko_kind": "translated",
+    "release_jp": "2011-03-10",
+    "release_precision": "day",
+    "publisher": "コナミデジタルエンタテインメント",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2011-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2011-0009",
+    "platform_id": "3ds",
+    "title_ja": "Tom Clancy’s スプリンターセル 3D",
+    "title_ko": "톰 클랜시의 스플린터 셀 3D",
+    "title_ko_kind": "translated",
+    "release_jp": "2011-03-17",
+    "release_precision": "day",
+    "publisher": "ユービーアイソフト",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2011-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2011-0010",
+    "platform_id": "3ds",
+    "title_ja": "GUNDAM THE 3D BATTLE",
+    "title_ko": "건담 더 3D 배틀",
+    "title_ko_kind": "translated",
+    "release_jp": "2011-03-24",
+    "release_precision": "day",
+    "publisher": "バンダイナムコゲームス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2011-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2011-0011",
+    "platform_id": "3ds",
+    "title_ja": "ラビッツ タイム・トラベル",
+    "title_ko": "래비드 타임 트래블",
+    "title_ko_kind": "translated",
+    "release_jp": "2011-03-24",
+    "release_precision": "day",
+    "publisher": "ユービーアイソフト",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2011-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2011-0012",
+    "platform_id": "3ds",
+    "title_ja": "ウイルスシューターXX",
+    "title_ko": "바이러스 슈터 XX",
+    "title_ko_kind": "translated",
+    "release_jp": "2011-03-31",
+    "release_precision": "day",
+    "publisher": "ドラス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2011-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2011-0013",
+    "platform_id": "3ds",
+    "title_ja": "NARUTO -ナルト- 疾風伝 忍立体絵巻! 最強忍界決戦!!",
+    "title_ko": "나루토 질풍전 닌자 입체 두루마리! 최강 닌자계 결전!!",
+    "title_ko_kind": "translated",
+    "release_jp": "2011-03-31",
+    "release_precision": "day",
+    "publisher": "タカラトミー",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2011-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2011-0014",
+    "platform_id": "3ds",
+    "title_ja": "ニコリの数独3D 〜8つのパズルで1000問〜",
+    "title_ko": "니코리의 스도쿠 3D ~8종류 퍼즐 1000문제~",
+    "title_ko_kind": "translated",
+    "release_jp": "2011-03-31",
+    "release_precision": "day",
+    "publisher": "ハムスター",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2011-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2011-0015",
+    "platform_id": "3ds",
+    "title_ja": "BLAZBLUE CONTINUUM SHIFT II",
+    "title_ko": "블레이블루 컨티뉴엄 시프트 II",
+    "title_ko_kind": "translated",
+    "release_jp": "2011-03-31",
+    "release_precision": "day",
+    "publisher": "アークシステムワークス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2011-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2011-0016",
+    "platform_id": "3ds",
+    "title_ja": "プロ野球 ファミスタ2011",
+    "title_ko": "프로야구 패미스타 2011",
+    "title_ko_kind": "translated",
+    "release_jp": "2011-03-31",
+    "release_precision": "day",
+    "publisher": "バンダイナムコゲームス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2011-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2011-0017",
+    "platform_id": "3ds",
+    "title_ja": "ザ・シムズ3",
+    "title_ko": "심즈 3",
+    "title_ko_kind": "translated",
+    "release_jp": "2011-04-01",
+    "release_precision": "day",
+    "publisher": "エレクトロニック・アーツ",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2011-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2011-0018",
+    "platform_id": "3ds",
+    "title_ja": "Cubic Ninja",
+    "title_ko": "큐빅 닌자",
+    "title_ko_kind": "translated",
+    "release_jp": "2011-04-07",
+    "release_precision": "day",
+    "publisher": "AQインタラクティブ",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2011-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2011-0019",
+    "platform_id": "3ds",
+    "title_ja": "空間さがしもの系 脳力開発 3D脳トレーニング",
+    "title_ko": "공간 숨은 물건 찾기 두뇌 개발 3D 두뇌 트레이닝",
+    "title_ko_kind": "translated",
+    "release_jp": "2011-04-07",
+    "release_precision": "day",
+    "publisher": "IEインスティテュート",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2011-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2011-0020",
+    "platform_id": "3ds",
+    "title_ja": "プロ野球スピリッツ2011",
+    "title_ko": "프로야구 스피리츠 2011",
+    "title_ko_kind": "translated",
+    "release_jp": "2011-04-14",
+    "release_precision": "day",
+    "publisher": "コナミデジタルエンタテインメント",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2011-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2011-0021",
+    "platform_id": "3ds",
+    "title_ja": "DECA SPORTA 3D SPORTS",
+    "title_ko": "데카 스포르타 3D 스포츠",
+    "title_ko_kind": "translated",
+    "release_jp": "2011-04-28",
+    "release_precision": "day",
+    "publisher": "ハドソン",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2011-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2011-0022",
+    "platform_id": "3ds",
+    "title_ja": "スティールダイバー",
+    "title_ko": "스틸 다이버",
+    "title_ko_kind": "translated",
+    "release_jp": "2011-05-12",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "japan_released": true,
+    "nintendo_published": true,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2011-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2011-0023",
+    "platform_id": "3ds",
+    "title_ja": "アニマルリゾート 動物園をつくろう!!",
+    "title_ko": "애니멀 리조트 동물원을 만들자!!",
+    "title_ko_kind": "translated",
+    "release_jp": "2011-05-19",
+    "release_precision": "day",
+    "publisher": "マーベラスエンターテイメント",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2011-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2011-0024",
+    "platform_id": "3ds",
+    "title_ja": "ゴーストリコン シャドーウォー",
+    "title_ko": "고스트 리콘 섀도 워",
+    "title_ko_kind": "translated",
+    "release_jp": "2011-05-19",
+    "release_precision": "day",
+    "publisher": "ユービーアイソフト",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2011-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2011-0025",
+    "platform_id": "3ds",
+    "title_ja": "DEAD OR ALIVE Dimensions",
+    "title_ko": "데드 오어 얼라이브 디멘션즈",
+    "title_ko_kind": "translated",
+    "release_jp": "2011-05-19",
+    "release_precision": "day",
+    "publisher": "コーエーテクモゲームス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2011-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2011-0026",
+    "platform_id": "3ds",
+    "title_ja": "ONE PIECE アンリミテッドクルーズ スペシャル",
+    "title_ko": "원피스 언리미티드 크루즈 스페셜",
+    "title_ko_kind": "translated",
+    "release_jp": "2011-05-26",
+    "release_precision": "day",
+    "publisher": "バンダイナムコゲームス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2011-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2011-0027",
+    "platform_id": "3ds",
+    "title_ja": "バイオハザード ザ・マーセナリーズ 3D",
+    "title_ko": "바이오하자드 더 머서너리즈 3D",
+    "title_ko_kind": "translated",
+    "release_jp": "2011-06-02",
+    "release_precision": "day",
+    "publisher": "カプコン",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2011-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2011-0028",
+    "platform_id": "3ds",
+    "title_ja": "数独と3つのパズル〜ニコリのパズルバラエティ〜",
+    "title_ko": "스도쿠와 세 가지 퍼즐 ~니코리의 퍼즐 버라이어티~",
+    "title_ko_kind": "translated",
+    "release_jp": "2011-06-02",
+    "release_precision": "day",
+    "publisher": "ハドソン",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2011-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2011-0029",
+    "platform_id": "3ds",
+    "title_ja": "タッチ!ダブルペンスポーツ",
+    "title_ko": "터치! 더블 펜 스포츠",
+    "title_ko_kind": "translated",
+    "release_jp": "2011-06-02",
+    "release_precision": "day",
+    "publisher": "バンダイナムコゲームス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2011-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2011-0030",
+    "platform_id": "3ds",
+    "title_ja": "FISH ON",
+    "title_ko": "피시 온",
+    "title_ko_kind": "translated",
+    "release_jp": "2011-06-09",
+    "release_precision": "day",
+    "publisher": "アスキー・メディアワークス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2011-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2011-0031",
+    "platform_id": "3ds",
+    "title_ja": "パックマン&ギャラガ ディメンションズ",
+    "title_ko": "팩맨 & 갤러가 디멘션즈",
+    "title_ko_kind": "translated",
+    "release_jp": "2011-06-23",
+    "release_precision": "day",
+    "publisher": "バンダイナムコゲームス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2011-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2011-0032",
+    "platform_id": "3ds",
+    "title_ja": "Fish Eyes 3D",
+    "title_ko": "피시 아이즈 3D",
+    "title_ko_kind": "translated",
+    "release_jp": "2011-06-23",
+    "release_precision": "day",
+    "publisher": "マーベラスエンターテイメント",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2011-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2011-0033",
+    "platform_id": "3ds",
+    "title_ja": "剣と魔法と学園モノ。3D",
+    "title_ko": "검과 마법과 학원물 3D",
+    "title_ko_kind": "translated",
+    "release_jp": "2011-07-07",
+    "release_precision": "day",
+    "publisher": "アクワイア",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2011-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2011-0034",
+    "platform_id": "3ds",
+    "title_ja": "ドクターロートレックと忘却の騎士団",
+    "title_ko": "닥터 로트렉과 망각의 기사단",
+    "title_ko_kind": "translated",
+    "release_jp": "2011-07-07",
+    "release_precision": "day",
+    "publisher": "コナミデジタルエンタテインメント",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2011-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2011-0035",
+    "platform_id": "3ds",
+    "title_ja": "アンチェインブレイズ レクス",
+    "title_ko": "언체인 블레이즈 렉스",
+    "title_ko_kind": "translated",
+    "release_jp": "2011-07-14",
+    "release_precision": "day",
+    "publisher": "フリュー",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2011-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2011-0036",
+    "platform_id": "3ds",
+    "title_ja": "うしみつモンストルオ リンゼと魔法のリズム",
+    "title_ko": "한밤의 몬스트루오 린제와 마법의 리듬",
+    "title_ko_kind": "translated",
+    "release_jp": "2011-07-21",
+    "release_precision": "day",
+    "publisher": "サンタエンタテイメント",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2011-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2011-0037",
+    "platform_id": "3ds",
+    "title_ja": "ビックリマン漢熟覇王 三位動乱戦創紀",
+    "title_ko": "빅쿠리맨 한숙패왕 삼위동란전창기",
+    "title_ko_kind": "translated",
+    "release_jp": "2011-07-21",
+    "release_precision": "day",
+    "publisher": "日本一ソフトウェア",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2011-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2011-0038",
+    "platform_id": "3ds",
+    "title_ja": "謎惑館 〜音の間に間に〜",
+    "title_ko": "미혹관 ~소리가 이끄는 대로~",
+    "title_ko_kind": "translated",
+    "release_jp": "2011-08-04",
+    "release_precision": "day",
+    "publisher": "カプコン",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2011-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2011-0039",
+    "platform_id": "3ds",
+    "title_ja": "びっくり! とびだす! 魔法のペン",
+    "title_ko": "깜짝! 튀어나오는! 마법의 펜",
+    "title_ko_kind": "translated",
+    "release_jp": "2011-08-11",
+    "release_precision": "day",
+    "publisher": "GAE",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2011-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2011-0040",
+    "platform_id": "3ds",
+    "title_ja": "両目で右脳を鍛える 3D速読術",
+    "title_ko": "두 눈으로 우뇌를 단련하는 3D 속독술",
+    "title_ko_kind": "translated",
+    "release_jp": "2011-08-25",
+    "release_precision": "day",
+    "publisher": "マイルストーン",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2011-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2011-0041",
+    "platform_id": "3ds",
+    "title_ja": "デビルサバイバー オーバークロック",
+    "title_ko": "데빌 서바이버 오버클럭",
+    "title_ko_kind": "translated",
+    "release_jp": "2011-09-01",
+    "release_precision": "day",
+    "publisher": "アトラス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2011-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2011-0042",
+    "platform_id": "3ds",
+    "title_ja": "閃乱カグラ -少女達の真影-",
+    "title_ko": "섬란 카구라 -소녀들의 진영-",
+    "title_ko_kind": "translated",
+    "release_jp": "2011-09-22",
+    "release_precision": "day",
+    "publisher": "マーベラスエンターテイメント",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2011-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2011-0043",
+    "platform_id": "3ds",
+    "title_ja": "フロッガー3D",
+    "title_ko": "프로거 3D",
+    "title_ko_kind": "translated",
+    "release_jp": "2011-09-22",
+    "release_precision": "day",
+    "publisher": "コナミデジタルエンタテインメント",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2011-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2011-0044",
+    "platform_id": "3ds",
+    "title_ja": "花といきもの立体図鑑",
+    "title_ko": "꽃과 생물 입체 도감",
+    "title_ko_kind": "translated",
+    "release_jp": "2011-09-29",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "japan_released": true,
+    "nintendo_published": true,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2011-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2011-0045",
+    "platform_id": "3ds",
+    "title_ja": "スーパーブラックバス 3Dファイト",
+    "title_ko": "슈퍼 블랙 배스 3D 파이트",
+    "title_ko_kind": "translated",
+    "release_jp": "2011-10-06",
+    "release_precision": "day",
+    "publisher": "スターフィッシュ・エスディ",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2011-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2011-0046",
+    "platform_id": "3ds",
+    "title_ja": "テトリス",
+    "title_ko": "테트리스",
+    "title_ko_kind": "translated",
+    "release_jp": "2011-10-20",
+    "release_precision": "day",
+    "publisher": "バンダイナムコゲームス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2011-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2011-0047",
+    "platform_id": "3ds",
+    "title_ja": "豆しば",
+    "title_ko": "마메시바",
+    "title_ko_kind": "translated",
+    "release_jp": "2011-10-27",
+    "release_precision": "day",
+    "publisher": "日本コロムビア",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2011-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2011-0048",
+    "platform_id": "3ds",
+    "title_ja": "勇現会社ブレイブカンパニー",
+    "title_ko": "용현회사 브레이브 컴퍼니",
+    "title_ko_kind": "translated",
+    "release_jp": "2011-10-27",
+    "release_precision": "day",
+    "publisher": "バンダイナムコゲームス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2011-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2011-0049",
+    "platform_id": "3ds",
+    "title_ja": "スライムもりもりドラゴンクエスト3 大海賊としっぽ団",
+    "title_ko": "슬라임 모리모리 드래곤 퀘스트 3 대해적과 꼬리단",
+    "title_ko_kind": "translated",
+    "release_jp": "2011-11-02",
+    "release_precision": "day",
+    "publisher": "スクウェア・エニックス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2011-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2011-0050",
+    "platform_id": "3ds",
+    "title_ja": "AZITO 3D",
+    "title_ko": "아지트 3D",
+    "title_ko_kind": "translated",
+    "release_jp": "2011-11-03",
+    "release_precision": "day",
+    "publisher": "ハムスター",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2011-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2011-0051",
+    "platform_id": "3ds",
+    "title_ja": "ドッグスクール ラブリーパピー",
+    "title_ko": "도그 스쿨 러블리 퍼피",
+    "title_ko_kind": "translated",
+    "release_jp": "2011-11-03",
+    "release_precision": "day",
+    "publisher": "スターフィッシュ・エスディ",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2011-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2011-0052",
+    "platform_id": "3ds",
+    "title_ja": "nicola監修 モデル☆おしゃれオーディション2",
+    "title_ko": "니콜라 감수 모델☆패션 오디션 2",
+    "title_ko_kind": "translated",
+    "release_jp": "2011-11-03",
+    "release_precision": "day",
+    "publisher": "アルケミスト",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2011-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2011-0053",
+    "platform_id": "3ds",
+    "title_ja": "ジュエルペット魔法のリズムでイェイッ!",
+    "title_ko": "쥬얼펫 마법의 리듬으로 예이!",
+    "title_ko_kind": "translated",
+    "release_jp": "2011-11-10",
+    "release_precision": "day",
+    "publisher": "フリュー",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2011-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2011-0054",
+    "platform_id": "3ds",
+    "title_ja": "ドライバー:レネゲイド3D",
+    "title_ko": "드라이버 레니게이드 3D",
+    "title_ko_kind": "translated",
+    "release_jp": "2011-11-10",
+    "release_precision": "day",
+    "publisher": "ユービーアイソフト",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2011-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2011-0055",
+    "platform_id": "3ds",
+    "title_ja": "ザ・シムズ3 ペット",
+    "title_ko": "심즈 3 펫",
+    "title_ko_kind": "translated",
+    "release_jp": "2011-11-17",
+    "release_precision": "day",
+    "publisher": "エレクトロニック・アーツ",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2011-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2011-0056",
+    "platform_id": "3ds",
+    "title_ja": "薄桜鬼 3D",
+    "title_ko": "박앵귀 3D",
+    "title_ko_kind": "translated",
+    "release_jp": "2011-11-24",
+    "release_precision": "day",
+    "publisher": "アイディアファクトリー",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2011-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2011-0057",
+    "platform_id": "3ds",
+    "title_ja": "パチパラ3D プレミアム海物語 〜夢見る乙女とパチンコ王決定戦〜",
+    "title_ko": "파치파라 3D 프리미엄 바다 이야기 ~꿈꾸는 소녀와 파친코 왕 결정전~",
+    "title_ko_kind": "translated",
+    "release_jp": "2011-11-24",
+    "release_precision": "day",
+    "publisher": "アイレムソフトウェアエンジニアリング",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2011-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2011-0058",
+    "platform_id": "3ds",
+    "title_ja": "FabStyle",
+    "title_ko": "팹스타일",
+    "title_ko_kind": "translated",
+    "release_jp": "2011-11-24",
+    "release_precision": "day",
+    "publisher": "コーエーテクモゲームス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2011-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2011-0059",
+    "platform_id": "3ds",
+    "title_ja": "お茶犬といつもなかよし",
+    "title_ko": "오차켄과 언제나 사이좋게",
+    "title_ko_kind": "translated",
+    "release_jp": "2011-12-01",
+    "release_precision": "day",
+    "publisher": "日本コロムビア",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2011-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2011-0060",
+    "platform_id": "3ds",
+    "title_ja": "クッキングママ 4",
+    "title_ko": "쿠킹 마마 4",
+    "title_ko_kind": "translated",
+    "release_jp": "2011-12-01",
+    "release_precision": "day",
+    "publisher": "オフィスクリエイト",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2011-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2011-0061",
+    "platform_id": "3ds",
+    "title_ja": "クレヨンしんちゃん 宇宙DEアチョー!? 友情のおバカラテ!!",
+    "title_ko": "크레용 신짱 우주에서 아쵸!? 우정의 바보 가라테!!",
+    "title_ko_kind": "translated",
+    "release_jp": "2011-12-01",
+    "release_precision": "day",
+    "publisher": "バンダイナムコゲームス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2011-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2011-0062",
+    "platform_id": "3ds",
+    "title_ja": "ソニック ジェネレーションズ 青の冒険",
+    "title_ko": "소닉 제너레이션즈 푸른 모험",
+    "title_ko_kind": "translated",
+    "release_jp": "2011-12-01",
+    "release_precision": "day",
+    "publisher": "セガ",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2011-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2011-0063",
+    "platform_id": "3ds",
+    "title_ja": "ニード・フォー・スピード ザ・ラン",
+    "title_ko": "니드 포 스피드 더 런",
+    "title_ko_kind": "translated",
+    "release_jp": "2011-12-08",
+    "release_precision": "day",
+    "publisher": "エレクトロニック・アーツ",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2011-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2011-0064",
+    "platform_id": "3ds",
+    "title_ja": "ワールドサッカー ウイニングイレブン 2012",
+    "title_ko": "월드 사커 위닝 일레븐 2012",
+    "title_ko_kind": "translated",
+    "release_jp": "2011-12-08",
+    "release_precision": "day",
+    "publisher": "コナミデジタルエンタテインメント",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2011-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2011-0065",
+    "platform_id": "3ds",
+    "title_ja": "イナズマイレブン GO シャイン",
+    "title_ko": "이나즈마 일레븐 GO 샤인",
+    "title_ko_kind": "translated",
+    "release_jp": "2011-12-15",
+    "release_precision": "day",
+    "publisher": "レベルファイブ",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2011-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2011-0066",
+    "platform_id": "3ds",
+    "title_ja": "イナズマイレブン GO ダーク",
+    "title_ko": "이나즈마 일레븐 GO 다크",
+    "title_ko_kind": "translated",
+    "release_jp": "2011-12-15",
+    "release_precision": "day",
+    "publisher": "レベルファイブ",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2011-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2011-0067",
+    "platform_id": "3ds",
+    "title_ja": "かわいい仔犬3D",
+    "title_ko": "귀여운 강아지 3D",
+    "title_ko_kind": "translated",
+    "release_jp": "2011-12-15",
+    "release_precision": "day",
+    "publisher": "エム・ティー・オー",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2011-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2011-0068",
+    "platform_id": "3ds",
+    "title_ja": "熱血硬派くにおくん すぺしゃる",
+    "title_ko": "열혈경파 쿠니오군 스페셜",
+    "title_ko_kind": "translated",
+    "release_jp": "2011-12-15",
+    "release_precision": "day",
+    "publisher": "アークシステムワークス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2011-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2011-0069",
+    "platform_id": "3ds",
+    "title_ja": "ぷよぷよ!!",
+    "title_ko": "뿌요뿌요!!",
+    "title_ko_kind": "translated",
+    "release_jp": "2011-12-15",
+    "release_precision": "day",
+    "publisher": "セガ",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2011-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2011-0070",
+    "platform_id": "3ds",
+    "title_ja": "ペンギンの問題 ザ・ウォーズ",
+    "title_ko": "펭귄의 문제 더 워즈",
+    "title_ko_kind": "translated",
+    "release_jp": "2011-12-15",
+    "release_precision": "day",
+    "publisher": "コナミデジタルエンタテインメント",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2011-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2011-0071",
+    "platform_id": "3ds",
+    "title_ja": "萌え萌え大戦争☆げんだいばーん 3D",
+    "title_ko": "모에모에 대전쟁☆현대판 3D",
+    "title_ko_kind": "translated",
+    "release_jp": "2011-12-15",
+    "release_precision": "day",
+    "publisher": "システムソフト・アルファー",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2011-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2011-0072",
+    "platform_id": "3ds",
+    "title_ja": "SDガンダム GGENERATION 3D",
+    "title_ko": "SD 건담 G 제너레이션 3D",
+    "title_ko_kind": "translated",
+    "release_jp": "2011-12-22",
+    "release_precision": "day",
+    "publisher": "バンダイナムコゲームス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2011-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2011-0073",
+    "platform_id": "3ds",
+    "title_ja": "ESSEらくらく家計簿",
+    "title_ko": "ESSE 손쉬운 가계부",
+    "title_ko_kind": "translated",
+    "release_jp": "2011-12-22",
+    "release_precision": "day",
+    "publisher": "IEインスティテュート",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2011-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2011-0074",
+    "platform_id": "3ds",
+    "title_ja": "F1 2011",
+    "title_ko": "F1 2011 (에프원 2011)",
+    "title_ko_kind": "translated",
+    "release_jp": "2011-12-22",
+    "release_precision": "day",
+    "publisher": "コードマスターズ",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2011-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  }
+]
