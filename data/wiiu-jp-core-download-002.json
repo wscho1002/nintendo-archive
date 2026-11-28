@@ -1,0 +1,98 @@
+[
+  {
+    "catalog_key": "wiiu-jp-core-dl-002-0001",
+    "platform_id": "wiiu",
+    "title_ja": "ポケモンスクランブル U",
+    "title_ko": "포켓몬 스크램블 U",
+    "title_ko_kind": "translated",
+    "release_jp": "2013-04-24",
+    "release_precision": "day",
+    "publisher": "株式会社ポケモン",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://www.pokemon.co.jp/ex/scrambleU/"
+    ],
+    "release_format": "다운로드"
+  },
+  {
+    "catalog_key": "wiiu-jp-core-dl-002-0002",
+    "platform_id": "wiiu",
+    "title_ja": "絵心教室 スケッチ",
+    "title_ko": "그림교실 스케치",
+    "title_ko_kind": "translated",
+    "release_jp": "2013-08-08",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "japan_released": true,
+    "nintendo_published": true,
+    "source_urls": [
+      "https://www.4gamer.net/games/228/G022851/20130808086/"
+    ],
+    "release_format": "다운로드"
+  },
+  {
+    "catalog_key": "wiiu-jp-core-dl-002-0003",
+    "platform_id": "wiiu",
+    "title_ja": "ファミコンリミックス",
+    "title_ko": "패미컴 리믹스",
+    "title_ko_kind": "translated",
+    "release_jp": "2013-12-19",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "japan_released": true,
+    "nintendo_published": true,
+    "source_urls": [
+      "https://www.nintendo.co.jp/wiiu/wmgj/index.html"
+    ],
+    "release_format": "다운로드"
+  },
+  {
+    "catalog_key": "wiiu-jp-core-dl-002-0004",
+    "platform_id": "wiiu",
+    "title_ja": "Dr.LUIGI & 細菌撲滅",
+    "title_ko": "닥터 루이지 & 세균 박멸",
+    "title_ko_kind": "translated",
+    "release_jp": "2014-01-15",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "japan_released": true,
+    "nintendo_published": true,
+    "source_urls": [
+      "https://www.nintendo.co.jp/wiiu/waqj/index.html"
+    ],
+    "release_format": "다운로드"
+  },
+  {
+    "catalog_key": "wiiu-jp-core-dl-002-0005",
+    "platform_id": "wiiu",
+    "title_ja": "ファミコンリミックス2",
+    "title_ko": "패미컴 리믹스 2",
+    "title_ko_kind": "translated",
+    "release_jp": "2014-04-24",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "japan_released": true,
+    "nintendo_published": true,
+    "source_urls": [
+      "https://www.nintendo.co.jp/wiiu/wmgj/famicomremix2/index.html"
+    ],
+    "release_format": "다운로드"
+  },
+  {
+    "catalog_key": "wiiu-jp-core-dl-002-0006",
+    "platform_id": "wiiu",
+    "title_ja": "引ク押ス ワールド",
+    "title_ko": "히쿠오스 월드",
+    "title_ko_kind": "translated",
+    "release_jp": "2014-06-19",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "japan_released": true,
+    "nintendo_published": true,
+    "source_urls": [
+      "https://www.nintendo.co.jp/wiiu/wkej/index.html"
+    ],
+    "release_format": "다운로드"
+  }
+]
