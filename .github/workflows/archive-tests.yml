@@ -1,0 +1,34 @@
+name: Archive regression
+on:
+  push:
+    paths:
+      - 'app.js'
+      - 'archive-core.js'
+      - 'style.css'
+      - 'index.html'
+      - 'tests/**'
+      - '.github/workflows/archive-tests.yml'
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  regression:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Check scripts and run mock regressions
+        run: |
+          node --check app.js
+          node --check archive-core.js
+          node tests/archive-regression.mjs
+      - name: Install isolated browser test dependency
+        run: |
+          npm install --no-save --package-lock=false playwright@1.51.1
+          npx playwright install --with-deps chromium
+      - name: Run local mock browser smoke
+        run: node tests/archive-browser.mjs
