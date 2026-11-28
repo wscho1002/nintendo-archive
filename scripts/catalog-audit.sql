@@ -2,6 +2,10 @@
 with platform_stats as (
   select p.id,p.name,p.sort_order,count(g.id) games,
     count(g.id) filter (where g.japan_released) japanese_releases,
+    count(g.id) filter (where exists (
+      select 1 from public.game_editions e where e.game_id=g.id and e.region='JP'
+        and nullif(btrim(e.product_code),'') is not null
+    )) jp_product_code_games,
     count(g.id) filter (where nullif(btrim(g.cover_url),'') is not null) cover_urls,
     count(g.id) filter (where nullif(btrim(g.developer),'') is not null) developers,
     count(g.id) filter (where g.title_ko_kind='official') official_korean_titles,
@@ -25,6 +29,7 @@ select jsonb_build_object(
     'nintendo_developed',(select count(*) from public.games where nintendo_developed),
     'nintendo_published',(select count(*) from public.games where nintendo_published),
     'editions',(select count(*) from public.game_editions),
+    'jp_product_code_editions',(select count(*) from public.game_editions where region='JP' and nullif(btrim(product_code),'') is not null),
     'series',(select count(*) from public.series),
     'series_links',(select count(*) from public.game_series),
     'relations',(select count(*) from public.game_relations),

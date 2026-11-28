@@ -1,6 +1,55 @@
 # 진행 현황 · 2026-11-29 KST
 
-운영 DB `jdwsoxgrcdbyqyfpjyww`를 직접 조회했다. 시작 당시 GitHub `main`은 [V2 0.4.1](https://github.com/wscho1002/nintendo-archive/commit/041bbb34374a2094df3af181f4851aec130c3fa9)이었다. 이번 클라이언트 릴리스는 **0.4.2**다.
+## 일본 실물 발매와 판본 감사
+
+공개 카탈로그 게임을 1개 추가하고 기존 게임 행 1,887개를 보강했다. 판본 2,409개를 추가하고 21개를 수정했으며, 작품 관계 18개를 추가했다. 작업 내내 개인 게임·도전과제 테이블은 집계 조회에만 사용했다.
+
+| 지표 | 작업 전 | 반영 후 |
+| --- | ---: | ---: |
+| 작품 | 8,302 | 8,303 |
+| 판본 | 72 | 2,481 |
+| 일본 제품 코드가 있는 판본 | 11 | 2,407 |
+| 작품 관계 | 48 | 66 |
+| 개발사 기재 | 316 | 325 |
+| 공식 한국어 명칭 표시 | 98 | 105 |
+| 도감 표지 URL | 164 | 174 |
+| 슈퍼패미컴 발매 형태 공란 | 1,439 | 0 |
+
+장르 공란 1,515개를 보강했다. 일본 실물 자료에서 유지하는 DOL·RVL·NTR·TWL·CTR·KTR 표기의 소프트웨어 식별 코드도 제품 코드 칸에 원문 형식으로 기록했다. 스위치 합본 `HAC-P-BPDPA`는 구성 작품 2개에서 같은 판본을 찾을 수 있게 연결되어 있다. 일본 제품 코드 중복을 재조회했을 때 이 합본 1건만 나타났다.
+
+| 기종 | 작품 | 일본 제품 코드 연결 작품 |
+| --- | ---: | ---: |
+| 패미컴 | 1,053 | 0 |
+| 패미컴 디스크 시스템 | 200 | 0 |
+| 게임보이 | 772 | 0 |
+| 슈퍼패미컴 | 1,447 | 18 |
+| 버추얼 보이 | 19 | 10 |
+| 닌텐도 64·64DD | 207 | 9 |
+| 게임보이 컬러 | 316 | 0 |
+| 게임보이 어드밴스 | 793 | 0 |
+| 게임큐브 | 276 | 148 |
+| 닌텐도 DS | 1,825 | 1,338 |
+| Wii | 461 | 277 |
+| 닌텐도 3DS | 660 | 477 |
+| Wii U | 118 | 105 |
+| Nintendo Switch | 130 | 2 |
+| Nintendo Switch 2 | 26 | 12 |
+
+- **슈퍼패미컴** 전체 1,447개를 발매 형태로 분류했다. 카트리지 1,413개, Nintendo Power 25개, Nintendo Power와 카트리지 동시 수록 8개, 프리라이트 패키지 1개다. 일본어 제목·발매일이 일치한 행을 우선 사용했고, 표기 차이가 있으면 별칭과 날짜를 확인했다. 《カービィのきらきらきっず》의 최초 Nintendo Power 날짜를 공식 자료에 맞췄다. [발매 목록](https://www.super-famicom.jp/d_03.html) · [교차 확인 목록](https://www.gavas.jp/user_data/superfamicom_game_title.php) · [닌텐도 공식 Kirby 발매 이력](https://www.nintendo.co.jp/wii/vc/vc_kak/vc_kak_01.html)
+- **Wii U** 일본판 《베요네타 2》 동봉 디스크인 《베요네타》를 작품으로 추가했다. 실물 코드 대조에서 105개 작품에 코드가 연결되고 한정판을 포함한 판본 138개가 있다. 같은 작품의 Dragon Quest X 구성판과 MHF 개정판은 기존 판본에서 정리했다. Wii Karaoke U의 체험 디스크는 실물 게임 분모에서 제외했다. 자료마다 합본과 동봉 디스크의 집계 단위가 달라 전체 실물 완성률은 보류했다. [실물 디스크 색인](https://glitchmod.com/wiki/page/wiiu-list-of-every-wii-u-game-released-physically-in-the-ntsc-j-region) · [일본 발매 코드 목록](https://maru-chang.com/gamedb/gamelist.php/WiiUDisc_new/) · [닌텐도 동봉 안내](https://www.nintendo.co.jp/wiiu/aquj/products/index.html)
+- **64DD** 도감의 게임 및 확장·창작 디스크 9개에 일본 실물 코드와 표지를 연결했다. 랜드넷 접속용 유틸리티는 현재 도감 범위에서 제외했다. 초기 배포일이 다른 출처에 대해 기존 날짜를 유지하고 자료를 함께 남겼다. [일본 실물 자료](https://ksnk.jp/ddlab/hard/soft.html) · [64DD 보존 데이터베이스](https://64dd.org/database.html)
+- **Switch 2** 등록된 26개를 일본 공식 상품 자료에서 대조했다. 한국 공식명과 패키지를 보강하고, 《스타폭스》·《시간의 오카리나》의 N64 원작 및 Nintendo Switch 원작과 Switch 2 Edition을 연결했다. 등록작 확인과 신규 누락 전수 대조는 범위가 다르다. [Switch 2 Edition](https://www.nintendo.com/jp/games/switch2-edition/index.html) · [일본 소프트웨어 목록](https://www.nintendo.com/jp/games/switch2/index.html)
+- **게임큐브·Wii·DS·3DS**는 일본 발매일과 정규화 제목이 일치하고 실물 코드가 하나로 확인되는 행을 적용했다. 체험판 표시, 코드 충돌, 날짜나 제목 차이가 있는 자료는 대조 후보로 남는다. [게임큐브](https://maru-chang.com/gamedb/gamelist.php/GCLineup_new/) · [Wii](https://maru-chang.com/gamedb/gamelist.php/WiiDisc_new/) · [DS](https://maru-chang.com/gamedb/gamelist.php/DScard_new/) · [3DS](https://maru-chang.com/gamedb/gamelist.php/3DScard_new/)
+
+버추얼 보이의 일본 발매작 19/19는 앞선 작업에서 교차 확인했다. 슈퍼패미컴 1,447/1,447은 현재 DB의 발매 형태 입력률이다. 전체 발매작 대비 완성률은 기종별 외부 목록의 중복·예외를 확정한 뒤 계산한다.
+
+기종별 제품 코드와 개인 연결 상태는 [감사 SQL](scripts/catalog-audit.sql)로 다시 확인할 수 있다. 개인 게임과 도전과제의 끊어진 연결은 각 0개다. [운영 반영 SQL](scripts/catalog-patches)에는 재현에 필요한 공개 도감의 카탈로그 키와 출처만 기록했다.
+
+---
+
+## 이전 감사 · V2 0.4.2
+
+운영 DB `jdwsoxgrcdbyqyfpjyww`를 직접 조회했다. 시작 당시 GitHub `main`은 [V2 0.4.1](https://github.com/wscho1002/nintendo-archive/commit/041bbb34374a2094df3af181f4851aec130c3fa9)이었다. 당시 클라이언트 릴리스는 **0.4.2**였다.
 
 | 지표 | 이전 대화 보고 | 이번 시작 조회 | 적용 후 |
 | --- | ---: | ---: | ---: |
