@@ -1,0 +1,130 @@
+[
+  {
+    "catalog_key": "wiiu-jp-dl-0001",
+    "platform_id": "wiiu",
+    "title_ja": "Tiny Thief（タイニーシーフ）",
+    "title_ko": "타이니 시프",
+    "title_ko_kind": "translated",
+    "release_jp": "2015-11-13",
+    "release_precision": "day",
+    "publisher": null,
+    "japan_released": true,
+    "nintendo_published": null,
+    "source_urls": [
+      "https://www.nintendo.co.jp/wiiu/localize/sp/index.html"
+    ],
+    "release_format": "다운로드"
+  },
+  {
+    "catalog_key": "wiiu-jp-dl-0002",
+    "platform_id": "wiiu",
+    "title_ja": "Year Walk（イヤーウォーク） 最後の啓示",
+    "title_ko": "이어 워크 마지막 계시",
+    "title_ko_kind": "translated",
+    "release_jp": "2015-11-13",
+    "release_precision": "day",
+    "publisher": null,
+    "japan_released": true,
+    "nintendo_published": null,
+    "source_urls": [
+      "https://www.nintendo.co.jp/wiiu/localize/sp/index.html"
+    ],
+    "release_format": "다운로드"
+  },
+  {
+    "catalog_key": "wiiu-jp-dl-0003",
+    "platform_id": "wiiu",
+    "title_ja": "Swords & Soldiers（ソード アンド ソルジャーズ）",
+    "title_ko": "소드 앤 솔저스",
+    "title_ko_kind": "translated",
+    "release_jp": "2015-11-13",
+    "release_precision": "day",
+    "publisher": null,
+    "japan_released": true,
+    "nintendo_published": null,
+    "source_urls": [
+      "https://www.nintendo.co.jp/wiiu/localize/sp/index.html"
+    ],
+    "release_format": "다운로드"
+  },
+  {
+    "catalog_key": "wiiu-jp-dl-0004",
+    "platform_id": "wiiu",
+    "title_ja": "Swords & Soldiers II（ソード アンド ソルジャーズ II）",
+    "title_ko": "소드 앤 솔저스 II",
+    "title_ko_kind": "translated",
+    "release_jp": "2015-12-09",
+    "release_precision": "day",
+    "publisher": null,
+    "japan_released": true,
+    "nintendo_published": null,
+    "source_urls": [
+      "https://www.nintendo.co.jp/wiiu/localize/sp/index.html"
+    ],
+    "release_format": "다운로드"
+  },
+  {
+    "catalog_key": "wiiu-jp-dl-0005",
+    "platform_id": "wiiu",
+    "title_ja": "Little Inferno（リトル インフェルノ）",
+    "title_ko": "리틀 인페르노",
+    "title_ko_kind": "translated",
+    "release_jp": "2015-04-02",
+    "release_precision": "day",
+    "publisher": null,
+    "japan_released": true,
+    "nintendo_published": null,
+    "source_urls": [
+      "https://www.nintendo.co.jp/wiiu/localize/sp/index.html"
+    ],
+    "release_format": "다운로드"
+  },
+  {
+    "catalog_key": "wiiu-jp-dl-0006",
+    "platform_id": "wiiu",
+    "title_ja": "THE SWAPPER（ザ・スワッパー）",
+    "title_ko": "더 스와퍼",
+    "title_ko_kind": "translated",
+    "release_jp": "2015-04-02",
+    "release_precision": "day",
+    "publisher": null,
+    "japan_released": true,
+    "nintendo_published": null,
+    "source_urls": [
+      "https://www.nintendo.co.jp/wiiu/localize/sp/index.html"
+    ],
+    "release_format": "다운로드"
+  },
+  {
+    "catalog_key": "wiiu-jp-dl-0007",
+    "platform_id": "wiiu",
+    "title_ja": "TRINE 2（トライン 2） 三つの力と不可思議の森",
+    "title_ko": "트라인 2 세 가지 힘과 신비한 숲",
+    "title_ko_kind": "translated",
+    "release_jp": "2014-01-22",
+    "release_precision": "day",
+    "publisher": null,
+    "japan_released": true,
+    "nintendo_published": null,
+    "source_urls": [
+      "https://www.nintendo.co.jp/wiiu/localize/sp/index.html"
+    ],
+    "release_format": "다운로드"
+  },
+  {
+    "catalog_key": "wiiu-jp-dl-0008",
+    "platform_id": "wiiu",
+    "title_ja": "スターフォックス ガード",
+    "title_ko": "스타폭스 가드",
+    "title_ko_kind": "translated",
+    "release_jp": "2016-04-21",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "japan_released": true,
+    "nintendo_published": true,
+    "source_urls": [
+      "https://www.nintendo.co.jp/wiiu/bwfj/index.html"
+    ],
+    "release_format": "다운로드 / 동봉 디스크"
+  }
+]
