@@ -1,0 +1,688 @@
+[
+  {
+    "platform": "fc",
+    "catalog_key": "fc-list-0122",
+    "title_ja": "B-WINGS",
+    "title_ko": "B-윙즈",
+    "kind": "translated"
+  },
+  {
+    "platform": "fc",
+    "catalog_key": "fc-list-0138",
+    "title_ja": "機動戦士Ζガンダム・ホットスクランブル",
+    "title_ko": "기동전사 Z 건담 핫 스크램블",
+    "kind": "translated"
+  },
+  {
+    "platform": "fc",
+    "catalog_key": "fc-list-0139",
+    "title_ja": "ASO",
+    "title_ko": "ASO (에이에스오)",
+    "kind": "translated"
+  },
+  {
+    "platform": "fc",
+    "catalog_key": "fc-list-0140",
+    "title_ja": "スーパーピットフォール",
+    "title_ko": "슈퍼 핏폴",
+    "kind": "translated"
+  },
+  {
+    "platform": "fc",
+    "catalog_key": "fc-list-0141",
+    "title_ja": "バナナ",
+    "title_ko": "바나나",
+    "kind": "translated"
+  },
+  {
+    "platform": "fc",
+    "catalog_key": "fc-list-0143",
+    "title_ja": "キングスナイト",
+    "title_ko": "킹스 나이트",
+    "kind": "translated"
+  },
+  {
+    "platform": "fc",
+    "catalog_key": "fc-list-0144",
+    "title_ja": "スーパーゼビウス ガンプの謎",
+    "title_ko": "슈퍼 제비우스 감프의 수수께끼",
+    "kind": "translated"
+  },
+  {
+    "platform": "fc",
+    "catalog_key": "fc-list-0145",
+    "title_ja": "ゴーストバスターズ",
+    "title_ko": "고스트버스터즈",
+    "kind": "translated"
+  },
+  {
+    "platform": "fc",
+    "catalog_key": "fc-list-0146",
+    "title_ja": "スペースハンター",
+    "title_ko": "스페이스 헌터",
+    "kind": "translated"
+  },
+  {
+    "platform": "fc",
+    "catalog_key": "fc-list-0147",
+    "title_ja": "戦場の狼",
+    "title_ko": "전장의 늑대",
+    "kind": "translated"
+  },
+  {
+    "platform": "fc",
+    "catalog_key": "fc-list-0148",
+    "title_ja": "テラクレスタ",
+    "title_ko": "테라 크레스타",
+    "kind": "translated"
+  },
+  {
+    "platform": "fc",
+    "catalog_key": "fc-list-0149",
+    "title_ja": "バギー・ポッパー",
+    "title_ko": "버기 포퍼",
+    "kind": "translated"
+  },
+  {
+    "platform": "fc",
+    "catalog_key": "fc-list-0150",
+    "title_ja": "うる星やつら ラムのウェディングベル",
+    "title_ko": "시끌별 녀석들 라무의 웨딩 벨",
+    "kind": "translated"
+  },
+  {
+    "platform": "fc",
+    "catalog_key": "fc-list-0151",
+    "title_ja": "けいさんゲーム 算数4年",
+    "title_ko": "계산 게임 산수 4학년",
+    "kind": "translated"
+  },
+  {
+    "platform": "fc",
+    "catalog_key": "fc-list-0152",
+    "title_ja": "けいさんゲーム 算数5・6年",
+    "title_ko": "계산 게임 산수 5·6학년",
+    "kind": "translated"
+  },
+  {
+    "platform": "fc",
+    "catalog_key": "fc-list-0153",
+    "title_ja": "ミシシッピー殺人事件",
+    "title_ko": "미시시피 살인 사건",
+    "kind": "translated"
+  },
+  {
+    "platform": "fc",
+    "catalog_key": "fc-list-0154",
+    "title_ja": "スーパースターフォース 時空暦の秘密",
+    "title_ko": "슈퍼 스타 포스 시공력의 비밀",
+    "kind": "translated"
+  },
+  {
+    "platform": "fc",
+    "catalog_key": "fc-list-0155",
+    "title_ja": "ファミリートレーナー アスレチックワールド",
+    "title_ko": "패밀리 트레이너 애슬레틱 월드",
+    "kind": "translated"
+  },
+  {
+    "platform": "fc",
+    "catalog_key": "fc-list-0156",
+    "title_ja": "迷宮組曲 ミロンの大冒険",
+    "title_ko": "미궁조곡 밀론의 대모험",
+    "kind": "translated"
+  },
+  {
+    "platform": "fc",
+    "catalog_key": "fc-list-0157",
+    "title_ja": "オセロ",
+    "title_ko": "오셀로",
+    "kind": "translated"
+  },
+  {
+    "platform": "fc",
+    "catalog_key": "fc-list-0158",
+    "title_ja": "長靴をはいた猫 世界一周80日大冒険",
+    "title_ko": "장화 신은 고양이 80일간의 세계 일주 대모험",
+    "kind": "translated"
+  },
+  {
+    "platform": "fc",
+    "catalog_key": "fc-list-0159",
+    "title_ja": "アイギーナの予言",
+    "title_ko": "아이기나의 예언",
+    "kind": "translated"
+  },
+  {
+    "platform": "fc",
+    "catalog_key": "fc-list-0160",
+    "title_ja": "元祖西遊記スーパーモンキー大冒険",
+    "title_ko": "원조 서유기 슈퍼 몽키 대모험",
+    "kind": "translated"
+  },
+  {
+    "platform": "fc",
+    "catalog_key": "fc-list-0161",
+    "title_ja": "マッピーランド",
+    "title_ko": "마피 랜드",
+    "kind": "translated"
+  },
+  {
+    "platform": "fc",
+    "catalog_key": "fc-list-0162",
+    "title_ja": "怒",
+    "title_ko": "이카리",
+    "kind": "translated"
+  },
+  {
+    "platform": "fc",
+    "catalog_key": "fc-list-0163",
+    "title_ja": "ドラゴンボール 神龍の謎",
+    "title_ko": "드래곤볼 신룡의 수수께끼",
+    "kind": "translated"
+  },
+  {
+    "platform": "fc",
+    "catalog_key": "fc-list-0164",
+    "title_ja": "キャッスルエクセレント",
+    "title_ko": "캐슬 엑설런트",
+    "kind": "translated"
+  },
+  {
+    "platform": "fc",
+    "catalog_key": "fc-list-0165",
+    "title_ja": "トランスフォーマー コンボイの謎",
+    "title_ko": "트랜스포머 콘보이의 수수께끼",
+    "kind": "translated"
+  },
+  {
+    "platform": "fc",
+    "catalog_key": "fc-list-0166",
+    "title_ja": "タイガーヘリ",
+    "title_ko": "타이거 헬리",
+    "kind": "translated"
+  },
+  {
+    "platform": "fc",
+    "catalog_key": "fc-list-0167",
+    "title_ja": "ディーヴァ ナーサティアの玉座",
+    "title_ko": "디바 나사티아의 옥좌",
+    "kind": "translated"
+  },
+  {
+    "platform": "fc",
+    "catalog_key": "fc-list-0168",
+    "title_ja": "ホッターマンの地底探検",
+    "title_ko": "호타맨의 지하 탐험",
+    "kind": "translated"
+  },
+  {
+    "platform": "fc",
+    "catalog_key": "fc-list-0169",
+    "title_ja": "プロ野球ファミリースタジアム",
+    "title_ko": "프로야구 패밀리 스타디움",
+    "kind": "translated"
+  },
+  {
+    "platform": "fc",
+    "catalog_key": "fc-list-0170",
+    "title_ja": "たけしの挑戦状",
+    "title_ko": "타케시의 도전장",
+    "kind": "translated"
+  },
+  {
+    "platform": "fc",
+    "catalog_key": "fc-list-0171",
+    "title_ja": "シャーロック・ホームズ 伯爵令嬢誘拐事件",
+    "title_ko": "셜록 홈즈 백작 영애 유괴 사건",
+    "kind": "translated"
+  },
+  {
+    "platform": "fc",
+    "catalog_key": "fc-list-0172",
+    "title_ja": "ドラえもん",
+    "title_ko": "도라에몽",
+    "kind": "translated"
+  },
+  {
+    "platform": "fc",
+    "catalog_key": "fc-list-0173",
+    "title_ja": "魔鐘",
+    "title_ko": "마종",
+    "kind": "translated"
+  },
+  {
+    "platform": "fc",
+    "catalog_key": "fc-list-0174",
+    "title_ja": "メトロクロス",
+    "title_ko": "메트로 크로스",
+    "kind": "translated"
+  },
+  {
+    "platform": "fc",
+    "catalog_key": "fc-list-0175",
+    "title_ja": "キングコング2 怒りのメガトンパンチ",
+    "title_ko": "킹콩 2 분노의 메가톤 펀치",
+    "kind": "translated"
+  },
+  {
+    "platform": "fc",
+    "catalog_key": "fc-list-0176",
+    "title_ja": "マドゥーラの翼",
+    "title_ko": "마두라의 날개",
+    "kind": "translated"
+  },
+  {
+    "platform": "fc",
+    "catalog_key": "fc-list-0177",
+    "title_ja": "レイラ",
+    "title_ko": "레이라",
+    "kind": "translated"
+  },
+  {
+    "platform": "fc",
+    "catalog_key": "fc-list-0178",
+    "title_ja": "ファミリートレーナー ランニングスタジアム",
+    "title_ko": "패밀리 트레이너 러닝 스타디움",
+    "kind": "translated"
+  },
+  {
+    "platform": "fc",
+    "catalog_key": "fc-list-0179",
+    "title_ja": "コスモジェネシス",
+    "title_ko": "코스모 제네시스",
+    "kind": "translated"
+  },
+  {
+    "platform": "fc",
+    "catalog_key": "fc-list-0180",
+    "title_ja": "闘いの挽歌",
+    "title_ko": "싸움의 만가",
+    "kind": "translated"
+  },
+  {
+    "platform": "fc",
+    "catalog_key": "fc-list-0181",
+    "title_ja": "聖飢魔II 悪魔の逆襲",
+    "title_ko": "세이키마 II 악마의 역습",
+    "kind": "translated"
+  },
+  {
+    "platform": "fc",
+    "catalog_key": "fc-list-0182",
+    "title_ja": "アルカノイド",
+    "title_ko": "아르카노이드",
+    "kind": "translated"
+  },
+  {
+    "platform": "fc",
+    "catalog_key": "fc-list-0183",
+    "title_ja": "時空の旅人",
+    "title_ko": "시공의 여행자",
+    "kind": "translated"
+  },
+  {
+    "platform": "fc",
+    "catalog_key": "fc-list-0184",
+    "title_ja": "クレイジー・クライマー",
+    "title_ko": "크레이지 클라이머",
+    "kind": "translated"
+  },
+  {
+    "platform": "fc",
+    "catalog_key": "fc-list-0185",
+    "title_ja": "火の鳥 鳳凰編 我王の冒険",
+    "title_ko": "불새 봉황편 가오의 모험",
+    "kind": "translated"
+  },
+  {
+    "platform": "fc",
+    "catalog_key": "fc-list-0186",
+    "title_ja": "ドラゴンバスター",
+    "title_ko": "드래곤 버스터",
+    "kind": "translated"
+  },
+  {
+    "platform": "fc",
+    "catalog_key": "fc-list-0187",
+    "title_ja": "ラビリンス",
+    "title_ko": "라비린스",
+    "kind": "translated"
+  },
+  {
+    "platform": "fc",
+    "catalog_key": "fc-list-0189",
+    "title_ja": "ザ・ブラックバス",
+    "title_ko": "더 블랙 배스",
+    "kind": "translated"
+  },
+  {
+    "platform": "fc",
+    "catalog_key": "fc-list-0190",
+    "title_ja": "新人類",
+    "title_ko": "신인류",
+    "kind": "translated"
+  },
+  {
+    "platform": "fc",
+    "catalog_key": "fc-list-0191",
+    "title_ja": "飛龍の拳 奥義の書",
+    "title_ko": "비룡의 권 오의의 서",
+    "kind": "translated"
+  },
+  {
+    "platform": "fc",
+    "catalog_key": "fc-list-0192",
+    "title_ja": "ファミリートレーナー エアロビスタジオ",
+    "title_ko": "패밀리 트레이너 에어로빅 스튜디오",
+    "kind": "translated"
+  },
+  {
+    "platform": "fc",
+    "catalog_key": "fc-list-0193",
+    "title_ja": "ポケットザウルス 十王剣の謎",
+    "title_ko": "포켓 자우루스 십왕검의 수수께끼",
+    "kind": "translated"
+  },
+  {
+    "platform": "fc",
+    "catalog_key": "fc-list-0194",
+    "title_ja": "いきなりミュージシャン",
+    "title_ko": "갑자기 뮤지션",
+    "kind": "translated"
+  },
+  {
+    "platform": "fc",
+    "catalog_key": "fc-list-0195",
+    "title_ja": "ミッキーマウス 不思議の国の大冒険",
+    "title_ko": "미키 마우스 이상한 나라의 대모험",
+    "kind": "translated"
+  },
+  {
+    "platform": "fc",
+    "catalog_key": "fc-list-0196",
+    "title_ja": "ロウ・オブ・ザ・ウエスト",
+    "title_ko": "로 오브 더 웨스트",
+    "kind": "translated"
+  },
+  {
+    "platform": "fc",
+    "catalog_key": "fc-list-0197",
+    "title_ja": "CITY ADVENTURE タッチ MYSTERY OF TRIANGLE",
+    "title_ko": "CITY ADVENTURE 터치 MYSTERY OF TRIANGLE",
+    "kind": "translated"
+  },
+  {
+    "platform": "fc",
+    "catalog_key": "fc-list-0198",
+    "title_ja": "花のスター街道",
+    "title_ko": "꽃의 스타 가도",
+    "kind": "translated"
+  },
+  {
+    "platform": "fc",
+    "catalog_key": "fc-list-0199",
+    "title_ja": "グーニーズ2 フラッテリー最後の挑戦",
+    "title_ko": "구니스 2 프라텔리의 마지막 도전",
+    "kind": "translated"
+  },
+  {
+    "platform": "fc",
+    "catalog_key": "fc-list-0200",
+    "title_ja": "ロストワード・オブ・ジェニー 失われたメッセージ",
+    "title_ko": "로스트 워드 오브 제니 잃어버린 메시지",
+    "kind": "translated"
+  },
+  {
+    "platform": "fc",
+    "catalog_key": "fc-list-0201",
+    "title_ja": "南国指令!!スパイvsスパイ",
+    "title_ko": "남국 지령!! 스파이 vs 스파이",
+    "kind": "translated"
+  },
+  {
+    "platform": "fc",
+    "catalog_key": "fc-list-0202",
+    "title_ja": "さんまの名探偵",
+    "title_ko": "산마의 명탐정",
+    "kind": "translated"
+  },
+  {
+    "platform": "fc",
+    "catalog_key": "fc-list-0203",
+    "title_ja": "魔界島 七つの島大冒険",
+    "title_ko": "마계도 일곱 섬 대모험",
+    "kind": "translated"
+  },
+  {
+    "platform": "fc",
+    "catalog_key": "fc-list-0204",
+    "title_ja": "森田将棋",
+    "title_ko": "모리타 쇼기",
+    "kind": "translated"
+  },
+  {
+    "platform": "fc",
+    "catalog_key": "fc-list-0206",
+    "title_ja": "北斗の拳2 世紀末救世主伝説",
+    "title_ko": "북두의 권 2 세기말 구세주 전설",
+    "kind": "translated"
+  },
+  {
+    "platform": "fc",
+    "catalog_key": "fc-list-0207",
+    "title_ja": "アルゴスの戦士 はちゃめちゃ大進撃",
+    "title_ko": "아르고스의 전사 엉망진창 대진격",
+    "kind": "translated"
+  },
+  {
+    "platform": "fc",
+    "catalog_key": "fc-list-0208",
+    "title_ja": "ファミリージョッキー",
+    "title_ko": "패밀리 조키",
+    "kind": "translated"
+  },
+  {
+    "platform": "fc",
+    "catalog_key": "fc-list-0209",
+    "title_ja": "妖怪倶楽部",
+    "title_ko": "요괴 클럽",
+    "kind": "translated"
+  },
+  {
+    "platform": "fc",
+    "catalog_key": "fc-list-0210",
+    "title_ja": "ダイナマイトボウル",
+    "title_ko": "다이너마이트 볼",
+    "kind": "translated"
+  },
+  {
+    "platform": "fc",
+    "catalog_key": "fc-list-0211",
+    "title_ja": "ファミリートレーナー ジョギングレース",
+    "title_ko": "패밀리 트레이너 조깅 레이스",
+    "kind": "translated"
+  },
+  {
+    "platform": "fc",
+    "catalog_key": "fc-list-0213",
+    "title_ja": "アテナ",
+    "title_ko": "아테나",
+    "kind": "translated"
+  },
+  {
+    "platform": "fc",
+    "catalog_key": "fc-list-0214",
+    "title_ja": "闘人魔境伝 ヘラクレスの栄光",
+    "title_ko": "투인마경전 헤라클레스의 영광",
+    "kind": "translated"
+  },
+  {
+    "platform": "fc",
+    "catalog_key": "fc-list-0215",
+    "title_ja": "ファミリーボクシング",
+    "title_ko": "패밀리 복싱",
+    "kind": "translated"
+  },
+  {
+    "platform": "fc",
+    "catalog_key": "fc-list-0216",
+    "title_ja": "うっでいぽこ",
+    "title_ko": "우디 포코",
+    "kind": "translated"
+  },
+  {
+    "platform": "fc",
+    "catalog_key": "fc-list-0217",
+    "title_ja": "燃えろ!!プロ野球",
+    "title_ko": "불타라!! 프로야구",
+    "kind": "translated"
+  },
+  {
+    "platform": "fc",
+    "catalog_key": "fc-list-0218",
+    "title_ja": "北海道連鎖殺人 オホーツクに消ゆ",
+    "title_ko": "홋카이도 연쇄 살인 오호츠크에 사라지다",
+    "kind": "translated"
+  },
+  {
+    "platform": "fc",
+    "catalog_key": "fc-list-0219",
+    "title_ja": "所さんのまもるもせめるも",
+    "title_ko": "토코로 씨의 지키기도 공격하기도",
+    "kind": "translated"
+  },
+  {
+    "platform": "fc",
+    "catalog_key": "fc-list-0220",
+    "title_ja": "未来神話ジャーヴァス",
+    "title_ko": "미래신화 자바스",
+    "kind": "translated"
+  },
+  {
+    "platform": "fc",
+    "catalog_key": "fc-list-0221",
+    "title_ja": "ゾンビハンター",
+    "title_ko": "좀비 헌터",
+    "kind": "translated"
+  },
+  {
+    "platform": "fc",
+    "catalog_key": "fc-list-0223",
+    "title_ja": "ブービーキッズ",
+    "title_ko": "부비 키즈",
+    "kind": "translated"
+  },
+  {
+    "platform": "fc",
+    "catalog_key": "fc-list-0224",
+    "title_ja": "ヘクター'87",
+    "title_ko": "헥터 '87",
+    "kind": "translated"
+  },
+  {
+    "platform": "fc",
+    "catalog_key": "fc-list-0225",
+    "title_ja": "ドラゴンスレイヤーIV ドラスレファミリー",
+    "title_ko": "드래곤 슬레이어 IV 드라슬레 패밀리",
+    "kind": "translated"
+  },
+  {
+    "platform": "fc",
+    "catalog_key": "fc-list-0226",
+    "title_ja": "ジャンボウ",
+    "title_ko": "잔보",
+    "kind": "translated"
+  },
+  {
+    "platform": "fc",
+    "catalog_key": "fc-list-0227",
+    "title_ja": "ファンタジーゾーン",
+    "title_ko": "판타지 존",
+    "kind": "translated"
+  },
+  {
+    "platform": "fc",
+    "catalog_key": "fc-list-0228",
+    "title_ja": "バツ&テリー 魔境の鉄人レース",
+    "title_ko": "바츠 & 테리 마경의 철인 레이스",
+    "kind": "translated"
+  },
+  {
+    "platform": "fc",
+    "catalog_key": "fc-list-0229",
+    "title_ja": "カラオケスタジオ",
+    "title_ko": "가라오케 스튜디오",
+    "kind": "translated"
+  },
+  {
+    "platform": "fc",
+    "catalog_key": "fc-list-0230",
+    "title_ja": "チェスター・フィールド",
+    "title_ko": "체스터 필드",
+    "kind": "translated"
+  },
+  {
+    "platform": "fc",
+    "catalog_key": "fc-list-0231",
+    "title_ja": "ファミリートレーナー 迷路大作戦",
+    "title_ko": "패밀리 트레이너 미로 대작전",
+    "kind": "translated"
+  },
+  {
+    "platform": "fc",
+    "catalog_key": "fc-list-0232",
+    "title_ja": "ボンバーキング",
+    "title_ko": "봄버 킹",
+    "kind": "translated"
+  },
+  {
+    "platform": "fc",
+    "catalog_key": "fc-list-0233",
+    "title_ja": "ハイウェイスター",
+    "title_ko": "하이웨이 스타",
+    "kind": "translated"
+  },
+  {
+    "platform": "fc",
+    "catalog_key": "fc-list-0234",
+    "title_ja": "ミラクルロピット 2100年の大冒険",
+    "title_ko": "미라클 로피트 2100년의 대모험",
+    "kind": "translated"
+  },
+  {
+    "platform": "fc",
+    "catalog_key": "fc-list-0235",
+    "title_ja": "聖闘士星矢 黄金伝説",
+    "title_ko": "세인트 세이야 황금전설",
+    "kind": "translated"
+  },
+  {
+    "platform": "fc",
+    "catalog_key": "fc-list-0236",
+    "title_ja": "エルナークの財宝",
+    "title_ko": "엘나크의 보물",
+    "kind": "translated"
+  },
+  {
+    "platform": "fc",
+    "catalog_key": "fc-list-0237",
+    "title_ja": "魔城伝説II 大魔司教ガリウス",
+    "title_ko": "마성전설 II 대마사교 갈리우스",
+    "kind": "translated"
+  },
+  {
+    "platform": "fc",
+    "catalog_key": "fc-list-0238",
+    "title_ja": "天下のご意見番 水戸黄門",
+    "title_ko": "천하의 의견인 미토 고몬",
+    "kind": "translated"
+  },
+  {
+    "platform": "fc",
+    "catalog_key": "fc-list-0239",
+    "title_ja": "囲碁九路盤対局",
+    "title_ko": "바둑 9줄판 대국",
+    "kind": "translated"
+  }
+]
