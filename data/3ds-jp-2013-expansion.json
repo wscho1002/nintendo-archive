@@ -1,0 +1,1746 @@
+[
+  {
+    "catalog_key": "3ds-jp-2013-0001",
+    "platform_id": "3ds",
+    "title_ja": "パチパラ3D デラックス海物語 〜パチプロ風雲録・花 孤島の勝負師たち〜",
+    "title_ko": "파치파라 3D 디럭스 바다 이야기 ~파치프로 풍운록 꽃 고도의 승부사들~",
+    "title_ko_kind": "translated",
+    "release_jp": "2013-02-07",
+    "release_precision": "day",
+    "publisher": "アイレムソフトウェアエンジニアリング",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2013-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2013-0002",
+    "platform_id": "3ds",
+    "title_ja": "マギ はじまりの迷宮",
+    "title_ko": "마기 시작의 미궁",
+    "title_ko_kind": "translated",
+    "release_jp": "2013-02-21",
+    "release_precision": "day",
+    "publisher": "バンダイナムコゲームス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2013-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2013-0003",
+    "platform_id": "3ds",
+    "title_ja": "おさわり探偵 なめこ大繁殖",
+    "title_ko": "터치 탐정 나메코 대번식",
+    "title_ko_kind": "translated",
+    "release_jp": "2013-02-28",
+    "release_precision": "day",
+    "publisher": "サクセス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2013-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2013-0004",
+    "platform_id": "3ds",
+    "title_ja": "ドラゴンボールヒーローズ アルティメットミッション",
+    "title_ko": "드래곤볼 히어로즈 얼티밋 미션",
+    "title_ko_kind": "translated",
+    "release_jp": "2013-02-28",
+    "release_precision": "day",
+    "publisher": "バンダイナムコゲームス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2013-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2013-0005",
+    "platform_id": "3ds",
+    "title_ja": "レイトン教授と超文明Aの遺産",
+    "title_ko": "레이튼 교수와 초문명 A의 유산",
+    "title_ko_kind": "translated",
+    "release_jp": "2013-02-28",
+    "release_precision": "day",
+    "publisher": "レベルファイブ",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2013-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2013-0006",
+    "platform_id": "3ds",
+    "title_ja": "みんなでオートレース3D",
+    "title_ko": "다 함께 오토 레이스 3D",
+    "title_ko_kind": "translated",
+    "release_jp": "2013-03-07",
+    "release_precision": "day",
+    "publisher": "インターグロー",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2013-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2013-0007",
+    "platform_id": "3ds",
+    "title_ja": "ドラえもん のび太のひみつ道具博物館",
+    "title_ko": "도라에몽 노비타의 비밀도구 박물관",
+    "title_ko_kind": "translated",
+    "release_jp": "2013-03-07",
+    "release_precision": "day",
+    "publisher": "フリュー",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2013-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2013-0008",
+    "platform_id": "3ds",
+    "title_ja": "スーパーロボット大戦UX",
+    "title_ko": "슈퍼로봇대전 UX",
+    "title_ko_kind": "translated",
+    "release_jp": "2013-03-14",
+    "release_precision": "day",
+    "publisher": "バンダイナムコゲームス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2013-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2013-0009",
+    "platform_id": "3ds",
+    "title_ja": "キャッスルヴァニア ロード オブ シャドウ 宿命の魔鏡",
+    "title_ko": "캐슬바니아 로드 오브 섀도우 숙명의 마경",
+    "title_ko_kind": "translated",
+    "release_jp": "2013-03-20",
+    "release_precision": "day",
+    "publisher": "コナミデジタルエンタテインメント",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2013-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2013-0010",
+    "platform_id": "3ds",
+    "title_ja": "プリティーリズム マイ☆デコレインボーウエディング",
+    "title_ko": "프리티 리듬 마이☆데코 레인보우 웨딩",
+    "title_ko_kind": "translated",
+    "release_jp": "2013-03-20",
+    "release_precision": "day",
+    "publisher": "タカラトミーアーツ",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2013-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2013-0011",
+    "platform_id": "3ds",
+    "title_ja": "初心者から日本一まで そろばん・あんざん・フラッシュ暗算",
+    "title_ko": "초보자부터 일본 제일까지 주산·암산·플래시 암산",
+    "title_ko_kind": "translated",
+    "release_jp": "2013-03-28",
+    "release_precision": "day",
+    "publisher": "クロン",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2013-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2013-0012",
+    "platform_id": "3ds",
+    "title_ja": "Farming Simulator 3Dポケット農園",
+    "title_ko": "파밍 시뮬레이터 3D 포켓 농원",
+    "title_ko_kind": "translated",
+    "release_jp": "2013-04-04",
+    "release_precision": "day",
+    "publisher": "インターグロー",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2013-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2013-0013",
+    "platform_id": "3ds",
+    "title_ja": "キッパーのえいご教室 Floppy’s Phonics vol.1 キッパー編",
+    "title_ko": "키퍼의 영어 교실 플로피의 파닉스 Vol.1 키퍼 편",
+    "title_ko_kind": "translated",
+    "release_jp": "2013-04-04",
+    "release_precision": "day",
+    "publisher": "IEインスティテュート",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2013-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2013-0014",
+    "platform_id": "3ds",
+    "title_ja": "キッパーのえいご教室 Floppy’s Phonics vol.2 ビフ編",
+    "title_ko": "키퍼의 영어 교실 플로피의 파닉스 Vol.2 비프 편",
+    "title_ko_kind": "translated",
+    "release_jp": "2013-04-04",
+    "release_precision": "day",
+    "publisher": "IEインスティテュート",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2013-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2013-0015",
+    "platform_id": "3ds",
+    "title_ja": "キッパーのえいご教室 Floppy’s Phonics vol.3 チップ編",
+    "title_ko": "키퍼의 영어 교실 플로피의 파닉스 Vol.3 칩 편",
+    "title_ko_kind": "translated",
+    "release_jp": "2013-04-04",
+    "release_precision": "day",
+    "publisher": "IEインスティテュート",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2013-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2013-0016",
+    "platform_id": "3ds",
+    "title_ja": "カードファイト!! ヴァンガード ライド トゥ ビクトリー!!",
+    "title_ko": "카드파이트!! 뱅가드 라이드 투 빅토리!!",
+    "title_ko_kind": "translated",
+    "release_jp": "2013-04-11",
+    "release_precision": "day",
+    "publisher": "フリュー",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2013-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2013-0017",
+    "platform_id": "3ds",
+    "title_ja": "トモダチコレクション 新生活",
+    "title_ko": "친구모아 아파트",
+    "title_ko_kind": "translated",
+    "release_jp": "2013-04-18",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "japan_released": true,
+    "nintendo_published": true,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2013-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2013-0018",
+    "platform_id": "3ds",
+    "title_ja": "オシャレでかわいい子犬と遊ぼ! 街編",
+    "title_ko": "멋지고 귀여운 강아지와 놀자! 거리편",
+    "title_ko_kind": "translated",
+    "release_jp": "2013-04-18",
+    "release_precision": "day",
+    "publisher": "エム・ティー・オー",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2013-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2013-0019",
+    "platform_id": "3ds",
+    "title_ja": "名探偵コナン マリオネット交響曲",
+    "title_ko": "명탐정 코난 마리오네트 교향곡",
+    "title_ko_kind": "translated",
+    "release_jp": "2013-04-25",
+    "release_precision": "day",
+    "publisher": "バンダイナムコゲームス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2013-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2013-0020",
+    "platform_id": "3ds",
+    "title_ja": "Starry☆Sky〜in Spring〜3D",
+    "title_ko": "스타리☆스카이 ~인 스프링~ 3D",
+    "title_ko_kind": "translated",
+    "release_jp": "2013-04-25",
+    "release_precision": "day",
+    "publisher": "アスガルド",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2013-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2013-0021",
+    "platform_id": "3ds",
+    "title_ja": "ぬいぐるみのケーキ屋さん 〜魔法のパティシエール〜",
+    "title_ko": "봉제인형의 케이크 가게 ~마법의 파티시에르~",
+    "title_ko_kind": "translated",
+    "release_jp": "2013-05-23",
+    "release_precision": "day",
+    "publisher": "カルチャーブレーン",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2013-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2013-0022",
+    "platform_id": "3ds",
+    "title_ja": "たまごっちのドキドキ☆ドリームおみせっち",
+    "title_ko": "다마고치의 두근두근☆드림 가게",
+    "title_ko_kind": "translated",
+    "release_jp": "2013-05-23",
+    "release_precision": "day",
+    "publisher": "バンダイナムコゲームス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2013-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2013-0023",
+    "platform_id": "3ds",
+    "title_ja": "キラ★メキ おしゃれサロン! 〜わたしのしごとは美容師さん〜",
+    "title_ko": "반짝★반짝 패션 살롱! ~내 직업은 미용사~",
+    "title_ko_kind": "translated",
+    "release_jp": "2013-05-30",
+    "release_precision": "day",
+    "publisher": "ソニックパワード",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2013-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2013-0024",
+    "platform_id": "3ds",
+    "title_ja": "超速変形ジャイロゼッター アルバロスの翼",
+    "title_ko": "초속변형 자이로제터 알바로스의 날개",
+    "title_ko_kind": "translated",
+    "release_jp": "2013-06-13",
+    "release_precision": "day",
+    "publisher": "スクウェア・エニックス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2013-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2013-0025",
+    "platform_id": "3ds",
+    "title_ja": "ドンキーコング リターンズ 3D",
+    "title_ko": "동키콩 리턴즈 3D",
+    "title_ko_kind": "translated",
+    "release_jp": "2013-06-13",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "japan_released": true,
+    "nintendo_published": true,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2013-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2013-0026",
+    "platform_id": "3ds",
+    "title_ja": "さよなら 海腹川背",
+    "title_ko": "안녕 우미하라 카와세",
+    "title_ko_kind": "translated",
+    "release_jp": "2013-06-20",
+    "release_precision": "day",
+    "publisher": "アガツマ・エンタテインメント",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2013-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2013-0027",
+    "platform_id": "3ds",
+    "title_ja": "忍者じゃじゃ丸くん さくら姫と火竜のひみつ",
+    "title_ko": "닌자 자자마루 군 사쿠라 공주와 화룡의 비밀",
+    "title_ko_kind": "translated",
+    "release_jp": "2013-06-20",
+    "release_precision": "day",
+    "publisher": "ハムスター",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2013-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2013-0028",
+    "platform_id": "3ds",
+    "title_ja": "クマ・トモ",
+    "title_ko": "곰 친구",
+    "title_ko_kind": "translated",
+    "release_jp": "2013-06-20",
+    "release_precision": "day",
+    "publisher": "バンダイナムコゲームス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2013-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2013-0029",
+    "platform_id": "3ds",
+    "title_ja": "Starry☆Sky〜in Summer〜3D",
+    "title_ko": "스타리☆스카이 ~인 서머~ 3D",
+    "title_ko_kind": "translated",
+    "release_jp": "2013-06-27",
+    "release_precision": "day",
+    "publisher": "アスガルド",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2013-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2013-0030",
+    "platform_id": "3ds",
+    "title_ja": "デジモンワールド リ:デジタイズ デコード",
+    "title_ko": "디지몬 월드 리:디지타이즈 디코드",
+    "title_ko_kind": "translated",
+    "release_jp": "2013-06-27",
+    "release_precision": "day",
+    "publisher": "バンダイナムコゲームス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2013-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2013-0031",
+    "platform_id": "3ds",
+    "title_ja": "トリコ グルメガバトル!",
+    "title_ko": "토리코 구르메가 배틀!",
+    "title_ko_kind": "translated",
+    "release_jp": "2013-07-04",
+    "release_precision": "day",
+    "publisher": "バンダイナムコゲームス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2013-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2013-0032",
+    "platform_id": "3ds",
+    "title_ja": "まめゴマ はっぴー!スイーツファーム",
+    "title_ko": "마메고마 해피! 스위츠 팜",
+    "title_ko_kind": "translated",
+    "release_jp": "2013-07-04",
+    "release_precision": "day",
+    "publisher": "日本コロムビア",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2013-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2013-0033",
+    "platform_id": "3ds",
+    "title_ja": "スカイランダーズ スパイロの大冒険",
+    "title_ko": "스카이랜더스 스파이로의 대모험",
+    "title_ko_kind": "translated",
+    "release_jp": "2013-07-12",
+    "release_precision": "day",
+    "publisher": "スクウェア・エニックス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2013-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2013-0034",
+    "platform_id": "3ds",
+    "title_ja": "ダンボール戦機W 超カスタム",
+    "title_ko": "골판지 전기 W 초 커스텀",
+    "title_ko_kind": "translated",
+    "release_jp": "2013-07-18",
+    "release_precision": "day",
+    "publisher": "レベルファイブ",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2013-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2013-0035",
+    "platform_id": "3ds",
+    "title_ja": "おしゃれハムスターと暮らそう いっしょにおでかけ",
+    "title_ko": "멋쟁이 햄스터와 살자 함께 외출",
+    "title_ko_kind": "translated",
+    "release_jp": "2013-07-18",
+    "release_precision": "day",
+    "publisher": "バーグサラ・ライトウェイト",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2013-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2013-0036",
+    "platform_id": "3ds",
+    "title_ja": "逆転裁判5",
+    "title_ko": "역전재판 5",
+    "title_ko_kind": "translated",
+    "release_jp": "2013-07-25",
+    "release_precision": "day",
+    "publisher": "カプコン",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2013-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2013-0037",
+    "platform_id": "3ds",
+    "title_ja": "ビーストサーガ 最強激突コロシアム!",
+    "title_ko": "비스트 사가 최강 격돌 콜로세움!",
+    "title_ko_kind": "translated",
+    "release_jp": "2013-07-25",
+    "release_precision": "day",
+    "publisher": "日本コロムビア",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2013-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2013-0038",
+    "platform_id": "3ds",
+    "title_ja": "ファンタジーライフ LINK!",
+    "title_ko": "판타지 라이프 LINK!",
+    "title_ko_kind": "translated",
+    "release_jp": "2013-07-25",
+    "release_precision": "day",
+    "publisher": "レベルファイブ",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2013-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2013-0039",
+    "platform_id": "3ds",
+    "title_ja": "ほっぺちゃん つくって!あそんで!ぷにぷにタウン!!",
+    "title_ko": "홋페짱 만들고! 놀고! 말랑말랑 타운!!",
+    "title_ko_kind": "translated",
+    "release_jp": "2013-07-25",
+    "release_precision": "day",
+    "publisher": "日本コロムビア",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2013-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2013-0040",
+    "platform_id": "3ds",
+    "title_ja": "ちび☆デビ!2 〜魔法のゆめえほん〜",
+    "title_ko": "치비☆데비! 2 ~마법의 꿈 그림책~",
+    "title_ko_kind": "translated",
+    "release_jp": "2013-07-25",
+    "release_precision": "day",
+    "publisher": "アルケミスト",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2013-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2013-0041",
+    "platform_id": "3ds",
+    "title_ja": "ディズニー マジックキャッスル マイ・ハッピー・ライフ",
+    "title_ko": "디즈니 매직 캐슬 마이 해피 라이프",
+    "title_ko_kind": "translated",
+    "release_jp": "2013-08-01",
+    "release_precision": "day",
+    "publisher": "バンダイナムコゲームス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2013-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2013-0042",
+    "platform_id": "3ds",
+    "title_ja": "ドキドキ!プリキュア なりきりライフ!",
+    "title_ko": "두근두근! 프리큐어 변신 라이프!",
+    "title_ko_kind": "translated",
+    "release_jp": "2013-08-01",
+    "release_precision": "day",
+    "publisher": "バンダイナムコゲームス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2013-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2013-0043",
+    "platform_id": "3ds",
+    "title_ja": "おしゃれな仔犬3D",
+    "title_ko": "멋쟁이 강아지 3D",
+    "title_ko_kind": "translated",
+    "release_jp": "2013-08-01",
+    "release_precision": "day",
+    "publisher": "エム・ティー・オー",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2013-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2013-0044",
+    "platform_id": "3ds",
+    "title_ja": "獣電戦隊キョウリュウジャー ゲームでガブリンチョ!!",
+    "title_ko": "수전전대 쿄류저 게임으로 가브린초!!",
+    "title_ko_kind": "translated",
+    "release_jp": "2013-08-08",
+    "release_precision": "day",
+    "publisher": "バンダイナムコゲームス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2013-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2013-0045",
+    "platform_id": "3ds",
+    "title_ja": "ワンピース ROMANCE DAWN 冒険の夜明け",
+    "title_ko": "원피스 로맨스 던 모험의 새벽",
+    "title_ko_kind": "translated",
+    "release_jp": "2013-08-08",
+    "release_precision": "day",
+    "publisher": "バンダイナムコゲームス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2013-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2013-0046",
+    "platform_id": "3ds",
+    "title_ja": "熱血硬派くにおくんSP 乱闘協奏曲",
+    "title_ko": "열혈경파 쿠니오군 SP 난투협주곡",
+    "title_ko_kind": "translated",
+    "release_jp": "2013-08-08",
+    "release_precision": "day",
+    "publisher": "アークシステムワークス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2013-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2013-0047",
+    "platform_id": "3ds",
+    "title_ja": "ぼくは航空管制官 エアポートヒーロー3D 那覇 PREMIUM",
+    "title_ko": "나는 항공관제관 에어포트 히어로 3D 나하 프리미엄",
+    "title_ko_kind": "translated",
+    "release_jp": "2013-08-08",
+    "release_precision": "day",
+    "publisher": "ソニックパワード",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2013-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2013-0048",
+    "platform_id": "3ds",
+    "title_ja": "SIMPLEシリーズ for ニンテンドー3DS Vol.1 THE 麻雀",
+    "title_ko": "심플 시리즈 for 닌텐도 3DS Vol.1 THE 마작",
+    "title_ko_kind": "translated",
+    "release_jp": "2013-08-08",
+    "release_precision": "day",
+    "publisher": "ディースリー・パブリッシャー",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2013-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2013-0049",
+    "platform_id": "3ds",
+    "title_ja": "ポケモントレッタラボ for ニンテンドー3DS",
+    "title_ko": "포켓몬 트레타 랩 for 닌텐도 3DS",
+    "title_ko_kind": "translated",
+    "release_jp": "2013-08-10",
+    "release_precision": "day",
+    "publisher": "タカラトミーアーツ",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2013-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2013-0050",
+    "platform_id": "3ds",
+    "title_ja": "CONCEPTIONII 七星の導きとマズルの悪夢",
+    "title_ko": "컨셉션 II 칠성의 인도와 마즐의 악몽",
+    "title_ko_kind": "translated",
+    "release_jp": "2013-08-22",
+    "release_precision": "day",
+    "publisher": "スパイク・チュンソフト",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2013-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2013-0051",
+    "platform_id": "3ds",
+    "title_ja": "ナナミと一緒に学ぼ!English上達のコツ",
+    "title_ko": "나나미와 함께 배우자! 영어 실력 향상 비결",
+    "title_ko_kind": "translated",
+    "release_jp": "2013-08-22",
+    "release_precision": "day",
+    "publisher": "メディア・ファイブ",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2013-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2013-0052",
+    "platform_id": "3ds",
+    "title_ja": "Starry☆Sky〜in Autumn〜3D",
+    "title_ko": "스타리☆스카이 ~인 오텀~ 3D",
+    "title_ko_kind": "translated",
+    "release_jp": "2013-08-29",
+    "release_precision": "day",
+    "publisher": "アスガルド",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2013-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2013-0053",
+    "platform_id": "3ds",
+    "title_ja": "シャーロック・ホームズ パズルシティ",
+    "title_ko": "셜록 홈즈 퍼즐 시티",
+    "title_ko_kind": "translated",
+    "release_jp": "2013-08-29",
+    "release_precision": "day",
+    "publisher": "インターグロー",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2013-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2013-0054",
+    "platform_id": "3ds",
+    "title_ja": "エルミナージュ ゴシック 3D REMIX 〜ウルム・ザキールと闇の儀式〜",
+    "title_ko": "엘미나쥬 고딕 3D 리믹스 ~우룸 자키르와 어둠의 의식~",
+    "title_ko_kind": "translated",
+    "release_jp": "2013-09-05",
+    "release_precision": "day",
+    "publisher": "スターフィッシュ・エスディ",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2013-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2013-0055",
+    "platform_id": "3ds",
+    "title_ja": "信長の野望",
+    "title_ko": "노부나가의 야망",
+    "title_ko_kind": "translated",
+    "release_jp": "2013-09-19",
+    "release_precision": "day",
+    "publisher": "コーエーテクモゲームス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2013-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2013-0056",
+    "platform_id": "3ds",
+    "title_ja": "三國志",
+    "title_ko": "삼국지",
+    "title_ko_kind": "translated",
+    "release_jp": "2013-09-19",
+    "release_precision": "day",
+    "publisher": "コーエーテクモゲームス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2013-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2013-0057",
+    "platform_id": "3ds",
+    "title_ja": "ジュエルマスター",
+    "title_ko": "쥬얼 마스터",
+    "title_ko_kind": "translated",
+    "release_jp": "2013-09-19",
+    "release_precision": "day",
+    "publisher": "インターグロー",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2013-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2013-0058",
+    "platform_id": "3ds",
+    "title_ja": "ムシブギョー",
+    "title_ko": "무시부교",
+    "title_ko_kind": "translated",
+    "release_jp": "2013-09-19",
+    "release_precision": "day",
+    "publisher": "バンダイナムコゲームス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2013-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2013-0059",
+    "platform_id": "3ds",
+    "title_ja": "魔界王子 devils and realist 代理王の秘宝",
+    "title_ko": "마계왕자 데블즈 앤 리얼리스트 대리왕의 비보",
+    "title_ko_kind": "translated",
+    "release_jp": "2013-09-26",
+    "release_precision": "day",
+    "publisher": "バンダイナムコゲームス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2013-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2013-0060",
+    "platform_id": "3ds",
+    "title_ja": "ディズニー エピックミッキー:ミッキーのふしぎな冒険",
+    "title_ko": "디즈니 에픽 미키 미키의 신비한 모험",
+    "title_ko_kind": "translated",
+    "release_jp": "2013-09-26",
+    "release_precision": "day",
+    "publisher": "スパイク・チュンソフト",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2013-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2013-0061",
+    "platform_id": "3ds",
+    "title_ja": "鉄道にっぽん!路線たび 長良川鉄道編",
+    "title_ko": "일본 철도! 노선 여행 나가라가와 철도편",
+    "title_ko_kind": "translated",
+    "release_jp": "2013-09-26",
+    "release_precision": "day",
+    "publisher": "ソニックパワード",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2013-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2013-0062",
+    "platform_id": "3ds",
+    "title_ja": "ガーデニングママ:ママと森のなかまたち",
+    "title_ko": "가드닝 마마 엄마와 숲속 친구들",
+    "title_ko_kind": "translated",
+    "release_jp": "2013-09-26",
+    "release_precision": "day",
+    "publisher": "オフィスクリエイト",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2013-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2013-0063",
+    "platform_id": "3ds",
+    "title_ja": "SPEC〜干〜",
+    "title_ko": "스펙 ~간~",
+    "title_ko_kind": "translated",
+    "release_jp": "2013-10-03",
+    "release_precision": "day",
+    "publisher": "バンダイナムコゲームス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2013-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2013-0064",
+    "platform_id": "3ds",
+    "title_ja": "戦闘中 伝説の忍とサバイバルバトル!",
+    "title_ko": "전투 중 전설의 닌자와 서바이벌 배틀!",
+    "title_ko_kind": "translated",
+    "release_jp": "2013-10-17",
+    "release_precision": "day",
+    "publisher": "バンダイナムコゲームス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2013-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2013-0065",
+    "platform_id": "3ds",
+    "title_ja": "ソニック ロストワールド",
+    "title_ko": "소닉 로스트 월드",
+    "title_ko_kind": "translated",
+    "release_jp": "2013-10-24",
+    "release_precision": "day",
+    "publisher": "セガ",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2013-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2013-0066",
+    "platform_id": "3ds",
+    "title_ja": "Starry☆Sky〜in Winter〜3D",
+    "title_ko": "스타리☆스카이 ~인 윈터~ 3D",
+    "title_ko_kind": "translated",
+    "release_jp": "2013-10-31",
+    "release_precision": "day",
+    "publisher": "アスガルド",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2013-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2013-0067",
+    "platform_id": "3ds",
+    "title_ja": "ダンボール戦機ウォーズ",
+    "title_ko": "골판지 전기 워즈",
+    "title_ko_kind": "translated",
+    "release_jp": "2013-10-31",
+    "release_precision": "day",
+    "publisher": "レベルファイブ",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2013-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2013-0068",
+    "platform_id": "3ds",
+    "title_ja": "エクステトラ",
+    "title_ko": "엑스테트라",
+    "title_ko_kind": "translated",
+    "release_jp": "2013-11-07",
+    "release_precision": "day",
+    "publisher": "フリュー",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2013-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2013-0069",
+    "platform_id": "3ds",
+    "title_ja": "メタルマックス4 月光のディーヴァ",
+    "title_ko": "메탈 맥스 4 월광의 디바",
+    "title_ko_kind": "translated",
+    "release_jp": "2013-11-07",
+    "release_precision": "day",
+    "publisher": "角川ゲームス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2013-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2013-0070",
+    "platform_id": "3ds",
+    "title_ja": "たまごっち!せーしゅんのドリームスクール",
+    "title_ko": "다마고치! 청춘의 드림 스쿨",
+    "title_ko_kind": "translated",
+    "release_jp": "2013-11-07",
+    "release_precision": "day",
+    "publisher": "バンダイナムコゲームス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2013-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2013-0071",
+    "platform_id": "3ds",
+    "title_ja": "バンダイナムコゲームスPRESENTS Jレジェンド列伝",
+    "title_ko": "반다이 남코 게임즈 프레젠츠 J 레전드 열전",
+    "title_ko_kind": "translated",
+    "release_jp": "2013-11-07",
+    "release_precision": "day",
+    "publisher": "バンダイナムコゲームス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2013-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2013-0072",
+    "platform_id": "3ds",
+    "title_ja": "キャラペット つくって!そだでて!キャラクター小学校",
+    "title_ko": "캐러펫 만들고! 키우고! 캐릭터 초등학교",
+    "title_ko_kind": "translated",
+    "release_jp": "2013-11-07",
+    "release_precision": "day",
+    "publisher": "カルチャーブレーン",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2013-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2013-0073",
+    "platform_id": "3ds",
+    "title_ja": "大合奏!バンドブラザーズP",
+    "title_ko": "대합주! 밴드 브라더스 P",
+    "title_ko_kind": "translated",
+    "release_jp": "2013-11-14",
+    "release_precision": "day",
+    "publisher": "任天堂",
+    "japan_released": true,
+    "nintendo_published": true,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2013-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2013-0074",
+    "platform_id": "3ds",
+    "title_ja": "ジュエルペット カフェで魔法のクッキング!",
+    "title_ko": "쥬얼펫 카페에서 마법의 쿠킹!",
+    "title_ko_kind": "translated",
+    "release_jp": "2013-11-14",
+    "release_precision": "day",
+    "publisher": "フリュー",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2013-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2013-0075",
+    "platform_id": "3ds",
+    "title_ja": "星霜のアマゾネス",
+    "title_ko": "성상의 아마조네스",
+    "title_ko_kind": "translated",
+    "release_jp": "2013-11-14",
+    "release_precision": "day",
+    "publisher": "アークシステムワークス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2013-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2013-0076",
+    "platform_id": "3ds",
+    "title_ja": "メダロットDUAL カブトVer.",
+    "title_ko": "메다로트 듀얼 장수풍뎅이 버전",
+    "title_ko_kind": "translated",
+    "release_jp": "2013-11-14",
+    "release_precision": "day",
+    "publisher": "ロケットカンパニー",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2013-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2013-0077",
+    "platform_id": "3ds",
+    "title_ja": "メダロットDUAL クワガタVer.",
+    "title_ko": "메다로트 듀얼 사슴벌레 버전",
+    "title_ko_kind": "translated",
+    "release_jp": "2013-11-14",
+    "release_precision": "day",
+    "publisher": "ロケットカンパニー",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2013-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2013-0078",
+    "platform_id": "3ds",
+    "title_ja": "モデル☆おしゃれオーディション ドリームガール",
+    "title_ko": "모델☆패션 오디션 드림 걸",
+    "title_ko_kind": "translated",
+    "release_jp": "2013-11-14",
+    "release_precision": "day",
+    "publisher": "アルケミスト",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2013-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2013-0079",
+    "platform_id": "3ds",
+    "title_ja": "ドラちえ ミニドラ音楽隊と7つの知恵",
+    "title_ko": "도라치에 미니도라 음악대와 7가지 지혜",
+    "title_ko_kind": "translated",
+    "release_jp": "2013-11-14",
+    "release_precision": "day",
+    "publisher": "小学館",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2013-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2013-0080",
+    "platform_id": "3ds",
+    "title_ja": "ワールドサッカー ウイニングイレブン 2014",
+    "title_ko": "월드 사커 위닝 일레븐 2014",
+    "title_ko_kind": "translated",
+    "release_jp": "2013-11-14",
+    "release_precision": "day",
+    "publisher": "コナミデジタルエンタテインメント",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2013-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2013-0081",
+    "platform_id": "3ds",
+    "title_ja": "ワンピース アンリミテッドワールドR",
+    "title_ko": "원피스 언리미티드 월드 R",
+    "title_ko_kind": "translated",
+    "release_jp": "2013-11-21",
+    "release_precision": "day",
+    "publisher": "バンダイナムコゲームス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2013-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2013-0082",
+    "platform_id": "3ds",
+    "title_ja": "アイカツ! 2人のmy princess",
+    "title_ko": "아이카츠! 두 사람의 마이 프린세스",
+    "title_ko_kind": "translated",
+    "release_jp": "2013-11-21",
+    "release_precision": "day",
+    "publisher": "バンダイナムコゲームス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2013-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2013-0083",
+    "platform_id": "3ds",
+    "title_ja": "クッキングママ5",
+    "title_ko": "쿠킹 마마 5",
+    "title_ko_kind": "translated",
+    "release_jp": "2013-11-21",
+    "release_precision": "day",
+    "publisher": "オフィスクリエイト",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2013-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2013-0084",
+    "platform_id": "3ds",
+    "title_ja": "初音ミク Project mirai 2",
+    "title_ko": "하츠네 미쿠 프로젝트 미라이 2",
+    "title_ko_kind": "translated",
+    "release_jp": "2013-11-28",
+    "release_precision": "day",
+    "publisher": "セガ",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2013-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2013-0085",
+    "platform_id": "3ds",
+    "title_ja": "仮面ライダー トラベラーズ戦記",
+    "title_ko": "가면라이더 트래블러즈 전기",
+    "title_ko_kind": "translated",
+    "release_jp": "2013-11-28",
+    "release_precision": "day",
+    "publisher": "バンダイナムコゲームス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2013-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2013-0086",
+    "platform_id": "3ds",
+    "title_ja": "難攻不落三国伝〜蜀と時の銅雀〜",
+    "title_ko": "난공불락 삼국전 ~촉과 시간의 동작~",
+    "title_ko_kind": "translated",
+    "release_jp": "2013-11-28",
+    "release_precision": "day",
+    "publisher": "クロン",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2013-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2013-0087",
+    "platform_id": "3ds",
+    "title_ja": "トリコ アルティメットサバイバル",
+    "title_ko": "토리코 얼티밋 서바이벌",
+    "title_ko_kind": "translated",
+    "release_jp": "2013-11-28",
+    "release_precision": "day",
+    "publisher": "バンダイナムコゲームス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2013-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2013-0088",
+    "platform_id": "3ds",
+    "title_ja": "わんニャンペットショップ",
+    "title_ko": "멍냥 펫숍",
+    "title_ko_kind": "translated",
+    "release_jp": "2013-11-28",
+    "release_precision": "day",
+    "publisher": "日本コロムビア",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2013-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2013-0089",
+    "platform_id": "3ds",
+    "title_ja": "プリティーリズム レインボーライブ きらきらマイ☆デザイン",
+    "title_ko": "프리티 리듬 레인보우 라이브 반짝반짝 마이☆디자인",
+    "title_ko_kind": "translated",
+    "release_jp": "2013-11-28",
+    "release_precision": "day",
+    "publisher": "タカラトミーアーツ",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2013-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2013-0090",
+    "platform_id": "3ds",
+    "title_ja": "ディズニー インフィニティ トイ・ボックス・チャレンジ",
+    "title_ko": "디즈니 인피니티 토이 박스 챌린지",
+    "title_ko_kind": "translated",
+    "release_jp": "2013-11-28",
+    "release_precision": "day",
+    "publisher": "バンダイナムコゲームス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2013-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2013-0091",
+    "platform_id": "3ds",
+    "title_ja": "子供に安心して与えられるゲームシリーズ 世界名作童話 親子で読めるゲーム絵本 冒険編",
+    "title_ko": "아이에게 안심하고 줄 수 있는 게임 시리즈 세계 명작 동화 부모와 함께 읽는 게임 그림책 모험편",
+    "title_ko_kind": "translated",
+    "release_jp": "2013-11-28",
+    "release_precision": "day",
+    "publisher": "アルケミスト",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2013-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2013-0092",
+    "platform_id": "3ds",
+    "title_ja": "子供に安心して与えられるゲームシリーズ 世界名作童話 親子で読めるゲーム絵本 プリンセス編",
+    "title_ko": "아이에게 안심하고 줄 수 있는 게임 시리즈 세계 명작 동화 부모와 함께 읽는 게임 그림책 공주편",
+    "title_ko_kind": "translated",
+    "release_jp": "2013-11-28",
+    "release_precision": "day",
+    "publisher": "アルケミスト",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2013-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2013-0093",
+    "platform_id": "3ds",
+    "title_ja": "ガイストクラッシャー",
+    "title_ko": "가이스트 크러셔",
+    "title_ko_kind": "translated",
+    "release_jp": "2013-12-05",
+    "release_precision": "day",
+    "publisher": "カプコン",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2013-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2013-0094",
+    "platform_id": "3ds",
+    "title_ja": "ブレイブリーデフォルト フォー・ザ・シークウェル",
+    "title_ko": "브레이블리 디폴트 포 더 시퀄",
+    "title_ko_kind": "translated",
+    "release_jp": "2013-12-05",
+    "release_precision": "day",
+    "publisher": "スクウェア・エニックス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2013-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2013-0095",
+    "platform_id": "3ds",
+    "title_ja": "イナズマイレブンGO ギャラクシー ビッグバン",
+    "title_ko": "이나즈마 일레븐 GO 갤럭시 빅뱅",
+    "title_ko_kind": "translated",
+    "release_jp": "2013-12-05",
+    "release_precision": "day",
+    "publisher": "レベルファイブ",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2013-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2013-0096",
+    "platform_id": "3ds",
+    "title_ja": "イナズマイレブンGO ギャラクシー スーパーノヴァ",
+    "title_ko": "이나즈마 일레븐 GO 갤럭시 슈퍼노바",
+    "title_ko_kind": "translated",
+    "release_jp": "2013-12-05",
+    "release_precision": "day",
+    "publisher": "レベルファイブ",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2013-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2013-0097",
+    "platform_id": "3ds",
+    "title_ja": "進撃の巨人〜人類最後の翼〜",
+    "title_ko": "진격의 거인 ~인류 최후의 날개~",
+    "title_ko_kind": "translated",
+    "release_jp": "2013-12-05",
+    "release_precision": "day",
+    "publisher": "スパイク・チュンソフト",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2013-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2013-0098",
+    "platform_id": "3ds",
+    "title_ja": "遊戯王ZEXAL 激突! デュエルカーニバル!",
+    "title_ko": "유희왕 ZEXAL 격돌! 듀얼 카니발!",
+    "title_ko_kind": "translated",
+    "release_jp": "2013-12-05",
+    "release_precision": "day",
+    "publisher": "コナミデジタルエンタテインメント",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2013-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2013-0099",
+    "platform_id": "3ds",
+    "title_ja": "パズドラZ",
+    "title_ko": "퍼즐 앤 드래곤 Z",
+    "title_ko_kind": "translated",
+    "release_jp": "2013-12-12",
+    "release_precision": "day",
+    "publisher": "ガンホー・オンライン・エンターテイメント",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2013-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2013-0100",
+    "platform_id": "3ds",
+    "title_ja": "VitaminZ Revolution",
+    "title_ko": "비타민 Z 레볼루션",
+    "title_ko_kind": "translated",
+    "release_jp": "2013-12-12",
+    "release_precision": "day",
+    "publisher": "ディースリー・パブリッシャー",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2013-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2013-0101",
+    "platform_id": "3ds",
+    "title_ja": "ハローキティとまほうのエプロン リズムクッキング♪",
+    "title_ko": "헬로키티와 마법의 앞치마 리듬 쿠킹♪",
+    "title_ko_kind": "translated",
+    "release_jp": "2013-12-12",
+    "release_precision": "day",
+    "publisher": "エクサム",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2013-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2013-0102",
+    "platform_id": "3ds",
+    "title_ja": "こびとづかん こびとの不思議 実験セット",
+    "title_ko": "난쟁이 도감 난쟁이의 신비 실험 세트",
+    "title_ko_kind": "translated",
+    "release_jp": "2013-12-12",
+    "release_precision": "day",
+    "publisher": "日本コロムビア",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2013-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2013-0103",
+    "platform_id": "3ds",
+    "title_ja": "キラメキ わくわくスイーツ",
+    "title_ko": "반짝반짝 두근두근 스위츠",
+    "title_ko_kind": "translated",
+    "release_jp": "2013-12-12",
+    "release_precision": "day",
+    "publisher": "ソニックパワード",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2013-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2013-0104",
+    "platform_id": "3ds",
+    "title_ja": "ホームタウンストーリー",
+    "title_ko": "홈타운 스토리",
+    "title_ko_kind": "translated",
+    "release_jp": "2013-12-12",
+    "release_precision": "day",
+    "publisher": "トイボックス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2013-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2013-0105",
+    "platform_id": "3ds",
+    "title_ja": "メタルファイト ベイブレード 4D×ZEROG アルティメットトーナメント",
+    "title_ko": "메탈 파이트 베이블레이드 4D×제로 G 얼티밋 토너먼트",
+    "title_ko_kind": "translated",
+    "release_jp": "2013-12-19",
+    "release_precision": "day",
+    "publisher": "インターグロー",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2013-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2013-0106",
+    "platform_id": "3ds",
+    "title_ja": "子猫のアルバム 〜My Little Cat〜",
+    "title_ko": "새끼 고양이의 앨범 ~마이 리틀 캣~",
+    "title_ko_kind": "translated",
+    "release_jp": "2013-12-19",
+    "release_precision": "day",
+    "publisher": "エム・ティー・オー",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2013-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2013-0107",
+    "platform_id": "3ds",
+    "title_ja": "ぼくは航空管制官 エアポートヒーロー3D 新千歳 with JAL",
+    "title_ko": "나는 항공관제관 에어포트 히어로 3D 신치토세 with JAL",
+    "title_ko_kind": "translated",
+    "release_jp": "2013-12-19",
+    "release_precision": "day",
+    "publisher": "ソニックパワード",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2013-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2013-0108",
+    "platform_id": "3ds",
+    "title_ja": "おしゃべりうさぎ おしゃれコレクション",
+    "title_ko": "말하는 토끼 패션 컬렉션",
+    "title_ko_kind": "translated",
+    "release_jp": "2013-12-19",
+    "release_precision": "day",
+    "publisher": "カルチャーブレーン",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2013-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  },
+  {
+    "catalog_key": "3ds-jp-2013-0109",
+    "platform_id": "3ds",
+    "title_ja": "ハイスクールD×D",
+    "title_ko": "하이스쿨 D×D",
+    "title_ko_kind": "translated",
+    "release_jp": "2013-12-19",
+    "release_precision": "day",
+    "publisher": "角川ゲームス",
+    "japan_released": true,
+    "nintendo_published": false,
+    "source_urls": [
+      "https://asobigokoro.work/nintendo-3ds-2013-software-catalog-summary/"
+    ],
+    "release_format": "카트리지"
+  }
+]
