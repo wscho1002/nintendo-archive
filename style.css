@@ -400,3 +400,34 @@ html[data-theme="light"]{--bg:#eef2ef;--surface:#fff;--raised:#e5ece7;--border:#
 #modal .manager-preview-pair .manager-art{min-height:100px}
 #modal .item small{overflow-wrap:anywhere}
 @media(max-width:400px){.manager-preview-pair{gap:7px}#modal .manager-preview-pair .manager-art{min-height:70px}}
+
+
+/* 1.0.0 release candidate — accessibility, mobile sync and control center */
+.skip-link{position:fixed;top:8px;left:8px;z-index:60;transform:translateY(-160%);padding:10px 14px;background:var(--accent);color:var(--ink);border-radius:8px;font-weight:700}
+.skip-link:focus{transform:none}
+#mobile-sync{display:none}
+.settings-links{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:8px}
+.settings-links button{text-align:left;min-height:45px}
+.backup-choice{background:var(--bg);border:1px solid var(--border);border-radius:12px;display:grid;gap:9px;padding:14px}
+.backup-choice .row{gap:7px}
+.health-panel .stats{gap:8px}
+.health-panel>.row:not(:first-child){padding:7px 0;border-bottom:1px solid var(--border)}
+#nav button{white-space:normal;line-height:1.3}
+.topbar>div:first-child{min-width:0}
+.topbar b{overflow-wrap:anywhere}
+dialog{overscroll-behavior:contain}
+button:focus-visible,a:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+@media(max-width:800px){
+ #mobile-sync:not([hidden]){display:flex;align-items:center;justify-content:space-between;gap:9px;padding:7px 14px;border-bottom:1px solid var(--border);font-size:12px;color:var(--muted);background:var(--surface)}
+ #mobile-sync[data-state="error"]{color:var(--danger)}
+ #mobile-sync button{min-height:34px;padding:4px 10px}
+ #mobile-nav button{min-width:0;flex:1;padding:4px 2px;min-height:48px;line-height:1.2}
+ #mobile-nav button.active{box-shadow:inset 0 2px var(--accent)}
+ .settings-links{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .settings-links button{font-size:13px}
+ .backup-choice{padding:11px}
+ .backup-choice .row button{font-size:13px}
+ .detail-head>div{min-width:0}
+}
+@media(max-width:360px){.topbar{padding-left:9px;padding-right:9px}.top-actions button{padding:6px;min-width:31px}.topbar .eyebrow{letter-spacing:.04em}.settings-links button{font-size:12px}}
+@media(prefers-reduced-motion:reduce){.skip-link{transition:none}}
