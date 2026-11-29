@@ -1,0 +1,7 @@
+-- Manually reviewed Japanese title aliases, exact matching Japan-only source files. Separate disc-side/part editions excluded.
+WITH p(k,t,u) AS (VALUES
+('gbc-list-0824','ゲームボーイギャラリー3','https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Color/Named_Boxarts/Game%20Boy%20Gallery%203%20(Japan)%20(SGB%20Enhanced)%20(GB%20Compatible).png'),
+('gbc-list-1051','コロコロカービィ','https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Color/Named_Boxarts/Korokoro%20Kirby%20(Japan).png'),
+('gbc-list-1053','とっとこハム太郎 ともだち大作戦でちゅ','https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Color/Named_Boxarts/Tottoko%20Hamutarou%20-%20Tomodachi%20Daisakusen%20Dechu%20(Japan).png'),
+('gbc-list-1176','モバイルゴルフ モバイルアダプタGB同梱','https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Color/Named_Boxarts/Mobile%20Golf%20(Japan).png')
+), upd AS (UPDATE games g SET cover_url=p.u,source_urls=ARRAY(SELECT DISTINCT u FROM unnest(coalesce(g.source_urls,ARRAY[]::text[])||ARRAY['https://github.com/libretro-thumbnails/Nintendo_-_Game_Boy_Color/tree/master/Named_Boxarts']) u) FROM p WHERE g.catalog_key=p.k AND g.title_ja=p.t AND g.platform_id='gbc' AND nullif(trim(g.cover_url),'') IS NULL AND NOT EXISTS(SELECT 1 FROM games x WHERE x.id<>g.id AND x.cover_url=p.u) RETURNING g.id) SELECT count(*) AS covers_updated FROM upd;
