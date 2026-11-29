@@ -1,0 +1,26 @@
+-- Manually reviewed Japanese title aliases, exact matching Japan-only source files, no fuzzy matching.
+WITH p(k,t,u) AS (VALUES
+('sfc-list-0015','シムシティ','https://thumbnails.libretro.com/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Named_Boxarts/SimCity%20(Japan).png'),
+('sfc-list-0621','ワイルドトラックス','https://thumbnails.libretro.com/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Named_Boxarts/Wild%20Trax%20(Japan)%20(En)%20(Rev%201).png'),
+('sfc-list-1097','マリオのスーパーピクロス','https://thumbnails.libretro.com/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Named_Boxarts/Mario%20no%20Super%20Picross%20(Japan).png'),
+('sfc-list-0255','スターフォックス','https://thumbnails.libretro.com/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Named_Boxarts/Star%20Fox%20(Japan).png'),
+('sfc-list-0323','スーパースコープ+スーパースコープ6','https://thumbnails.libretro.com/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Named_Boxarts/Super%20Scope%206%20(Japan).png'),
+('sfc-list-0324','スーパースコープ スペースバズーカ','https://thumbnails.libretro.com/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Named_Boxarts/Space%20Bazooka%20(Japan).png'),
+('sfc-list-0341','スーパースコープ ヨッシーのロードハンティング','https://thumbnails.libretro.com/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Named_Boxarts/Yoshi%20no%20Road%20Hunting%20(Japan).png'),
+('sfc-list-0705','MOTHER2 ギーグの逆襲','https://thumbnails.libretro.com/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Named_Boxarts/Mother%202%20-%20Gyiyg%20no%20Gyakushuu%20(Japan).png'),
+('sfc-list-1413','レッキングクルー''98','https://thumbnails.libretro.com/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Named_Boxarts/Wrecking%20Crew%20%2798%20(Japan).png'),
+('sfc-list-1414','カービィのきらきらきっず','https://thumbnails.libretro.com/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Named_Boxarts/Kirby%20no%20Kirakira%20Kids%20(Japan).png'),
+('sfc-list-1427','すってはっくん','https://thumbnails.libretro.com/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Named_Boxarts/Sutte%20Hakkun%20(Japan).png'),
+('sfc-list-1431','POWER倉庫番','https://thumbnails.libretro.com/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Named_Boxarts/Power%20Soukoban%20(Japan).png'),
+('sfc-list-1440','ファイアーエムブレム トラキア776','https://thumbnails.libretro.com/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Named_Boxarts/Fire%20Emblem%20-%20Thracia%20776%20(Japan).png'),
+('sfc-list-0002','F-ZERO','https://thumbnails.libretro.com/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Named_Boxarts/F-Zero%20(Japan)%20(En).png'),
+('sfc-list-0006','パイロットウイングス','https://thumbnails.libretro.com/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Named_Boxarts/Pilotwings%20(Japan).png'),
+('sfc-list-0146','スーパーマリオカート','https://thumbnails.libretro.com/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Named_Boxarts/Super%20Mario%20Kart%20(Japan).png'),
+('sfc-list-0340','スーパーマリオコレクション','https://thumbnails.libretro.com/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Named_Boxarts/Super%20Mario%20Collection%20(Japan).png'),
+('sfc-list-0509','ファイアーエムブレム 紋章の謎','https://thumbnails.libretro.com/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Named_Boxarts/Fire%20Emblem%20-%20Monshou%20no%20Nazo%20(Japan).png'),
+('sfc-list-0718','カービィボウル','https://thumbnails.libretro.com/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Named_Boxarts/Kirby%20Bowl%20(Japan).png'),
+('sfc-list-1142','パネルでポン','https://thumbnails.libretro.com/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Named_Boxarts/Panel%20de%20Pon%20(Japan).png'),
+('sfc-list-1303','ファイアーエムブレム 聖戦の系譜','https://thumbnails.libretro.com/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Named_Boxarts/Fire%20Emblem%20-%20Seisen%20no%20Keifu%20(Japan).png'),
+('sfc-list-1390','糸井重里のバス釣りNo.1','https://thumbnails.libretro.com/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Named_Boxarts/Itoi%20Shigesato%20no%20Bass%20Tsuri%20No.%201%20(Japan).png'),
+('sfc-list-1419','星のカービィ3','https://thumbnails.libretro.com/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Named_Boxarts/Hoshi%20no%20Kirby%203%20(Japan).png')
+), upd AS (UPDATE games g SET cover_url=p.u,source_urls=ARRAY(SELECT DISTINCT u FROM unnest(coalesce(g.source_urls,ARRAY[]::text[])||ARRAY['https://github.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/tree/master/Named_Boxarts']) u) FROM p WHERE g.catalog_key=p.k AND g.title_ja=p.t AND g.platform_id='sfc' AND nullif(trim(g.cover_url),'') IS NULL AND NOT EXISTS(SELECT 1 FROM games x WHERE x.id<>g.id AND x.cover_url=p.u) RETURNING g.id) SELECT count(*) AS covers_updated FROM upd;
