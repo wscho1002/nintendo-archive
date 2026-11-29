@@ -21,6 +21,7 @@ let browser;
 try{
  browser=await chromium.launch({headless:true});
  const page=await browser.newPage({viewport:{width:1280,height:900}});
+ page.setDefaultTimeout(15000);
  const errors=[];page.on('pageerror',e=>errors.push(e.message));
  await page.route('https://cdn.jsdelivr.net/**',route=>route.fulfill({contentType:'application/javascript',body:mock}));
  await page.route('https://jdwsoxgrcdbyqyfpjyww.supabase.co/**',route=>route.abort());
@@ -63,6 +64,16 @@ try{
  await page.locator('#content [data-id="goals"]').click();
  await page.getByRole('heading',{name:'나의 게임 목표'}).waitFor();
  assert.equal(await page.locator('.goal-card h3').count(),1);
+ assert.equal(await page.locator('#mobile-nav [data-id="settings"]').getAttribute('aria-current'),'page');
+ await page.locator('#mobile-nav [data-id="settings"]').click();
+ await page.getByRole('heading',{name:'기록 상태 점검'}).waitFor();
+ assert.equal(await page.getByRole('button',{name:'진단 요약 내보내기'}).count(),1);
+ assert.equal(await page.locator('#mobile-sync').isVisible(),false);
+ await page.setViewportSize({width:1280,height:900});
+ for(const name of ['catalog','library','collection','journal','history','museum','explore','queue','series','stats']){
+   await page.locator('#nav [data-id="'+name+'"]').click();
+   assert.ok((await page.locator('#content').innerText()).trim().length>0,'Empty route '+name);
+ }
  assert.deepEqual(errors,[],'Browser runtime errors');
  console.log('Browser smoke passed: desktop home, chronology, goal save, achievement search, image preview and save, mobile navigation.');
 }finally{await browser?.close();await new Promise(r=>server.close(r))}
