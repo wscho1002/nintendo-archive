@@ -43,6 +43,20 @@ try{
  await page.locator('#nav [data-id="achievements"]').click();
  await page.locator('#global-ach-search').fill('테스트 업적');
  await page.locator('.global-ach-card').filter({hasText:'테스트 업적'}).waitFor();
+ await page.locator('#content [data-action="jump-ach"]').first().click();
+ await page.locator('#content [data-action="tab"][data-id="images"]').first().click();
+ await page.getByRole('heading',{name:'도전과제 이미지 관리'}).waitFor();
+ await page.route('https://example.test/**',route=>route.abort());
+ const input=page.locator('[data-manager-url]').first();
+ await input.fill('https://example.test/achievement.png');
+ await page.getByRole('button',{name:'변경 미리보기'}).click();
+ await page.getByRole('heading',{name:'이미지 변경 미리보기'}).waitFor();
+ assert.equal(await page.locator('#modal .manager-preview-pair').count(),1);
+ await page.locator('#close-modal').click();
+ page.once('dialog',d=>d.accept());
+ await page.getByRole('button',{name:'입력값 저장'}).click();
+ await page.locator('#manager-count').filter({hasText:'0개 수정 대기'}).waitFor();
+ assert.equal(await page.locator('[data-manager-url]').first().inputValue(),'https://example.test/achievement.png');
  await page.locator('#nav [data-id="home"]').click();
  await page.setViewportSize({width:390,height:844});
  await page.locator('#mobile-nav [data-id="settings"]').click();
@@ -50,5 +64,5 @@ try{
  await page.getByRole('heading',{name:'나의 게임 목표'}).waitFor();
  assert.equal(await page.locator('.goal-card h3').count(),1);
  assert.deepEqual(errors,[],'Browser runtime errors');
- console.log('Browser smoke passed: desktop home, chronology, goal save, achievement search, mobile navigation.');
+ console.log('Browser smoke passed: desktop home, chronology, goal save, achievement search, image preview and save, mobile navigation.');
 }finally{await browser?.close();await new Promise(r=>server.close(r))}
