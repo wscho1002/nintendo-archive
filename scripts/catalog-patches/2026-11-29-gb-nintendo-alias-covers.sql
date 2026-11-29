@@ -1,0 +1,26 @@
+-- Manually reviewed Japanese title aliases, exact matching Japan-only source files. Separate disc-side/part editions excluded.
+WITH p(k,t,u) AS (VALUES
+('gb-list-0003','役満','https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy/Named_Boxarts/Yakuman%20(Japan).png'),
+('gb-list-0006','テトリス','https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy/Named_Boxarts/Tetris%20(Japan)%20(En).png'),
+('gb-list-0293','X（エックス','https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy/Named_Boxarts/X%20(Japan).png'),
+('gb-list-0330','スーパーマリオランド2 6つの金貨','https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy/Named_Boxarts/Super%20Mario%20Land%202%20-%206-tsu%20no%20Kinka%20(Japan).png'),
+('gb-list-0338','ヨッシーのクッキー','https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy/Named_Boxarts/Yoshi%20no%20Cookie%20(Japan).png'),
+('gb-list-0398','ゼルダの伝説 夢をみる島','https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy/Named_Boxarts/Zelda%20no%20Densetsu%20-%20Yume%20o%20Miru%20Shima%20(Japan).png'),
+('gb-list-0487','テトリスフラッシュ','https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy/Named_Boxarts/Tetris%20Flash%20(Japan)%20(SGB%20Enhanced).png'),
+('gb-list-0596','カービィのブロックボール','https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy/Named_Boxarts/Kirby%20no%20Block%20Ball%20(Japan)%20(SGB%20Enhanced).png'),
+('gb-list-0610','モグラ〜ニャ','https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy/Named_Boxarts/Moguranya%20(Japan)%20(SGB%20Enhanced).png'),
+('gb-list-0625','ドンキーコングランド','https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy/Named_Boxarts/Donkey%20Kong%20Land%20(Japan)%20(SGB%20Enhanced).png'),
+('gb-list-0645','ゲームボーイギャラリー','https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy/Named_Boxarts/Game%20Boy%20Gallery%20(Japan)%20(SGB%20Enhanced).png'),
+('gb-list-0675','ゲームボーイギャラリー2','https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy/Named_Boxarts/Game%20Boy%20Gallery%202%20(Japan)%20(SGB%20Enhanced).png'),
+('gb-list-0184','ゲームボーイウォーズ','https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy/Named_Boxarts/Game%20Boy%20Wars%20(Japan).png'),
+('gb-list-0240','ヨッシーのたまご','https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy/Named_Boxarts/Yoshi%20no%20Tamago%20(Japan).png'),
+('gb-list-0288','星のカービィ','https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy/Named_Boxarts/Hoshi%20no%20Kirby%20(Japan).png'),
+('gb-list-0320','カエルの為に鐘は鳴る','https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy/Named_Boxarts/Kaeru%20no%20Tame%20ni%20Kane%20wa%20Naru%20(Japan).png'),
+('gb-list-0438','カービィのピンボール','https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy/Named_Boxarts/Kirby%20no%20Pinball%20(Japan).png'),
+('gb-list-0552','マリオのピクロス','https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy/Named_Boxarts/Mario%20no%20Picross%20(Japan)%20(SGB%20Enhanced).png'),
+('gb-list-0556','星のカービィ2','https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy/Named_Boxarts/Hoshi%20no%20Kirby%202%20(Japan)%20(SGB%20Enhanced).png'),
+('gb-list-0579','スーパードンキーコングGB','https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy/Named_Boxarts/Super%20Donkey%20Kong%20GB%20(Japan)%20(SGB%20Enhanced).png'),
+('gb-list-0620','ピクロス2','https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy/Named_Boxarts/Picross%202%20(Japan)%20(SGB%20Enhanced).png'),
+('gb-list-0621','ヨッシーのパネポン','https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy/Named_Boxarts/Yoshi%20no%20Panepon%20(Japan)%20(SGB%20Enhanced).png'),
+('gb-list-0643','カービィのきらきらきっず','https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy/Named_Boxarts/Kirby%20no%20Kirakira%20Kids%20(Japan)%20(SGB%20Enhanced).png')
+), upd AS (UPDATE games g SET cover_url=p.u,source_urls=ARRAY(SELECT DISTINCT u FROM unnest(coalesce(g.source_urls,ARRAY[]::text[])||ARRAY['https://github.com/libretro-thumbnails/Nintendo_-_Game_Boy/tree/master/Named_Boxarts']) u) FROM p WHERE g.catalog_key=p.k AND g.title_ja=p.t AND g.platform_id='gb' AND nullif(trim(g.cover_url),'') IS NULL AND NOT EXISTS(SELECT 1 FROM games x WHERE x.id<>g.id AND x.cover_url=p.u) RETURNING g.id) SELECT count(*) AS covers_updated FROM upd;
