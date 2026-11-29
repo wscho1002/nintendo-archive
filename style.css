@@ -392,3 +392,11 @@ html[data-theme="light"]{--bg:#eef2ef;--surface:#fff;--raised:#e5ece7;--border:#
 @media(min-width:801px){.tabs{z-index:4}.game-card .cover{min-height:135px}.top-actions button{min-height:40px}}
 @media(max-width:800px){.recent-home-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.manager-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.manager-card{padding:7px;gap:7px}.manager-card input{font-size:16px;padding:7px 8px}.manager-card b{font-size:13px}.recent-home-card{padding:6px}.recent-home-card b{font-size:12px}.recent-home-card small{font-size:10px}.tabs{gap:4px}.tabs button{min-height:42px;white-space:nowrap}.detail-quick button{min-height:40px}}
 @media(max-width:360px){.manager-grid{grid-template-columns:1fr}.recent-home-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+
+/* Image change comparison, 0.9.0 */
+.manager-preview-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.manager-preview-pair>div{display:grid;gap:4px;min-width:0}
+#modal .manager-preview-pair .manager-art{min-height:100px}
+#modal .item small{overflow-wrap:anywhere}
+@media(max-width:400px){.manager-preview-pair{gap:7px}#modal .manager-preview-pair .manager-art{min-height:70px}}
