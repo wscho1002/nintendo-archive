@@ -1,0 +1,2 @@
+-- Encode apostrophes in verified Libretro URLs; image identity is unchanged.
+WITH upd AS (UPDATE games g SET cover_url=replace(g.cover_url,chr(39),'%27') WHERE g.cover_url LIKE 'https://thumbnails.libretro.com/%' AND position(chr(39) in g.cover_url)>0 AND NOT EXISTS(SELECT 1 FROM games x WHERE x.id<>g.id AND x.cover_url=replace(g.cover_url,chr(39),'%27')) RETURNING g.id) SELECT count(*) AS encoded_urls FROM upd;
