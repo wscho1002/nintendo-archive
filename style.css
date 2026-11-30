@@ -433,3 +433,6 @@ button:focus-visible,a:focus-visible,summary:focus-visible{outline:2px solid var
 @media(prefers-reduced-motion:reduce){.skip-link{transition:none}}
 
 .cover-state{font-size:10px;color:var(--muted);letter-spacing:0;margin-top:6px}.cover[data-cover-state="failed"] .cover-state{color:var(--danger,#d88b83)}.cover[data-cover-state="loaded"] .cover-state{visibility:hidden}.cover img{z-index:1}
+
+/* A remote image must never mask the title until the browser has decoded it. */
+.cover[data-cover-state="pending"] img,.cover[data-cover-state="missing"] img,.cover[data-cover-state="failed"] img{opacity:0;pointer-events:none}.cover[data-cover-state="loaded"] img{opacity:1}
