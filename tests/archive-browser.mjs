@@ -13,7 +13,7 @@ const mock=String.raw`
 const uid='10000000-0000-4000-8000-000000000001', gid='20000000-0000-4000-8000-000000000001', cid='30000000-0000-4000-8000-000000000001';
 const fixture={platforms:[{id:'n64',name:'Nintendo 64',sort_order:1,launch_year:1996}],games:[{id:cid,platform_id:'n64',title_ko:'테스트 젤다',title_ja:'ゼルダ',release_jp:'1998-11-21',nintendo_published:true,cover_url:'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+X39sAAAAASUVORK5CYII='}],user_games:[{id:gid,user_id:uid,catalog_id:cid,status:'클리어',first_played_on:'2026-11-01',cleared_on:'2026-11-02',next_task:'',manual_minutes:0,tags:[]}],achievements:[{id:'40000000-0000-4000-8000-000000000001',user_id:uid,user_game_id:gid,title:'테스트 업적',category:'던전',difficulty:'보통',completed:false,is_hidden:false,sort_order:0,image_url:null,image_path:null}],play_sessions:[{id:'50000000-0000-4000-8000-000000000001',user_id:uid,user_game_id:gid,played_on:'2026-11-02',duration_minutes:60}],journal_entries:[],reviews:[],collection_items:[],series:[],game_series:[],game_relations:[],game_editions:[],user_preferences:[]};
 const ok=(data,count=null)=>({data,error:null,count});let stamp=0;
-function query(t){let filters=[],op='read',values=null,wantCount=false;const matches=x=>filters.every(([k,v])=>x[k]===v);function result(){const rows=fixture[t]||(fixture[t]=[]);if(op==='insert'){const xs=(Array.isArray(values)?values:[values]).map(x=>({...x,updated_at:'2026-11-29T00:00:'+String(++stamp).padStart(2,'0')+'Z'}));rows.push(...xs);return ok(xs)}if(op==='update'){const xs=rows.filter(matches);for(const x of xs)Object.assign(x,values,{updated_at:'2026-11-29T00:00:'+String(++stamp).padStart(2,'0')+'Z'});return ok(xs)}const xs=rows.filter(matches);return ok(xs,wantCount?xs.length:null)}
+function query(t){let filters=[],op='read',values=null,wantCount=false;const matches=x=>filters.every(([k,v])=>x[k]===v);function result(){const rows=fixture[t]||(fixture[t]=[]);if(op==='insert'){const xs=(Array.isArray(values)?values:[values]).map(x=>({...x,...(['collection_items','user_games'].includes(t)&&!x.id?{id:'60000000-0000-4000-8000-'+String(stamp+1).padStart(12,'0')}:{ }),updated_at:'2026-11-29T00:00:'+String(++stamp).padStart(2,'0')+'Z'}));rows.push(...xs);return ok(xs)}if(op==='update'){const xs=rows.filter(matches);for(const x of xs)Object.assign(x,values,{updated_at:'2026-11-29T00:00:'+String(++stamp).padStart(2,'0')+'Z'});return ok(xs)}const xs=rows.filter(matches);return ok(xs,wantCount?xs.length:null)}
 const q={select:(cols,opts)=>{wantCount=Boolean(opts?.count);return q},order:()=>q,eq:(k,v)=>{filters.push([k,v]);return q},is:(k,v)=>{filters.push([k,v]);return q},insert:v=>{op='insert';values=v;return q},update:v=>{op='update';values=v;return q},range:async(a,b)=>{const r=result();return ok(structuredClone(r.data.slice(a,b+1)),r.count)},single:async()=>ok(structuredClone(result().data[0])),then:(resolve,reject)=>Promise.resolve(structuredClone(result())).then(resolve,reject)};return q}
 window.supabase={createClient:()=>({from:query,auth:{getSession:async()=>ok({session:{user:{id:uid,email:'fixture@example.test'}}}),onAuthStateChange:()=>({data:{subscription:{unsubscribe(){}}}}),signOut:async()=>ok(null)},storage:{from:()=>({createSignedUrl:async()=>ok({signedUrl:''})})}})};
 `;
@@ -69,11 +69,44 @@ try{
  await page.getByRole('heading',{name:'기록 상태 점검'}).waitFor();
  assert.equal(await page.getByRole('button',{name:'진단 요약 내보내기'}).count(),1);
  assert.equal(await page.locator('#mobile-sync').isVisible(),false);
+ await page.locator('#mobile-nav [data-id="collection"]').click();
+ await page.getByRole('button',{name:'＋ 소장품 추가'}).click();
+ await page.locator('#collection-picker-search').fill('테스트 젤다');
+ await page.locator('[data-action="collection-add-catalog"]').first().click();
+ await page.locator('#modal select[name="region"]').selectOption('한국판');
+ await page.locator('#modal select[name="package"]').selectOption('풀박스');
+ await page.locator('#modal input[name="part-설명서"]').check();
+ await page.locator('#modal input[name="price"]').fill('25000');
+ await page.locator('#modal button[type="submit"]').click();
+ await page.locator('.shelf-card').filter({hasText:'테스트 젤다'}).waitFor();
+ assert.match(await page.locator('.shelf-card').innerText(),/한국판/);
+ assert.match(await page.locator('.shelf-card').innerText(),/설명서/);
+ await page.locator('[data-collection-completeness]').selectOption('complete');
+ assert.equal(await page.locator('.shelf-card').count(),1);
+ const csvPromise=page.waitForEvent('download');
+ await page.getByRole('button',{name:'CSV 내보내기'}).click();
+ const csvDownload=await csvPromise;
+ assert.match(await readFile(await csvDownload.path(),'utf8'),/25000/);
+ assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth+2),'Mobile collection overflow');
+ await page.locator('#mobile-nav [data-id="settings"]').click();
+ const jsonPromise=page.waitForEvent('download');
+ await page.getByRole('button',{name:'개인 기록 JSON 내보내기'}).click();
+ const jsonDownload=await jsonPromise;
+ const backup=JSON.parse(await readFile(await jsonDownload.path(),'utf8'));
+ assert.equal(backup.manifest.counts.collection_items,1);
+ await page.getByRole('button',{name:'백업 파일 사전 검증'}).click();
+ await page.locator('#modal input[name="backup"]').setInputFiles({name:'backup.json',mimeType:'application/json',buffer:Buffer.from(JSON.stringify(backup))});
+ const dialogPromise=page.waitForEvent('dialog');
+ const submit=page.locator('#modal button[type="submit"]').click();
+ const dialog=await dialogPromise;
+ assert.match(dialog.message(),/기록을 변경하지 않았습니다/);
+ await dialog.accept();await submit;
+ await page.locator('#modal').waitFor({state:'hidden'});
  await page.setViewportSize({width:1280,height:900});
  for(const name of ['catalog','library','collection','journal','history','museum','explore','queue','series','stats']){
    await page.locator('#nav [data-id="'+name+'"]').click();
    assert.ok((await page.locator('#content').innerText()).trim().length>0,'Empty route '+name);
  }
  assert.deepEqual(errors,[],'Browser runtime errors');
- console.log('Browser smoke passed: desktop home, chronology, goal save, achievement search, image preview and save, mobile navigation.');
+ console.log('Browser smoke passed: desktop home, chronology, goal save, achievement search, image preview and save, mobile navigation, collection creation, CSV and read-only backup check.');
 }finally{await browser?.close();await new Promise(r=>server.close(r))}
