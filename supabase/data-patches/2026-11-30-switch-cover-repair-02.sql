@@ -1,0 +1,14 @@
+-- Replacement addresses observed in source image search or official product HTML. Remote browser availability still requires testing. Preserve original source history.
+WITH p(catalog_key,url,source,alternative) AS (VALUES
+('switch-jp-core-0002','https://www.nintendo.com/jp/switch/aacca/products/img/soft/img__package.png','https://www.nintendo.com/jp/switch/aacca/products/soft.html','https://item-shopping.c.yimg.jp/i/f/media-world_10460003000'),
+('switch-jp-core-0005','https://geo-online.co.jp/geomart/ownd/2023/game/fighting_game/pc/img/product_003.jpg','https://geo-online.co.jp/store_info/article/2023/game/fighting_game.html','https://cdn.suruga-ya.jp/database/pics_webp/game/109000020.jpg.webp'),
+('switch-jp-core-0015','https://www.shopitree.com/cdn/shop/files/kirby-star-allies-JPN_1500x1500.jpg?v=1733812735','https://www.shopitree.com/products/nintendo-switch-kirby-star-allies',NULL),
+('switch-jp-core-0034','https://item-shopping.c.yimg.jp/i/n/1932_73395','https://store.shopping.yahoo.co.jp/1932/73395.html',NULL),
+('switch-jp-core-0036','https://down-tw.img.susercontent.com/file/e9dbc91b6dd90c2f6556488819d8284e','https://shopee.tw/i.4848297.4718126709',NULL),
+('switch-jp-core-0037','https://game-stock.nl/2873-large_default/astral-chain-jpn.jpg','https://game-stock.nl/nl/nintendo-switch-games/466-astral-chain-jpn-4902370551563.html',NULL),
+('switch-jp-core-0039','https://shop.r10s.jp/hoshigulf/cabinet/09893703/imgrc0104697229.jpg','https://item.rakuten.co.jp/hoshigulf/4902370543940/',NULL),
+('switch-jp-core-0041','https://i.ebayimg.com/images/g/pcIAAOSw6lFm28Jj/s-l400.jpg','https://www.ebay.com/itm/256630332038',NULL),
+('switch-jp-core-0060','https://item-shopping.c.yimg.jp/i/n/densidonya_4902370546941','https://store.shopping.yahoo.co.jp/densidonya/4902370546941.html',NULL),
+('switch-jp-core-0097','https://item-shopping.c.yimg.jp/i/n/yamada-denki_2818740017','https://store.shopping.yahoo.co.jp/yamada-denki/2818740017.html',NULL),
+('switch-jp-core-0102','https://img.hmv.co.jp/image/jacket/800/0000140/7/9/209.jpg','https://www.hmv.co.jp/artist_Game-Soft-Nintendo-Switch_000000000697023/item_スーパーマリオRPG_14079209',NULL)
+), changed AS (UPDATE games g SET cover_url=p.url,source_urls=ARRAY(SELECT DISTINCT x FROM unnest(coalesce(g.source_urls,'{}')||ARRAY[p.source,p.alternative,g.cover_url]) AS x WHERE x IS NOT NULL) FROM p WHERE g.catalog_key=p.catalog_key AND g.platform_id='switch' AND g.cover_url LIKE 'https://static.wikia.nocookie.net/%' RETURNING g.id,g.catalog_key,g.cover_url), matched AS (UPDATE libretro_cover_matches m SET status='matched',matched_url=c.cover_url,reason='Replacement Japanese package source observed; browser load not independently tested',updated_at=now() FROM changed c WHERE m.game_id=c.id RETURNING m.game_id) SELECT count(*) replaced,json_agg(catalog_key) keys,(SELECT count(*) FROM matched) match_records FROM changed;
