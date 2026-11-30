@@ -15,7 +15,8 @@ const fixture={platforms:[{id:'n64',name:'Nintendo 64',sort_order:1,launch_year:
 const ok=(data,count=null)=>({data,error:null,count});let stamp=0;
 function query(t){let filters=[],op='read',values=null,wantCount=false;const matches=x=>filters.every(([k,v])=>x[k]===v);function result(){const rows=fixture[t]||(fixture[t]=[]);if(op==='insert'){const xs=(Array.isArray(values)?values:[values]).map(x=>({...x,...(['collection_items','user_games'].includes(t)&&!x.id?{id:'60000000-0000-4000-8000-'+String(stamp+1).padStart(12,'0')}:{ }),updated_at:'2026-11-29T00:00:'+String(++stamp).padStart(2,'0')+'Z'}));rows.push(...xs);return ok(xs)}if(op==='update'){const xs=rows.filter(matches);for(const x of xs)Object.assign(x,values,{updated_at:'2026-11-29T00:00:'+String(++stamp).padStart(2,'0')+'Z'});return ok(xs)}const xs=rows.filter(matches);return ok(xs,wantCount?xs.length:null)}
 const q={select:(cols,opts)=>{wantCount=Boolean(opts?.count);return q},order:()=>q,eq:(k,v)=>{filters.push([k,v]);return q},is:(k,v)=>{filters.push([k,v]);return q},insert:v=>{op='insert';values=v;return q},update:v=>{op='update';values=v;return q},range:async(a,b)=>{const r=result();return ok(structuredClone(r.data.slice(a,b+1)),r.count)},single:async()=>ok(structuredClone(result().data[0])),then:(resolve,reject)=>Promise.resolve(structuredClone(result())).then(resolve,reject)};return q}
-window.supabase={createClient:()=>({from:query,auth:{getSession:async()=>ok({session:{user:{id:uid,email:'fixture@example.test'}}}),onAuthStateChange:()=>({data:{subscription:{unsubscribe(){}}}}),signOut:async()=>ok(null)},storage:{from:()=>({createSignedUrl:async()=>ok({signedUrl:''})})}})};
+window.__photoUploads=[];
+window.supabase={createClient:()=>({from:query,auth:{getSession:async()=>ok({session:{user:{id:uid,email:'fixture@example.test'}}}),onAuthStateChange:()=>({data:{subscription:{unsubscribe(){}}}}),signOut:async()=>ok(null)},storage:{from:()=>({createSignedUrl:async()=>ok({signedUrl:''}),upload:async(path,file,opts)=>{const bitmap=await createImageBitmap(file);window.__photoUploads.push({path,width:bitmap.width,height:bitmap.height,type:file.type,size:file.size,upsert:opts.upsert});bitmap.close();return ok({path})}})}})};
 `;
 let browser;
 try{
@@ -80,12 +81,38 @@ try{
  assert.equal(await page.locator('#modal input[name="part-특전"]').count(),0);
  await page.locator('#modal input[name="components"]').fill('특전');
  await page.locator('#modal input[name="price"]').fill('25000');
+ // Native file capture is simulated; physical device permission / camera UI is not exercised.
+ assert.equal(await page.locator('[data-ps-camera]').getAttribute('capture'),'environment');
+ assert.equal(await page.locator('[data-ps-camera]').getAttribute('accept'),'image/*');
+ const sample=await page.evaluate(()=>{const c=document.createElement('canvas');c.width=800;c.height=600;const ctx=c.getContext('2d');ctx.fillStyle='#d34';ctx.fillRect(0,0,400,600);ctx.fillStyle='#247';ctx.fillRect(400,0,400,600);return c.toDataURL('image/png').split(',')[1]});
+ const fixturePhoto=(name)=>({name,mimeType:'image/png',buffer:Buffer.from(sample,'base64')});
+ await page.locator('[data-ps-camera]').setInputFiles(fixturePhoto('camera.png'));
+ await page.locator('[data-ps-editor] canvas').waitFor();
+ await page.locator('[data-ps-action="rotate-right"]').click();
+ await page.locator('[data-ps-ratio]').selectOption('1');
+ await page.locator('[data-ps-zoom]').evaluate(el=>{el.value='2';el.dispatchEvent(new Event('input',{bubbles:true}))});
+ assert.match(await page.locator('[data-ps-dimensions]').innerText(),/300 × 300/);
+ await page.locator('[data-ps-action="apply"]').click();
+ await page.locator('[data-ps-editor]').waitFor({state:'hidden'});
+ await page.locator('[data-ps-album]').setInputFiles([fixturePhoto('back.png'),fixturePhoto('extra.png')]);
+ await page.locator('[data-ps-editor] canvas').waitFor();
+ await page.getByRole('button',{name:'그대로 두기',exact:true}).click();
+ assert.equal(await page.locator('.studio-tile').count(),3);
+ await page.locator('[data-ps-action="remove"][data-ps-index="2"]').click();
+ await page.locator('[data-ps-action="first"][data-ps-index="1"]').click();
+ assert.match(await page.locator('.studio-tile').first().innerText(),/대표 사진/);
+ assert.equal(await page.evaluate(()=>window.__photoUploads.length),0);
+
  await page.locator('#modal button[type="submit"]').click();
  await page.locator('.shelf-card').filter({hasText:'테스트 젤다'}).waitFor();
  assert.match(await page.locator('.shelf-card').innerText(),/한국판/);
  assert.match(await page.locator('.shelf-card').innerText(),/설명서/);
  assert.match(await page.locator('.shelf-card').innerText(),/찌라시/);
  assert.match(await page.locator('.shelf-card').innerText(),/특전/);
+ assert.match(await page.locator('.shelf-card').innerText(),/실물 사진 2장/);
+ const uploads=await page.evaluate(()=>window.__photoUploads);
+ assert.deepEqual(uploads.map(x=>[x.width,x.height,x.type,x.upsert]),[[800,600,'image/png',false],[300,300,'image/jpeg',false]]);
+
  await page.locator('[data-collection-completeness]').selectOption('complete');
  assert.equal(await page.locator('.shelf-card').count(),1);
  const csvPromise=page.waitForEvent('download');
@@ -99,6 +126,9 @@ try{
  const jsonDownload=await jsonPromise;
  const backup=JSON.parse(await readFile(await jsonDownload.path(),'utf8'));
  assert.equal(backup.manifest.counts.collection_items,1);
+ assert.equal(backup.collection_items[0].photo_paths.length,2);
+ assert.equal(backup.manifest.privatePhotoCount,2);
+ assert.deepEqual(backup.collection_items[0].photo_paths,uploads.map(x=>x.path));
  await page.getByRole('button',{name:'백업 파일 사전 검증'}).click();
  await page.locator('#modal input[name="backup"]').setInputFiles({name:'backup.json',mimeType:'application/json',buffer:Buffer.from(JSON.stringify(backup))});
  const dialogPromise=page.waitForEvent('dialog');
