@@ -532,3 +532,55 @@ html[data-theme=light]{--surface-shadow:0 8px 24px #17352b0b}
 .studio-edit-controls select{width:100%;min-width:0}
 .studio-edit-controls input[type=range]{width:100%;height:44px;min-height:44px;padding:0;accent-color:var(--accent);background:transparent;border:0}
 @media(max-width:800px){.photo-studio{padding:10px}.studio-pickers button{min-height:48px;font-size:14px}.studio-list{grid-template-columns:repeat(2,minmax(0,1fr))}.studio-tile-actions button{min-height:40px}.studio-edit-controls{grid-template-columns:1fr;gap:6px}[data-ps-editor]{padding:9px}.studio-canvas-wrap,.studio-canvas-wrap canvas{max-height:40dvh}}
+
+/* Collection album: ownership is separate from play status. */
+.game-card{position:relative;isolation:isolate}
+.game-card.collected{border:2px solid var(--accent);box-shadow:0 0 0 1px color-mix(in srgb,var(--accent) 32%,transparent),var(--surface-shadow)}
+.collect-stamp{position:absolute;z-index:2;top:9px;left:9px;max-width:calc(100% - 18px);padding:5px 8px;border-radius:7px;background:var(--raised);border:1px solid var(--border);color:var(--text);font-size:11px;line-height:1.3;font-weight:800;box-shadow:0 2px 7px #0003;overflow-wrap:anywhere}
+.collect-stamp[data-collect-state=physical]{background:var(--accent);color:var(--ink);border-color:var(--accent)}
+.collect-stamp[data-collect-state=other-region]{background:var(--surface);border-color:var(--gold);color:var(--gold)}
+.collect-stamp[data-collect-state=digital]{background:var(--surface);color:var(--muted)}
+.collect-stamp[data-collect-state=wish]{background:var(--surface);color:var(--gold)}
+.collect-card-meta{display:flex;gap:4px;flex-wrap:wrap}
+.collect-region{display:inline-block;font-size:11px;line-height:1.35;font-weight:700;border:1px solid var(--border);border-radius:5px;padding:3px 6px;background:var(--bg);color:var(--text)}
+.collect-focus .game-card:not(.collected) .cover img{filter:saturate(.18);opacity:.58}
+.collect-focus .game-card:not(.collected):hover .cover img,.collect-focus .game-card:not(.collected):focus-visible .cover img{filter:none;opacity:1}
+.collect-focus .game-card.collected .cover img{opacity:1;filter:none}
+.catalog-collect-panel{border-top:3px solid var(--accent);background:linear-gradient(120deg,color-mix(in srgb,var(--accent) 7%,var(--surface)),var(--surface))}
+.collect-count{white-space:nowrap;font-variant-numeric:tabular-nums}
+.collect-count b{font-size:clamp(24px,4vw,40px);color:var(--accent);letter-spacing:-.05em}
+.collect-count span{font-size:14px;color:var(--muted)}
+.collect-progress-track{height:8px;background:var(--raised);border:1px solid var(--border);border-radius:99px;overflow:hidden;width:100%}
+.collect-progress-track i{display:block;background:var(--accent);height:100%;border-radius:99px}
+.collection-toggles button{font-size:13px}
+.collect-platform-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:8px}
+.collect-platform-card{display:grid;gap:7px;text-align:left;align-content:start}
+.collect-recent{display:grid;grid-template-columns:repeat(auto-fit,minmax(105px,1fr));gap:8px}
+.collect-recent-card{display:grid;gap:6px;text-align:left;align-content:start;min-width:0}
+.collect-recent-card img{width:100%;aspect-ratio:4/3;object-fit:contain;background:var(--bg);border-radius:6px}
+.collect-recent-card b{font-size:13px;overflow-wrap:anywhere}
+.collect-detail-hero{display:grid;gap:16px;border-top:3px solid var(--border)}
+.collect-detail-hero.has-collection{border-top-color:var(--accent);background:linear-gradient(130deg,color-mix(in srgb,var(--accent) 10%,var(--surface)),var(--surface))}
+.collect-detail-button{border-color:var(--accent);color:var(--accent)}
+.collect-object-list{display:grid;gap:14px}
+.collect-object{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:20px;min-width:0;align-items:start}
+.collect-object-art,.collect-object-info{min-width:0;display:grid;gap:10px;overflow-wrap:anywhere}
+.collect-object-frame{position:relative;display:grid;place-items:center;min-height:150px;aspect-ratio:4/3;background:var(--bg);border:1px solid var(--border);border-radius:12px;overflow:hidden;padding:8px}
+.collect-object-frame img{width:100%;height:100%;max-height:360px;object-fit:contain;cursor:zoom-in}
+.collect-art-label{position:absolute;bottom:8px;left:8px;background:var(--surface);border:1px solid var(--border);padding:4px 7px;border-radius:6px;font-size:11px;pointer-events:none}
+.collect-object-thumbs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+.collect-object-thumbs img{width:100%;aspect-ratio:1;object-fit:contain;background:var(--bg);border:1px solid var(--border);border-radius:7px;cursor:zoom-in}
+.collect-object-info h3{font-size:21px;line-height:1.25}
+.collect-components{display:grid;gap:7px;padding:10px;background:var(--bg);border:1px solid var(--border);border-radius:10px}
+.collect-component-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.collect-component{border:1px dashed var(--border);border-radius:6px;padding:7px 5px;color:var(--muted);font-size:12px;text-align:center}
+.collect-component.present{color:var(--accent);border-style:solid;border-color:var(--accent);font-weight:750}
+.collect-object-facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.collect-object-facts>div{display:grid;gap:3px;min-width:0}
+.collect-edition-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(185px,1fr));gap:8px}
+.collect-edition{display:grid;align-content:start;gap:8px;border:1px solid var(--border);padding:10px;border-radius:10px;background:var(--bg);min-width:0;overflow-wrap:anywhere}
+.collect-edition.is-owned{border-color:var(--accent)}
+.collect-edition-state{font-size:12px;color:var(--muted)}
+.collect-edition.is-owned .collect-edition-state{color:var(--accent);font-weight:700}
+@media(max-width:800px){.collect-stamp{font-size:10px;top:6px;left:6px;padding:4px 5px;max-width:calc(100% - 12px)}.collection-toggles button{min-height:44px}.collect-object{grid-template-columns:1fr;gap:14px}.collect-object-info h3{font-size:19px}.collect-object-frame{max-height:310px}.collect-object-thumbs img{max-height:100px}.collect-edition-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.collect-edition{padding:8px}.collect-edition button{min-height:44px}.collect-recent{grid-template-columns:repeat(3,minmax(0,1fr))}.collect-recent-card{padding:6px}.collect-count span{font-size:12px}}
+@media(max-width:360px){.collect-edition-grid{grid-template-columns:1fr}.collect-component-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
