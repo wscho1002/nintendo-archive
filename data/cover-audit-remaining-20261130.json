@@ -1,0 +1,4523 @@
+[
+  {
+    "key": "ds-list-0230",
+    "platform": "ds",
+    "title": "ニンテンドーDSブラウザー",
+    "english": null,
+    "release": "2006-07-24",
+    "format": "카트리지",
+    "publisher": "Nintendo",
+    "candidates": [
+      {
+        "url": "https://art.gametdb.com/ds/cover/JA/UBRJ.png",
+        "source": "https://www.gametdb.com/DS/UBRJ",
+        "kind": "package",
+        "match": "Japanese product code; requires source title confirmation",
+        "requiresTitle": true
+      },
+      {
+        "url": "https://art.gametdb.com/ds/cover/JA/UBRJ.jpg",
+        "source": "https://www.gametdb.com/DS/UBRJ",
+        "kind": "package",
+        "match": "Japanese product code; requires source title confirmation",
+        "requiresTitle": true
+      }
+    ],
+    "official": []
+  },
+  {
+    "key": "ds-list-0521",
+    "platform": "ds",
+    "title": "タッチ・デ・ウノー!DS",
+    "english": null,
+    "release": "2007-06-21",
+    "format": "카트리지",
+    "publisher": "Sega",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "ds-list-0696",
+    "platform": "ds",
+    "title": "財団法人日本漢字能力検定協会公式ソフト 250万人の漢検 新とことん漢字脳",
+    "english": null,
+    "release": "2007-11-01",
+    "format": "카트리지",
+    "publisher": "IEインスティテュート",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "ds-list-0735",
+    "platform": "ds",
+    "title": "SIMPLE DSシリーズ Vol.28 THE イラストパズル&数字パズル2",
+    "english": null,
+    "release": "2007-11-29",
+    "format": "카트리지",
+    "publisher": "ディースリー・パブリッシャー",
+    "candidates": [
+      {
+        "url": "https://art.gametdb.com/ds/cover/JA/YZIJ.png",
+        "source": "https://www.gametdb.com/DS/YZIJ",
+        "kind": "package",
+        "match": "Japanese product code; requires source title confirmation",
+        "requiresTitle": true
+      },
+      {
+        "url": "https://art.gametdb.com/ds/cover/JA/YZIJ.jpg",
+        "source": "https://www.gametdb.com/DS/YZIJ",
+        "kind": "package",
+        "match": "Japanese product code; requires source title confirmation",
+        "requiresTitle": true
+      }
+    ],
+    "official": []
+  },
+  {
+    "key": "ds-list-0808",
+    "platform": "ds",
+    "title": "得点力学習DS 中1英語",
+    "english": null,
+    "release": "2008-01-31",
+    "format": "카트리지",
+    "publisher": "ベネッセコーポレーション",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "ds-list-0809",
+    "platform": "ds",
+    "title": "得点力学習DS 中1数学",
+    "english": null,
+    "release": "2008-01-31",
+    "format": "카트리지",
+    "publisher": "ベネッセコーポレーション",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "ds-list-0811",
+    "platform": "ds",
+    "title": "得点力学習DS 中2英語",
+    "english": null,
+    "release": "2008-01-31",
+    "format": "카트리지",
+    "publisher": "ベネッセコーポレーション",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "ds-list-0819",
+    "platform": "ds",
+    "title": "得点力学習DS 中学地理",
+    "english": null,
+    "release": "2008-01-31",
+    "format": "카트리지",
+    "publisher": "ベネッセコーポレーション",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "ds-list-0820",
+    "platform": "ds",
+    "title": "得点力学習DS 中学歴史",
+    "english": null,
+    "release": "2008-01-31",
+    "format": "카트리지",
+    "publisher": "ベネッセコーポレーション",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "ds-list-0827",
+    "platform": "ds",
+    "title": "パッと解ける インド数学ドリル 自慢したくなる暗算法",
+    "english": null,
+    "release": "2008-02-07",
+    "format": "카트리지",
+    "publisher": "メガハウス",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "ds-list-0831",
+    "platform": "ds",
+    "title": "全脳シリーズVol.02 インド式計算全脳ドリル",
+    "english": null,
+    "release": "2008-02-14",
+    "format": "카트리지",
+    "publisher": "アスク",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "ds-list-0865",
+    "platform": "ds",
+    "title": "SIMPLE DSシリーズ Vol.33 THE クロスワード&漢字パズル",
+    "english": null,
+    "release": "2008-03-13",
+    "format": "카트리지",
+    "publisher": "ディースリー・パブリッシャー",
+    "candidates": [
+      {
+        "url": "https://art.gametdb.com/ds/cover/JA/YZCJ.png",
+        "source": "https://www.gametdb.com/DS/YZCJ",
+        "kind": "package",
+        "match": "Japanese product code; requires source title confirmation",
+        "requiresTitle": true
+      },
+      {
+        "url": "https://art.gametdb.com/ds/cover/JA/YZCJ.jpg",
+        "source": "https://www.gametdb.com/DS/YZCJ",
+        "kind": "package",
+        "match": "Japanese product code; requires source title confirmation",
+        "requiresTitle": true
+      }
+    ],
+    "official": []
+  },
+  {
+    "key": "ds-list-0937",
+    "platform": "ds",
+    "title": "日本数学検定協会公認 数検DS 大人が解けない!?子供の算数",
+    "english": null,
+    "release": "2008-04-24",
+    "format": "카트리지",
+    "publisher": "ロケットカンパニー",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "ds-list-1040",
+    "platform": "ds",
+    "title": "スティールプリンセス -盗賊皇女-",
+    "english": null,
+    "release": "2008-07-31",
+    "format": "카트리지",
+    "publisher": "マーベラスエンターテイメント",
+    "candidates": [
+      {
+        "url": "https://art.gametdb.com/ds/cover/JA/YP9J.png",
+        "source": "https://www.gametdb.com/DS/YP9J",
+        "kind": "package",
+        "match": "Japanese product code; requires source title confirmation",
+        "requiresTitle": true
+      },
+      {
+        "url": "https://art.gametdb.com/ds/cover/JA/YP9J.jpg",
+        "source": "https://www.gametdb.com/DS/YP9J",
+        "kind": "package",
+        "match": "Japanese product code; requires source title confirmation",
+        "requiresTitle": true
+      }
+    ],
+    "official": []
+  },
+  {
+    "key": "ds-list-1079",
+    "platform": "ds",
+    "title": "得点力学習DS 高校受験5教科パック",
+    "english": null,
+    "release": "2008-08-25",
+    "format": "카트리지",
+    "publisher": "ベネッセコーポレーション",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "ds-list-1082",
+    "platform": "ds",
+    "title": "新世紀エヴァンゲリオン 綾波育成計画DS with アスカ補完計画",
+    "english": null,
+    "release": "2008-08-28",
+    "format": "카트리지",
+    "publisher": "ブロッコリー",
+    "candidates": [
+      {
+        "url": "https://art.gametdb.com/ds/cover/JA/COIJ.png",
+        "source": "https://www.gametdb.com/DS/COIJ",
+        "kind": "package",
+        "match": "Japanese product code; requires source title confirmation",
+        "requiresTitle": true
+      },
+      {
+        "url": "https://art.gametdb.com/ds/cover/JA/COIJ.jpg",
+        "source": "https://www.gametdb.com/DS/COIJ",
+        "kind": "package",
+        "match": "Japanese product code; requires source title confirmation",
+        "requiresTitle": true
+      }
+    ],
+    "official": []
+  },
+  {
+    "key": "ds-list-1085",
+    "platform": "ds",
+    "title": "To LOVEる -とらぶる- ワクワク! 林間学校編",
+    "english": null,
+    "release": "2008-08-28",
+    "format": "카트리지",
+    "publisher": "マーベラスエンターテイメント",
+    "candidates": [
+      {
+        "url": "https://art.gametdb.com/ds/cover/JA/YRXJ.png",
+        "source": "https://www.gametdb.com/DS/YRXJ",
+        "kind": "package",
+        "match": "Japanese product code; requires source title confirmation",
+        "requiresTitle": true
+      },
+      {
+        "url": "https://art.gametdb.com/ds/cover/JA/YRXJ.jpg",
+        "source": "https://www.gametdb.com/DS/YRXJ",
+        "kind": "package",
+        "match": "Japanese product code; requires source title confirmation",
+        "requiresTitle": true
+      }
+    ],
+    "official": []
+  },
+  {
+    "key": "ds-list-1086",
+    "platform": "ds",
+    "title": "のりもの王国DS 〜YOU!運転しちゃいなよ!〜",
+    "english": null,
+    "release": "2008-08-28",
+    "format": "카트리지",
+    "publisher": "ディースリー・パブリッシャー",
+    "candidates": [
+      {
+        "url": "https://art.gametdb.com/ds/cover/JA/CNUJ.png",
+        "source": "https://www.gametdb.com/DS/CNUJ",
+        "kind": "package",
+        "match": "Japanese product code; requires source title confirmation",
+        "requiresTitle": true
+      },
+      {
+        "url": "https://art.gametdb.com/ds/cover/JA/CNUJ.jpg",
+        "source": "https://www.gametdb.com/DS/CNUJ",
+        "kind": "package",
+        "match": "Japanese product code; requires source title confirmation",
+        "requiresTitle": true
+      }
+    ],
+    "official": []
+  },
+  {
+    "key": "ds-list-1138",
+    "platform": "ds",
+    "title": "Yes!プリキュア5GoGo! 全員しゅーGO! ドリームフェスティバル",
+    "english": null,
+    "release": "2008-10-30",
+    "format": "카트리지",
+    "publisher": "Bandai Namco Games",
+    "candidates": [
+      {
+        "url": "https://art.gametdb.com/ds/cover/JA/CQGJ.png",
+        "source": "https://www.gametdb.com/DS/CQGJ",
+        "kind": "package",
+        "match": "Japanese product code; requires source title confirmation",
+        "requiresTitle": true
+      },
+      {
+        "url": "https://art.gametdb.com/ds/cover/JA/CQGJ.jpg",
+        "source": "https://www.gametdb.com/DS/CQGJ",
+        "kind": "package",
+        "match": "Japanese product code; requires source title confirmation",
+        "requiresTitle": true
+      }
+    ],
+    "official": []
+  },
+  {
+    "key": "ds-list-1215",
+    "platform": "ds",
+    "title": "パワプロクンポケット11",
+    "english": null,
+    "release": "2008-12-18",
+    "format": "카트리지",
+    "publisher": "コナミデジタルエンタテインメント",
+    "candidates": [
+      {
+        "url": "https://art.gametdb.com/ds/cover/JA/CXIJ.png",
+        "source": "https://www.gametdb.com/DS/CXIJ",
+        "kind": "package",
+        "match": "Japanese product code; requires source title confirmation",
+        "requiresTitle": true
+      },
+      {
+        "url": "https://art.gametdb.com/ds/cover/JA/CXIJ.jpg",
+        "source": "https://www.gametdb.com/DS/CXIJ",
+        "kind": "package",
+        "match": "Japanese product code; requires source title confirmation",
+        "requiresTitle": true
+      }
+    ],
+    "official": []
+  },
+  {
+    "key": "ds-list-1272",
+    "platform": "ds",
+    "title": "テイクアウト!DSシリーズ2 にっぽんの野鳥大図鑑",
+    "english": null,
+    "release": "2009-02-26",
+    "format": "카트리지",
+    "publisher": "ディースリー・パブリッシャー",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "ds-list-1284",
+    "platform": "ds",
+    "title": "SIMPLE DSシリーズ Vol.43 THE ホストしようぜ! 〜DXナイトキング〜",
+    "english": null,
+    "release": "2009-03-12",
+    "format": "카트리지",
+    "publisher": "ディースリー・パブリッシャー",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "ds-list-1285",
+    "platform": "ds",
+    "title": "ときめきメモリアル Girl's Side 1st Love Plus",
+    "english": null,
+    "release": "2009-03-12",
+    "format": "카트리지",
+    "publisher": "コナミデジタルエンタテインメント",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "ds-list-1293",
+    "platform": "ds",
+    "title": "カジュアルシリーズ2980 Petz Dogz",
+    "english": null,
+    "release": "2009-03-19",
+    "format": "카트리지",
+    "publisher": "エム・ティー・オー",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "ds-list-1313",
+    "platform": "ds",
+    "title": "テニスの王子様 ダブルスの王子様 BOYS, BE GLORIOUS!",
+    "english": null,
+    "release": "2009-03-26",
+    "format": "카트리지",
+    "publisher": "コナミデジタルエンタテインメント",
+    "candidates": [
+      {
+        "url": "https://art.gametdb.com/ds/cover/JA/C3UJ.png",
+        "source": "https://www.gametdb.com/DS/C3UJ",
+        "kind": "package",
+        "match": "Japanese product code; requires source title confirmation",
+        "requiresTitle": true
+      },
+      {
+        "url": "https://art.gametdb.com/ds/cover/JA/C3UJ.jpg",
+        "source": "https://www.gametdb.com/DS/C3UJ",
+        "kind": "package",
+        "match": "Japanese product code; requires source title confirmation",
+        "requiresTitle": true
+      }
+    ],
+    "official": []
+  },
+  {
+    "key": "ds-list-1321",
+    "platform": "ds",
+    "title": "ティンカー・ベル",
+    "english": null,
+    "release": "2009-04-02",
+    "format": "카트리지",
+    "publisher": "ディズニー・インタラクティブ・スタジオ",
+    "candidates": [
+      {
+        "url": "https://art.gametdb.com/ds/cover/JA/CDFJ.png",
+        "source": "https://www.gametdb.com/DS/CDFJ",
+        "kind": "package",
+        "match": "Japanese product code; requires source title confirmation",
+        "requiresTitle": true
+      },
+      {
+        "url": "https://art.gametdb.com/ds/cover/JA/CDFJ.jpg",
+        "source": "https://www.gametdb.com/DS/CDFJ",
+        "kind": "package",
+        "match": "Japanese product code; requires source title confirmation",
+        "requiresTitle": true
+      }
+    ],
+    "official": []
+  },
+  {
+    "key": "ds-list-1323",
+    "platform": "ds",
+    "title": "パチ&スロ必勝本DS",
+    "english": null,
+    "release": "2009-04-02",
+    "format": "카트리지",
+    "publisher": "ドラス",
+    "candidates": [
+      {
+        "url": "https://art.gametdb.com/ds/cover/JA/CPTJ.png",
+        "source": "https://www.gametdb.com/DS/CPTJ",
+        "kind": "package",
+        "match": "Japanese product code; requires source title confirmation",
+        "requiresTitle": true
+      },
+      {
+        "url": "https://art.gametdb.com/ds/cover/JA/CPTJ.jpg",
+        "source": "https://www.gametdb.com/DS/CPTJ",
+        "kind": "package",
+        "match": "Japanese product code; requires source title confirmation",
+        "requiresTitle": true
+      }
+    ],
+    "official": []
+  },
+  {
+    "key": "ds-list-1329",
+    "platform": "ds",
+    "title": "ポケット地球儀 さわって楽しむ人類5000年の歩み",
+    "english": null,
+    "release": "2009-04-09",
+    "format": "카트리지",
+    "publisher": "毎日コミュニケーションズ",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "ds-list-1353",
+    "platform": "ds",
+    "title": "プロ野球チームをつくろう!2",
+    "english": null,
+    "release": "2009-05-21",
+    "format": "카트리지",
+    "publisher": "Sega",
+    "candidates": [
+      {
+        "url": "https://art.gametdb.com/ds/cover/JA/B89J.png",
+        "source": "https://www.gametdb.com/DS/B89J",
+        "kind": "package",
+        "match": "Japanese product code; requires source title confirmation",
+        "requiresTitle": true
+      },
+      {
+        "url": "https://art.gametdb.com/ds/cover/JA/B89J.jpg",
+        "source": "https://www.gametdb.com/DS/B89J",
+        "kind": "package",
+        "match": "Japanese product code; requires source title confirmation",
+        "requiresTitle": true
+      }
+    ],
+    "official": []
+  },
+  {
+    "key": "ds-list-1367",
+    "platform": "ds",
+    "title": "孫子の兵法DS",
+    "english": null,
+    "release": "2009-06-04",
+    "format": "카트리지",
+    "publisher": "メディア・ファイブ",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "ds-list-1420",
+    "platform": "ds",
+    "title": "旺文社 でる順 歴史DS",
+    "english": null,
+    "release": "2009-08-13",
+    "format": "카트리지",
+    "publisher": "IEインスティテュート",
+    "candidates": [
+      {
+        "url": "https://art.gametdb.com/ds/cover/JA/BOHJ.png",
+        "source": "https://www.gametdb.com/DS/BOHJ",
+        "kind": "package",
+        "match": "Japanese product code; requires source title confirmation",
+        "requiresTitle": true
+      },
+      {
+        "url": "https://art.gametdb.com/ds/cover/JA/BOHJ.jpg",
+        "source": "https://www.gametdb.com/DS/BOHJ",
+        "kind": "package",
+        "match": "Japanese product code; requires source title confirmation",
+        "requiresTitle": true
+      }
+    ],
+    "official": []
+  },
+  {
+    "key": "ds-list-1452",
+    "platform": "ds",
+    "title": "少年サンデー&少年マガジン WHITE COMIC",
+    "english": null,
+    "release": "2009-10-15",
+    "format": "카트리지",
+    "publisher": "コナミデジタルエンタテインメント",
+    "candidates": [
+      {
+        "url": "https://art.gametdb.com/ds/cover/JA/BM3J.png",
+        "source": "https://www.gametdb.com/DS/BM3J",
+        "kind": "package",
+        "match": "Japanese product code; requires source title confirmation",
+        "requiresTitle": true
+      },
+      {
+        "url": "https://art.gametdb.com/ds/cover/JA/BM3J.jpg",
+        "source": "https://www.gametdb.com/DS/BM3J",
+        "kind": "package",
+        "match": "Japanese product code; requires source title confirmation",
+        "requiresTitle": true
+      }
+    ],
+    "official": []
+  },
+  {
+    "key": "ds-list-1481",
+    "platform": "ds",
+    "title": "モンスターファインダー",
+    "english": null,
+    "release": "2009-11-19",
+    "format": "카트리지",
+    "publisher": "アルファ・ユニット",
+    "candidates": [
+      {
+        "url": "https://art.gametdb.com/ds/cover/JA/DMFJ.png",
+        "source": "https://www.gametdb.com/DS/DMFJ",
+        "kind": "package",
+        "match": "Japanese product code; requires source title confirmation",
+        "requiresTitle": true
+      },
+      {
+        "url": "https://art.gametdb.com/ds/cover/JA/DMFJ.jpg",
+        "source": "https://www.gametdb.com/DS/DMFJ",
+        "kind": "package",
+        "match": "Japanese product code; requires source title confirmation",
+        "requiresTitle": true
+      }
+    ],
+    "official": []
+  },
+  {
+    "key": "ds-list-1491",
+    "platform": "ds",
+    "title": "てきぱき救急・急変トレーニングDS",
+    "english": null,
+    "release": "2009-11-27",
+    "format": "카트리지",
+    "publisher": "メディカ出版",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "ds-list-1523",
+    "platform": "ds",
+    "title": "ニード・フォー・スピード ナイトロ",
+    "english": null,
+    "release": "2009-12-17",
+    "format": "카트리지",
+    "publisher": "エレクトロニック・アーツ",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "ds-list-1540",
+    "platform": "ds",
+    "title": "DS隂山メソッド 電脳反復 地理・歴史・公民 まる×まる社会科",
+    "english": null,
+    "release": "2010-01-28",
+    "format": "카트리지",
+    "publisher": "小学館",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "ds-list-1544",
+    "platform": "ds",
+    "title": "山川出版社監修 詳説世界史B 新・総合トレーニング PLUS",
+    "english": null,
+    "release": "2010-02-04",
+    "format": "카트리지",
+    "publisher": "Bandai Namco Games",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "ds-list-1545",
+    "platform": "ds",
+    "title": "山川出版社監修 詳説日本史B 新・総合トレーニング PLUS",
+    "english": null,
+    "release": "2010-02-04",
+    "format": "카트리지",
+    "publisher": "Bandai Namco Games",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "ds-list-1549",
+    "platform": "ds",
+    "title": "テニスの王子様 もっと学園祭の王子様 - More Sweet Edition -",
+    "english": null,
+    "release": "2010-02-11",
+    "format": "카트리지",
+    "publisher": "コナミデジタルエンタテインメント",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "ds-list-1562",
+    "platform": "ds",
+    "title": "TOEIC TEST スーパーコーチ@DS",
+    "english": null,
+    "release": "2010-02-25",
+    "format": "카트리지",
+    "publisher": "桐原書店",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "ds-list-1566",
+    "platform": "ds",
+    "title": "ワイズマンズワールド",
+    "english": null,
+    "release": "2010-02-25",
+    "format": "카트리지",
+    "publisher": "Jaleco",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "ds-list-1572",
+    "platform": "ds",
+    "title": "RPGツクールDS",
+    "english": null,
+    "release": "2010-03-11",
+    "format": "카트리지",
+    "publisher": "エンターブレイン",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "ds-list-1584",
+    "platform": "ds",
+    "title": "さくさく人工呼吸ケアトレーニングDS",
+    "english": null,
+    "release": "2010-03-18",
+    "format": "카트리지",
+    "publisher": "メディカ出版",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "ds-list-1585",
+    "platform": "ds",
+    "title": "生徒会の一存-DSする生徒会-",
+    "english": null,
+    "release": "2010-03-25",
+    "format": "카트리지",
+    "publisher": "角川書店",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "ds-list-1591",
+    "platform": "ds",
+    "title": "スポア キミがつくるヒーロー",
+    "english": null,
+    "release": "2010-04-01",
+    "format": "카트리지",
+    "publisher": "エレクトロニック・アーツ",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "ds-list-1608",
+    "platform": "ds",
+    "title": "TRICK DS版 〜隠し神の棲む館〜",
+    "english": null,
+    "release": "2010-05-13",
+    "format": "카트리지",
+    "publisher": "コナミデジタルエンタテインメント",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "ds-list-1616",
+    "platform": "ds",
+    "title": "世界の果てまでイッテQ! 珍獣ハンターイモトの大冒険",
+    "english": null,
+    "release": "2010-05-27",
+    "format": "카트리지",
+    "publisher": "カムイ",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "ds-list-1626",
+    "platform": "ds",
+    "title": "たまごっちのピチピチおみせっち",
+    "english": null,
+    "release": "2010-06-17",
+    "format": "카트리지",
+    "publisher": "Bandai Namco Games",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "ds-list-1634",
+    "platform": "ds",
+    "title": "エルミナージュII DS REMIX〜双生の女神と運命の大地〜",
+    "english": null,
+    "release": "2010-07-01",
+    "format": "카트리지",
+    "publisher": "スターフィッシュ・エスディ",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "ds-list-1669",
+    "platform": "ds",
+    "title": "マネパ1000万人のFXトレーニング 〜レバレッジ規制対応版〜",
+    "english": null,
+    "release": "2010-09-16",
+    "format": "카트리지",
+    "publisher": "元気",
+    "candidates": [
+      {
+        "url": "https://art.gametdb.com/ds/cover/JA/BVLJ.png",
+        "source": "https://www.gametdb.com/DS/BVLJ",
+        "kind": "package",
+        "match": "Japanese product code; requires source title confirmation",
+        "requiresTitle": true
+      },
+      {
+        "url": "https://art.gametdb.com/ds/cover/JA/BVLJ.jpg",
+        "source": "https://www.gametdb.com/DS/BVLJ",
+        "kind": "package",
+        "match": "Japanese product code; requires source title confirmation",
+        "requiresTitle": true
+      }
+    ],
+    "official": []
+  },
+  {
+    "key": "ds-list-1682",
+    "platform": "ds",
+    "title": "東京トワイライト・バスターズ 〜禁断の生贄帝都地獄変〜",
+    "english": null,
+    "release": "2010-10-14",
+    "format": "카트리지",
+    "publisher": "スターフィッシュ・エスディ",
+    "candidates": [
+      {
+        "url": "https://art.gametdb.com/ds/cover/JA/CVAJ.png",
+        "source": "https://www.gametdb.com/DS/CVAJ",
+        "kind": "package",
+        "match": "Japanese product code; requires source title confirmation",
+        "requiresTitle": true
+      },
+      {
+        "url": "https://art.gametdb.com/ds/cover/JA/CVAJ.jpg",
+        "source": "https://www.gametdb.com/DS/CVAJ",
+        "kind": "package",
+        "match": "Japanese product code; requires source title confirmation",
+        "requiresTitle": true
+      }
+    ],
+    "official": []
+  },
+  {
+    "key": "ds-list-1684",
+    "platform": "ds",
+    "title": "ストライクウィッチーズ2 いやす・なおす・ぷにぷにする",
+    "english": null,
+    "release": "2010-10-21",
+    "format": "카트리지",
+    "publisher": "角川書店",
+    "candidates": [
+      {
+        "url": "https://art.gametdb.com/ds/cover/JA/B22J.png",
+        "source": "https://www.gametdb.com/DS/B22J",
+        "kind": "package",
+        "match": "Japanese product code; requires source title confirmation",
+        "requiresTitle": true
+      },
+      {
+        "url": "https://art.gametdb.com/ds/cover/JA/B22J.jpg",
+        "source": "https://www.gametdb.com/DS/B22J",
+        "kind": "package",
+        "match": "Japanese product code; requires source title confirmation",
+        "requiresTitle": true
+      }
+    ],
+    "official": []
+  },
+  {
+    "key": "ds-list-1689",
+    "platform": "ds",
+    "title": "わんニャンどうぶつ病院",
+    "english": null,
+    "release": "2010-10-28",
+    "format": "카트리지",
+    "publisher": "日本コロムビア",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "ds-list-1709",
+    "platform": "ds",
+    "title": "SDガンダム三国伝 BraveBattleWarriors 真三璃紗大戦",
+    "english": null,
+    "release": "2010-12-02",
+    "format": "카트리지",
+    "publisher": "Bandai Namco Games",
+    "candidates": [
+      {
+        "url": "https://art.gametdb.com/ds/cover/JA/B3GJ.png",
+        "source": "https://www.gametdb.com/DS/B3GJ",
+        "kind": "package",
+        "match": "Japanese product code; requires source title confirmation",
+        "requiresTitle": true
+      },
+      {
+        "url": "https://art.gametdb.com/ds/cover/JA/B3GJ.jpg",
+        "source": "https://www.gametdb.com/DS/B3GJ",
+        "kind": "package",
+        "match": "Japanese product code; requires source title confirmation",
+        "requiresTitle": true
+      }
+    ],
+    "official": []
+  },
+  {
+    "key": "ds-list-1745",
+    "platform": "ds",
+    "title": "飛び出せ!科学くん 〜地球大探検!謎の珍怪生物に挑め!〜",
+    "english": null,
+    "release": "2011-03-03",
+    "format": "카트리지",
+    "publisher": "Bandai Namco Games",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "ds-list-1753",
+    "platform": "ds",
+    "title": "すいすいフィジカルアセスメントトレーニングDS",
+    "english": null,
+    "release": "2011-04-01",
+    "format": "카트리지",
+    "publisher": "メディカ出版",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "ds-list-1757",
+    "platform": "ds",
+    "title": "Original story from FAIRY TAIL 激突!カルディア大聖堂",
+    "english": null,
+    "release": "2011-04-21",
+    "format": "카트리지",
+    "publisher": "Hudson",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "ds-list-1758",
+    "platform": "ds",
+    "title": "東大将棋 名人戦道場DS",
+    "english": null,
+    "release": "2011-04-21",
+    "format": "카트리지",
+    "publisher": "毎日コミュニケーションズ",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "ds-list-1776",
+    "platform": "ds",
+    "title": "ティンカー・ベルと妖精の家",
+    "english": null,
+    "release": "2011-07-14",
+    "format": "카트리지",
+    "publisher": "ディズニー・インタラクティブ・スタジオ",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "ds-list-1790",
+    "platform": "ds",
+    "title": "Qさま!!DS プレッシャースタディー×頭が良くなるドリルSP",
+    "english": null,
+    "release": "2011-10-27",
+    "format": "카트리지",
+    "publisher": "カムイ",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "ds-list-1824",
+    "platform": "ds",
+    "title": "学園ヘタリアDS",
+    "english": null,
+    "release": "2012-03-08",
+    "format": "카트리지",
+    "publisher": "アイディアファクトリー",
+    "candidates": [
+      {
+        "url": "https://art.gametdb.com/ds/cover/JA/THTJ.png",
+        "source": "https://www.gametdb.com/DS/THTJ",
+        "kind": "package",
+        "match": "Japanese product code; requires source title confirmation",
+        "requiresTitle": true
+      },
+      {
+        "url": "https://art.gametdb.com/ds/cover/JA/THTJ.jpg",
+        "source": "https://www.gametdb.com/DS/THTJ",
+        "kind": "package",
+        "match": "Japanese product code; requires source title confirmation",
+        "requiresTitle": true
+      }
+    ],
+    "official": []
+  },
+  {
+    "key": "fc-list-0010",
+    "platform": "fc",
+    "title": "テニス",
+    "english": null,
+    "release": "1984-01-14",
+    "format": "패키지",
+    "publisher": "Nintendo",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "fc-list-0011",
+    "platform": "fc",
+    "title": "ピンボール",
+    "english": null,
+    "release": "1984-02-02",
+    "format": "패키지",
+    "publisher": "Nintendo",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "fc-list-0012",
+    "platform": "fc",
+    "title": "ワイルドガンマン",
+    "english": null,
+    "release": "1984-02-18",
+    "format": "패키지",
+    "publisher": "Nintendo",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "fc-list-0013",
+    "platform": "fc",
+    "title": "ダックハント",
+    "english": null,
+    "release": "1984-04-21",
+    "format": "패키지",
+    "publisher": "Nintendo",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "fc-list-0015",
+    "platform": "fc",
+    "title": "ホーガンズアレイ",
+    "english": null,
+    "release": "1984-06-12",
+    "format": "패키지",
+    "publisher": "Nintendo",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "fc-list-0017",
+    "platform": "fc",
+    "title": "ドンキーコング3",
+    "english": null,
+    "release": "1984-07-04",
+    "format": "패키지",
+    "publisher": "Nintendo",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "fc-list-0026",
+    "platform": "fc",
+    "title": "アーバンチャンピオン",
+    "english": null,
+    "release": "1984-11-14",
+    "format": "패키지",
+    "publisher": "Nintendo",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "fc-list-0028",
+    "platform": "fc",
+    "title": "クルクルランド",
+    "english": null,
+    "release": "1984-11-22",
+    "format": "패키지",
+    "publisher": "Nintendo",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "fc-list-0029",
+    "platform": "fc",
+    "title": "エキサイトバイク",
+    "english": null,
+    "release": "1984-11-30",
+    "format": "패키지",
+    "publisher": "Nintendo",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "fc-list-0037",
+    "platform": "fc",
+    "title": "サッカー",
+    "english": null,
+    "release": "1985-04-09",
+    "format": "패키지",
+    "publisher": "Nintendo",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "fc-list-0046",
+    "platform": "fc",
+    "title": "レッキングクルー",
+    "english": null,
+    "release": "1985-06-18",
+    "format": "패키지",
+    "publisher": "Nintendo",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "fc-list-0057",
+    "platform": "fc",
+    "title": "ブロックセット",
+    "english": null,
+    "release": "1985-07-26",
+    "format": "패키지",
+    "publisher": "Nintendo",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "fc-list-0062",
+    "platform": "fc",
+    "title": "ジャイロセット",
+    "english": null,
+    "release": "1985-08-13",
+    "format": "패키지",
+    "publisher": "Nintendo",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "fc-list-0066",
+    "platform": "fc",
+    "title": "スーパーマリオブラザーズ",
+    "english": null,
+    "release": "1985-09-13",
+    "format": "패키지",
+    "publisher": "Nintendo",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "fc-list-0075",
+    "platform": "fc",
+    "title": "マッハライダー",
+    "english": null,
+    "release": "1985-11-21",
+    "format": "패키지",
+    "publisher": "Nintendo",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "fc-list-0088",
+    "platform": "fc",
+    "title": "1942",
+    "english": null,
+    "release": "1985-12-11",
+    "format": "패키지",
+    "publisher": "Capcom",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "fc-list-0273",
+    "platform": "fc",
+    "title": "マイクタイソン・パンチアウト!!",
+    "english": null,
+    "release": "1987-11-21",
+    "format": "패키지",
+    "publisher": "Nintendo",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "fc-list-0276",
+    "platform": "fc",
+    "title": "スター・ウォーズ",
+    "english": null,
+    "release": "1987-12-04",
+    "format": "패키지",
+    "publisher": "Namco",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "fc-list-0396",
+    "platform": "fc",
+    "title": "ベストプレープロ野球 新データ",
+    "english": null,
+    "release": "1988-10-11",
+    "format": "패키지",
+    "publisher": "ASCII",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "fc-list-0442",
+    "platform": "fc",
+    "title": "エアー・ウルフ",
+    "english": null,
+    "release": "1988-12-24",
+    "format": "패키지",
+    "publisher": "九娯貿易",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "fc-list-0450",
+    "platform": "fc",
+    "title": "来来キョンシーズ ベビーキョンシーのあみだ大冒険",
+    "english": null,
+    "release": "1989-01-26",
+    "format": "패키지",
+    "publisher": "Bandai",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "fc-list-0658",
+    "platform": "fc",
+    "title": "ドクターマリオ",
+    "english": null,
+    "release": "1990-07-27",
+    "format": "패키지",
+    "publisher": "Nintendo",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "fc-list-0767",
+    "platform": "fc",
+    "title": "なんてったって!!ベースボール 子ガメカセットOBオールスター編",
+    "english": null,
+    "release": "1991-02-26",
+    "format": "패키지",
+    "publisher": "Sunsoft",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "fc-list-0806",
+    "platform": "fc",
+    "title": "なんてったって!!ベースボール 子ガメカセット'91開幕編",
+    "english": null,
+    "release": "1991-05-31",
+    "format": "패키지",
+    "publisher": "Sunsoft",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "fc-list-0860",
+    "platform": "fc",
+    "title": "スター・ウォーズ",
+    "english": null,
+    "release": "1991-11-15",
+    "format": "패키지",
+    "publisher": "ビクター音楽産業",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "fc-list-0966",
+    "platform": "fc",
+    "title": "シャッフルファイト",
+    "english": null,
+    "release": "1992-10-09",
+    "format": "패키지",
+    "publisher": "バンプレスト",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "fc-list-0994",
+    "platform": "fc",
+    "title": "ドラゴンボールZ 激闘天下一武道会",
+    "english": null,
+    "release": "1992-12-29",
+    "format": "패키지",
+    "publisher": "Bandai",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "fc-list-1008",
+    "platform": "fc",
+    "title": "カジノダービー&スーパービンゴ",
+    "english": null,
+    "release": "1993-03-19",
+    "format": "패키지",
+    "publisher": "パーティールーム21[ヨネザワ]",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "fc-mario-bros",
+    "platform": "fc",
+    "title": "マリオブラザーズ",
+    "english": "Mario Bros.",
+    "release": "1983-09-09",
+    "format": "패키지",
+    "publisher": "Nintendo",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "gb-list-0001",
+    "platform": "gb",
+    "title": "スーパーマリオランド",
+    "english": null,
+    "release": "1989-04-21",
+    "format": "카트리지",
+    "publisher": "Nintendo",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "gb-list-0002",
+    "platform": "gb",
+    "title": "ベースボール",
+    "english": null,
+    "release": "1989-04-21",
+    "format": "카트리지",
+    "publisher": "Nintendo",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "gb-list-0004",
+    "platform": "gb",
+    "title": "アレイウェイ",
+    "english": null,
+    "release": "1989-04-21",
+    "format": "카트리지",
+    "publisher": "Nintendo",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "gb-list-0005",
+    "platform": "gb",
+    "title": "テニス",
+    "english": null,
+    "release": "1989-05-29",
+    "format": "카트리지",
+    "publisher": "Nintendo",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "gb-list-0011",
+    "platform": "gb",
+    "title": "ハイパーロードランナー",
+    "english": null,
+    "release": "1989-09-21",
+    "format": "카트리지",
+    "publisher": "Bandai",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "gb-list-0016",
+    "platform": "gb",
+    "title": "ゴルフ",
+    "english": null,
+    "release": "1989-11-28",
+    "format": "카트리지",
+    "publisher": "Nintendo",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "gb-list-0029",
+    "platform": "gb",
+    "title": "ソーラーストライカー",
+    "english": null,
+    "release": "1990-01-26",
+    "format": "카트리지",
+    "publisher": "Nintendo",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "gb-list-0043",
+    "platform": "gb",
+    "title": "クイックス",
+    "english": null,
+    "release": "1990-04-13",
+    "format": "카트리지",
+    "publisher": "Nintendo",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "gb-list-0045",
+    "platform": "gb",
+    "title": "バットマン",
+    "english": null,
+    "release": "1990-04-13",
+    "format": "카트리지",
+    "publisher": "サンソフト",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "gb-list-0056",
+    "platform": "gb",
+    "title": "ロックンチェイス",
+    "english": null,
+    "release": "1990-05-11",
+    "format": "카트리지",
+    "publisher": "DECO",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "gb-list-0071",
+    "platform": "gb",
+    "title": "ドクターマリオ",
+    "english": null,
+    "release": "1990-07-27",
+    "format": "카트리지",
+    "publisher": "Nintendo",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "gb-list-0088",
+    "platform": "gb",
+    "title": "サイドポケット",
+    "english": null,
+    "release": "1990-09-21",
+    "format": "카트리지",
+    "publisher": "DECO",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "gb-list-0107",
+    "platform": "gb",
+    "title": "F1レース",
+    "english": null,
+    "release": "1990-11-09",
+    "format": "카트리지",
+    "publisher": "Nintendo",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "gb-list-0137",
+    "platform": "gb",
+    "title": "グレムリン2 -新・種・誕・生-",
+    "english": null,
+    "release": "1990-12-21",
+    "format": "카트리지",
+    "publisher": "サンソフト",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "gb-list-0150",
+    "platform": "gb",
+    "title": "バーガータイム・デラックス",
+    "english": null,
+    "release": "1991-02-15",
+    "format": "카트리지",
+    "publisher": "DECO",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "gb-list-0159",
+    "platform": "gb",
+    "title": "ループス",
+    "english": null,
+    "release": "1991-03-15",
+    "format": "카트리지",
+    "publisher": "マインドスケープ",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "gb-list-0200",
+    "platform": "gb",
+    "title": "ハットリス",
+    "english": null,
+    "release": "1991-07-19",
+    "format": "카트리지",
+    "publisher": "BPS",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "gb-list-0227",
+    "platform": "gb",
+    "title": "華佗",
+    "english": null,
+    "release": "1991-11-22",
+    "format": "카트리지",
+    "publisher": "パーティールーム21",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "gb-list-0258",
+    "platform": "gb",
+    "title": "メトロイドII RETURN OF SAMUS",
+    "english": null,
+    "release": "1992-01-21",
+    "format": "카트리지",
+    "publisher": "Nintendo",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "gb-list-0452",
+    "platform": "gb",
+    "title": "スーパーマリオランド3 ワリオランド",
+    "english": null,
+    "release": "1994-01-21",
+    "format": "카트리지",
+    "publisher": "Nintendo",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "gb-list-0467",
+    "platform": "gb",
+    "title": "ルクル",
+    "english": null,
+    "release": "1994-03-25",
+    "format": "카트리지",
+    "publisher": "ビック東海",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "gb-list-0486",
+    "platform": "gb",
+    "title": "ドンキーコング",
+    "english": null,
+    "release": "1994-06-14",
+    "format": "카트리지",
+    "publisher": "Nintendo",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "gb-list-0492",
+    "platform": "gb",
+    "title": "全日本プロレス ジェット",
+    "english": null,
+    "release": "1994-07-15",
+    "format": "카트리지",
+    "publisher": "メサイヤ",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "gb-list-0506",
+    "platform": "gb",
+    "title": "テレビアニメ スラムダンク がけっぷちの決勝リーグ",
+    "english": null,
+    "release": "1994-08-11",
+    "format": "카트리지",
+    "publisher": "Bandai",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "gb-list-0523",
+    "platform": "gb",
+    "title": "TVチャンピオン",
+    "english": null,
+    "release": "1994-10-28",
+    "format": "카트리지",
+    "publisher": "ユタカ",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "gb-list-0547",
+    "platform": "gb",
+    "title": "ママレード・ボーイ",
+    "english": null,
+    "release": "1995-01-27",
+    "format": "카트리지",
+    "publisher": "Bandai",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "gb-list-0572",
+    "platform": "gb",
+    "title": "人生ゲーム",
+    "english": null,
+    "release": "1995-06-23",
+    "format": "카트리지",
+    "publisher": "タカラ",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "gb-list-0578",
+    "platform": "gb",
+    "title": "フリスキー・トム",
+    "english": null,
+    "release": "1995-07-14",
+    "format": "카트리지",
+    "publisher": "ニチブツ",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "gb-list-0592",
+    "platform": "gb",
+    "title": "魔法騎士レイアース2nd ミッシングカラーズ",
+    "english": null,
+    "release": "1995-10-27",
+    "format": "카트리지",
+    "publisher": "トミー",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "gb-list-0611",
+    "platform": "gb",
+    "title": "ナムコギャラリーVol.1",
+    "english": null,
+    "release": "1996-07-21",
+    "format": "카트리지",
+    "publisher": "Namco",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "gb-list-0638",
+    "platform": "gb",
+    "title": "ミニ4ボーイ",
+    "english": null,
+    "release": "1996-12-27",
+    "format": "카트리지",
+    "publisher": "J・ウィング",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "gb-list-0652",
+    "platform": "gb",
+    "title": "ドラえもんのスタディボーイ5 小二算数 計算",
+    "english": null,
+    "release": "1997-06-01",
+    "format": "카트리지",
+    "publisher": "小学館",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "gb-list-0665",
+    "platform": "gb",
+    "title": "マッハGoGoGo",
+    "english": null,
+    "release": "1997-08-08",
+    "format": "카트리지",
+    "publisher": "トミー",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "gb-list-0730",
+    "platform": "gb",
+    "title": "ディノブリーダー2",
+    "english": null,
+    "release": "1998-06-05",
+    "format": "카트리지",
+    "publisher": "J・ウィング",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "gb-list-0731",
+    "platform": "gb",
+    "title": "忍たま乱太郎GB えあわせチャレンジパズル",
+    "english": null,
+    "release": "1998-06-19",
+    "format": "카트리지",
+    "publisher": "カルチャーブレーン",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "gb-list-0738",
+    "platform": "gb",
+    "title": "海のぬし釣り2",
+    "english": null,
+    "release": "1998-07-10",
+    "format": "카트리지",
+    "publisher": "パック・イン・ソフト",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "gb-list-0760",
+    "platform": "gb",
+    "title": "ドラゴンクエストモンスターズ テリーのワンダーランド",
+    "english": null,
+    "release": "1998-09-25",
+    "format": "카트리지",
+    "publisher": "Enix",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "gb-list-0811",
+    "platform": "gb",
+    "title": "合格ボーイシリーズ □いアタマを○くする 算数バトル編",
+    "english": null,
+    "release": "1999-03-12",
+    "format": "GB 카트리지",
+    "publisher": "イマジニア",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "gbc-np-mario-deluxe",
+    "platform": "gbc",
+    "title": "スーパーマリオブラザーズデラックス",
+    "english": null,
+    "release": "2000-03-01",
+    "format": "Nintendo Power / GBC 전용",
+    "publisher": "Nintendo",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "gc-list-0035",
+    "platform": "gc",
+    "title": "ディズニーのマジカルパーク",
+    "english": "Magical Park",
+    "release": "2002-08-01",
+    "format": "디스크",
+    "publisher": "Hudson",
+    "candidates": [
+      {
+        "url": "https://art.gametdb.com/wii/cover/JA/GMTJ18.png",
+        "source": "https://www.gametdb.com/Wii/GMTJ18",
+        "kind": "package",
+        "match": "Japanese GameTDB ID"
+      }
+    ],
+    "official": []
+  },
+  {
+    "key": "gc-list-0040",
+    "platform": "gc",
+    "title": "アルティメット ファイティング チャンピオンシップ2 タップアウト ファイナルスペック",
+    "english": null,
+    "release": "2002-09-05",
+    "format": "디스크",
+    "publisher": "Capcom",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "gc-list-0049",
+    "platform": "gc",
+    "title": "エッグマニア つかんで!まわして!どっすんぱずる!",
+    "english": "Egg Mania: Tsukande! Mawashite! Dossun Puzzle!!",
+    "release": "2002-09-27",
+    "format": "디스크",
+    "publisher": "コトブキシステム",
+    "candidates": [
+      {
+        "url": "https://art.gametdb.com/wii/cover/JA/GEMJ28.png",
+        "source": "https://www.gametdb.com/Wii/GEMJ28",
+        "kind": "package",
+        "match": "Japanese GameTDB ID"
+      }
+    ],
+    "official": []
+  },
+  {
+    "key": "gc-list-0057",
+    "platform": "gc",
+    "title": "マッスルちゃんぴよん 筋肉島の決戦",
+    "english": "Muscle Champion: Kinniku-jima no Kessen",
+    "release": "2002-11-21",
+    "format": "디스크",
+    "publisher": "Konami",
+    "candidates": [
+      {
+        "url": "https://art.gametdb.com/wii/cover/JA/GCMJA4.png",
+        "source": "https://www.gametdb.com/Wii/GCMJA4",
+        "kind": "package",
+        "match": "Japanese GameTDB ID"
+      }
+    ],
+    "official": []
+  },
+  {
+    "key": "gc-list-0062",
+    "platform": "gc",
+    "title": "遊戯王 フォルスバウンドキングダム 虚構に閉ざされた王国",
+    "english": "Yu-Gi-Oh! Falsebound Kingdom: Kyokou ni Tozasareta Oukoku",
+    "release": "2002-12-05",
+    "format": "디스크",
+    "publisher": "Konami",
+    "candidates": [
+      {
+        "url": "https://art.gametdb.com/wii/cover/JA/GYFJA4.png",
+        "source": "https://www.gametdb.com/Wii/GYFJA4",
+        "kind": "package",
+        "match": "Japanese GameTDB ID"
+      }
+    ],
+    "official": []
+  },
+  {
+    "key": "gc-list-0063",
+    "platform": "gc",
+    "title": "桃太郎電鉄11 ブラックボンビー出現!の巻",
+    "english": "Momotarou Dentetsu 11: Black Bonby Shutsugen! no Maki",
+    "release": "2002-12-05",
+    "format": "디스크",
+    "publisher": "Hudson",
+    "candidates": [
+      {
+        "url": "https://art.gametdb.com/wii/cover/JA/GIIJ18.png",
+        "source": "https://www.gametdb.com/Wii/GIIJ18",
+        "kind": "package",
+        "match": "Japanese GameTDB ID"
+      }
+    ],
+    "official": []
+  },
+  {
+    "key": "gc-list-0131",
+    "platform": "gc",
+    "title": "バイオハザード コレクターズボックス",
+    "english": null,
+    "release": "2003-08-07",
+    "format": "디스크",
+    "publisher": "Capcom",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "gc-list-0140",
+    "platform": "gc",
+    "title": "天才ビットくん グラモンバトル",
+    "english": "NHK Tensai Bit-kun: Glamon Battle",
+    "release": "2003-10-03",
+    "format": "디스크",
+    "publisher": "Taito",
+    "candidates": [
+      {
+        "url": "https://art.gametdb.com/wii/cover/JA/GTBJC0.png",
+        "source": "https://www.gametdb.com/Wii/GTBJC0",
+        "kind": "package",
+        "match": "Japanese GameTDB ID"
+      }
+    ],
+    "official": []
+  },
+  {
+    "key": "gc-list-0152",
+    "platform": "gc",
+    "title": "R レーシングレボリューション 同梱品 パックマンvs.",
+    "english": null,
+    "release": "2003-11-27",
+    "format": "디스크",
+    "publisher": "Namco",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "gc-list-0164",
+    "platform": "gc",
+    "title": "ダビつく3 ダービー馬をつくろう!",
+    "english": "Dabitsuku 3: Derby-ba o Tsukurou!",
+    "release": "2003-12-11",
+    "format": "디스크",
+    "publisher": "Sega",
+    "candidates": [
+      {
+        "url": "https://art.gametdb.com/wii/cover/JA/G3TJ8P.png",
+        "source": "https://www.gametdb.com/Wii/G3TJ8P",
+        "kind": "package",
+        "match": "Japanese GameTDB ID"
+      }
+    ],
+    "official": []
+  },
+  {
+    "key": "gc-list-0195",
+    "platform": "gc",
+    "title": "クラッシュ・バンディクー 爆走!ニトロカート",
+    "english": "Crash Bandicoot: Bakusou! Nitro Kart",
+    "release": "2004-07-08",
+    "format": "디스크",
+    "publisher": "Konami",
+    "candidates": [
+      {
+        "url": "https://art.gametdb.com/wii/cover/JA/GC8JA4.png",
+        "source": "https://www.gametdb.com/Wii/GC8JA4",
+        "kind": "package",
+        "match": "Japanese GameTDB ID"
+      }
+    ],
+    "official": []
+  },
+  {
+    "key": "gc-list-0196",
+    "platform": "gc",
+    "title": "コロッケ! バン王の危機を救え",
+    "english": "Croket! Ban-King no Kiki o Sukue",
+    "release": "2004-07-08",
+    "format": "디스크",
+    "publisher": "Konami",
+    "candidates": [
+      {
+        "url": "https://art.gametdb.com/wii/cover/JA/GK6JA4.png",
+        "source": "https://www.gametdb.com/Wii/GK6JA4",
+        "kind": "package",
+        "match": "Japanese GameTDB ID"
+      }
+    ],
+    "official": []
+  },
+  {
+    "key": "gc-list-0218",
+    "platform": "gc",
+    "title": "バイオハザード ダブル フィーチャー",
+    "english": null,
+    "release": "2004-12-22",
+    "format": "디스크",
+    "publisher": "Capcom",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "gc-list-0231",
+    "platform": "gc",
+    "title": "ボボボーボ・ボーボボ 脱出!!ハジケ・ロワイアル",
+    "english": "Bobobo-bo Bo-bobo: Dasshutsu!! Hajike Royale",
+    "release": "2005-03-17",
+    "format": "디스크",
+    "publisher": "Hudson",
+    "candidates": [
+      {
+        "url": "https://art.gametdb.com/wii/cover/JA/G8OJ18.png",
+        "source": "https://www.gametdb.com/Wii/G8OJ18",
+        "kind": "package",
+        "match": "Japanese GameTDB ID"
+      }
+    ],
+    "official": []
+  },
+  {
+    "key": "gc-list-0267",
+    "platform": "gc",
+    "title": "Mr.インクレディブル 強敵アンダーマイナー登場",
+    "english": null,
+    "release": "2006-02-09",
+    "format": "디스크",
+    "publisher": "Sega",
+    "candidates": [
+      {
+        "url": "https://art.gametdb.com/wii/cover/JA/GIQJ8P.png",
+        "source": "https://www.gametdb.com/Wii/GIQJ8P",
+        "kind": "package",
+        "match": "Japanese GameTDB ID"
+      }
+    ],
+    "official": []
+  },
+  {
+    "key": "sfc-list-0117",
+    "platform": "sfc",
+    "title": "マリオペイント",
+    "english": null,
+    "release": "1992-07-14",
+    "format": "카트리지",
+    "publisher": "Nintendo",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "sfc-list-0378",
+    "platform": "sfc",
+    "title": "スーパースコープ X ZONE",
+    "english": null,
+    "release": "1993-08-27",
+    "format": "카트리지",
+    "publisher": "ケムコ",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "sfc-list-0566",
+    "platform": "sfc",
+    "title": "スーパーメトロイド",
+    "english": null,
+    "release": "1994-03-19",
+    "format": "카트리지",
+    "publisher": "Nintendo",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "sfc-list-0958",
+    "platform": "sfc",
+    "title": "復刻版 スーパー三國志II",
+    "english": null,
+    "release": "1995-03-30",
+    "format": "카트리지",
+    "publisher": "光栄",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "sfc-list-1035",
+    "platform": "sfc",
+    "title": "復刻版 提督の決断",
+    "english": null,
+    "release": "1995-06-30",
+    "format": "카트리지",
+    "publisher": "光栄",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "sfc-list-1197",
+    "platform": "sfc",
+    "title": "エミット バリューセット",
+    "english": null,
+    "release": "1995-12-15",
+    "format": "카트리지",
+    "publisher": "光栄",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "sfc-list-1278",
+    "platform": "sfc",
+    "title": "SDガンダムGNEXT ユニット&マップコレクション",
+    "english": null,
+    "release": "1996-03-29",
+    "format": "카트리지",
+    "publisher": "Bandai",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "sfc-list-1320",
+    "platform": "sfc",
+    "title": "スーファミターボ専用 SDウルトラバトル ウルトラマン伝説",
+    "english": null,
+    "release": "1996-06-28",
+    "format": "카트리지",
+    "publisher": "Bandai",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "sfc-list-1321",
+    "platform": "sfc",
+    "title": "スーファミターボ専用 SDウルトラバトル セブン伝説",
+    "english": null,
+    "release": "1996-06-28",
+    "format": "카트리지",
+    "publisher": "Bandai",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "sfc-list-1322",
+    "platform": "sfc",
+    "title": "スーファミターボ専用 ぽいぽい忍者ワールド",
+    "english": null,
+    "release": "1996-06-28",
+    "format": "카트리지",
+    "publisher": "Bandai",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "sfc-list-1327",
+    "platform": "sfc",
+    "title": "スーファミターボ専用 ゲゲゲの鬼太郎 妖怪ドンジャラ",
+    "english": null,
+    "release": "1996-07-19",
+    "format": "카트리지",
+    "publisher": "Bandai",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "sfc-list-1334",
+    "platform": "sfc",
+    "title": "スーファミターボ専用 SDガンダムジェネレーション 一年戦争記",
+    "english": null,
+    "release": "1996-07-26",
+    "format": "카트리지",
+    "publisher": "Bandai",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "sfc-list-1335",
+    "platform": "sfc",
+    "title": "スーファミターボ専用 SDガンダムジェネレーション グリプス戦記",
+    "english": null,
+    "release": "1996-07-26",
+    "format": "카트리지",
+    "publisher": "Bandai",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "sfc-list-1341",
+    "platform": "sfc",
+    "title": "スーファミターボ専用 SDガンダムジェネレーション アクシズ戦記",
+    "english": null,
+    "release": "1996-08-23",
+    "format": "카트리지",
+    "publisher": "Bandai",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "sfc-list-1342",
+    "platform": "sfc",
+    "title": "スーファミターボ専用 SDガンダムジェネレーション バビロニア建国戦記",
+    "english": null,
+    "release": "1996-08-23",
+    "format": "카트리지",
+    "publisher": "Bandai",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "sfc-list-1343",
+    "platform": "sfc",
+    "title": "スーファミターボ専用 激走戦隊カーレンジャー 全開! レーサー戦士",
+    "english": null,
+    "release": "1996-08-23",
+    "format": "카트리지",
+    "publisher": "Bandai",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "sfc-list-1356",
+    "platform": "sfc",
+    "title": "スーファミターボ専用 SDガンダムジェネレーション ザンスカール戦記",
+    "english": null,
+    "release": "1996-09-27",
+    "format": "카트리지",
+    "publisher": "Bandai",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "sfc-list-1357",
+    "platform": "sfc",
+    "title": "スーファミターボ専用 SDガンダムジェネレーション コロニー格闘記",
+    "english": null,
+    "release": "1996-09-27",
+    "format": "카트리지",
+    "publisher": "Bandai",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "sfc-list-1358",
+    "platform": "sfc",
+    "title": "スーファミターボ専用 美少女戦士セーラームーン セーラースターズ ふわふわパニック2",
+    "english": null,
+    "release": "1996-09-27",
+    "format": "카트리지",
+    "publisher": "Bandai",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "sfc-list-1359",
+    "platform": "sfc",
+    "title": "スーファミターボ専用 クレヨンしんちゃん 長ぐつドボン!!",
+    "english": null,
+    "release": "1996-09-27",
+    "format": "카트리지",
+    "publisher": "Bandai",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "sfc-list-1417",
+    "platform": "sfc",
+    "title": "スーパーパンチアウト!!",
+    "english": null,
+    "release": "1998-03-01",
+    "format": "Nintendo Power",
+    "publisher": "Nintendo",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "sfc-list-1423",
+    "platform": "sfc",
+    "title": "ドクターマリオ",
+    "english": null,
+    "release": "1998-06-01",
+    "format": "Nintendo Power",
+    "publisher": "Nintendo",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "sfc-list-1426",
+    "platform": "sfc",
+    "title": "ZOOっと麻雀!",
+    "english": null,
+    "release": "1998-07-01",
+    "format": "Nintendo Power",
+    "publisher": "Nintendo",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "sfc-list-1428",
+    "platform": "sfc",
+    "title": "ダービースタリオン98",
+    "english": null,
+    "release": "1998-08-25",
+    "format": "Nintendo Power",
+    "publisher": "Nintendo",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "sfc-list-1436",
+    "platform": "sfc",
+    "title": "ウィザードリィI・II・III 〜Story of Llylgamyn〜",
+    "english": null,
+    "release": "1999-06-01",
+    "format": "Nintendo Power",
+    "publisher": "メディアファクトリー",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "sfc-list-1439",
+    "platform": "sfc",
+    "title": "コラムス",
+    "english": null,
+    "release": "1999-08-01",
+    "format": "Nintendo Power",
+    "publisher": "メディアファクトリー",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "sfc-list-1447",
+    "platform": "sfc",
+    "title": "メタルスレイダーグローリー ディレクターズカット",
+    "english": null,
+    "release": "2000-11-29",
+    "format": "Nintendo Power / 프리라이트 패키지",
+    "publisher": "Nintendo",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "switch-jp-core-0003",
+    "platform": "switch",
+    "title": "いっしょにチョキッと スニッパーズ",
+    "english": null,
+    "release": "2017-03-03",
+    "format": "다운로드",
+    "publisher": "任天堂",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "switch-jp-core-0011",
+    "platform": "switch",
+    "title": "カラオケJOYSOUND for Nintendo Switch",
+    "english": null,
+    "release": "2017-12-06",
+    "format": "다운로드",
+    "publisher": "任天堂",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "switch-jp-core-0019",
+    "platform": "switch",
+    "title": "ポケモンクエスト",
+    "english": null,
+    "release": "2018-05-30",
+    "format": "다운로드",
+    "publisher": "株式会社ポケモン",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "switch-jp-core-002-0027",
+    "platform": "switch",
+    "title": "ポケットモンスター ファイアレッド",
+    "english": null,
+    "release": "2026-02-27",
+    "format": "다운로드",
+    "publisher": "株式会社ポケモン",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "switch-jp-core-002-0028",
+    "platform": "switch",
+    "title": "ポケットモンスター リーフグリーン",
+    "english": null,
+    "release": "2026-02-27",
+    "format": "다운로드",
+    "publisher": "株式会社ポケモン",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "switch-jp-core-002-0029",
+    "platform": "switch",
+    "title": "Pokémon Champions",
+    "english": null,
+    "release": "2026-04-08",
+    "format": "다운로드",
+    "publisher": "株式会社ポケモン",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "switch-jp-core-002-0031",
+    "platform": "switch",
+    "title": "リズム天国 ミラクルスターズ",
+    "english": null,
+    "release": "2026-07-02",
+    "format": "카트리지 / 다운로드",
+    "publisher": "任天堂",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "switch-jp-core-002-0036",
+    "platform": "switch",
+    "title": "ケイデンス・オブ・ハイラル: クリプト・オブ・ネクロダンサー feat. ゼルダの伝説",
+    "english": null,
+    "release": "2019-06-14",
+    "format": "카트리지 / 다운로드",
+    "publisher": "スパイク・チュンソフト",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "switch-jp-core-0030",
+    "platform": "switch",
+    "title": "TETRIS 99",
+    "english": null,
+    "release": "2019-02-14",
+    "format": "다운로드",
+    "publisher": "任天堂",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "switch-jp-core-0032",
+    "platform": "switch",
+    "title": "Nintendo Labo Toy-Con 04: VR Kit",
+    "english": null,
+    "release": "2019-04-12",
+    "format": "카트리지 / 다운로드",
+    "publisher": "任天堂",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "switch-jp-core-0033",
+    "platform": "switch",
+    "title": "ハコボーイ!&ハコガール!",
+    "english": null,
+    "release": "2019-04-26",
+    "format": "다운로드",
+    "publisher": "任天堂",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "switch-jp-core-0038",
+    "platform": "switch",
+    "title": "スーパーカービィハンターズ",
+    "english": null,
+    "release": "2019-09-05",
+    "format": "다운로드",
+    "publisher": "任天堂",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "switch-jp-core-0042",
+    "platform": "switch",
+    "title": "ストレッチャーズ",
+    "english": null,
+    "release": "2019-11-08",
+    "format": "다운로드",
+    "publisher": "任天堂",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "switch-jp-core-0049",
+    "platform": "switch",
+    "title": "Good Job!",
+    "english": null,
+    "release": "2020-03-26",
+    "format": "다운로드",
+    "publisher": "任天堂",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "switch-jp-core-0052",
+    "platform": "switch",
+    "title": "ジャンプロープ チャレンジ",
+    "english": null,
+    "release": "2020-06-16",
+    "format": "다운로드",
+    "publisher": "任天堂",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "switch-jp-core-0053",
+    "platform": "switch",
+    "title": "Pokémon Café Mix",
+    "english": null,
+    "release": "2020-06-24",
+    "format": "다운로드",
+    "publisher": "株式会社ポケモン",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "switch-jp-core-0056",
+    "platform": "switch",
+    "title": "カービィファイターズ2",
+    "english": null,
+    "release": "2020-09-24",
+    "format": "다운로드",
+    "publisher": "任天堂",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "switch-jp-core-0057",
+    "platform": "switch",
+    "title": "スーパーマリオブラザーズ 35",
+    "english": null,
+    "release": "2020-10-01",
+    "format": "다운로드",
+    "publisher": "任天堂",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "switch-jp-core-0058",
+    "platform": "switch",
+    "title": "マリオカート ライブ ホームサーキット",
+    "english": null,
+    "release": "2020-10-16",
+    "format": "카트리지 / 다운로드",
+    "publisher": "任天堂",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "switch-jp-core-0059",
+    "platform": "switch",
+    "title": "はたらくUFO",
+    "english": null,
+    "release": "2020-10-28",
+    "format": "다운로드",
+    "publisher": "任天堂",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "switch-jp-core-0064",
+    "platform": "switch",
+    "title": "ファミコン探偵倶楽部 消えた後継者",
+    "english": null,
+    "release": "2021-05-14",
+    "format": "다운로드",
+    "publisher": "任天堂",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "switch-jp-core-0065",
+    "platform": "switch",
+    "title": "ファミコン探偵倶楽部 うしろに立つ少女",
+    "english": null,
+    "release": "2021-05-14",
+    "format": "다운로드",
+    "publisher": "任天堂",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "switch-jp-core-0068",
+    "platform": "switch",
+    "title": "ナビつき! つくってわかる はじめてゲームプログラミング",
+    "english": null,
+    "release": "2021-06-11",
+    "format": "카트리지 / 다운로드",
+    "publisher": "任天堂",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "switch-jp-core-0071",
+    "platform": "switch",
+    "title": "Pokémon UNITE",
+    "english": null,
+    "release": "2021-07-21",
+    "format": "다운로드",
+    "publisher": "株式会社ポケモン",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "switch-jp-core-0083",
+    "platform": "switch",
+    "title": "カービィのグルメフェス",
+    "english": null,
+    "release": "2022-08-17",
+    "format": "다운로드",
+    "publisher": "任天堂",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "switch-jp-core-0094",
+    "platform": "switch",
+    "title": "ピクミン1",
+    "english": null,
+    "release": "2023-06-22",
+    "format": "다운로드",
+    "publisher": "任天堂",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "switch-jp-core-0095",
+    "platform": "switch",
+    "title": "ピクミン2",
+    "english": null,
+    "release": "2023-06-22",
+    "format": "다운로드",
+    "publisher": "任天堂",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "switch-jp-core-0098",
+    "platform": "switch",
+    "title": "F-ZERO 99",
+    "english": null,
+    "release": "2023-09-15",
+    "format": "다운로드",
+    "publisher": "任天堂",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "switch-jp-core-0116",
+    "platform": "switch",
+    "title": "スーパーマリオギャラクシー",
+    "english": null,
+    "release": "2025-10-02",
+    "format": "다운로드",
+    "publisher": "任天堂",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "switch-jp-core-0117",
+    "platform": "switch",
+    "title": "スーパーマリオギャラクシー 2",
+    "english": null,
+    "release": "2025-10-02",
+    "format": "다운로드",
+    "publisher": "任天堂",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "switch-jp-pokemon-friends",
+    "platform": "switch",
+    "title": "ポケモンフレンズ",
+    "english": "Pokémon Friends",
+    "release": "2025-07-22",
+    "format": "다운로드",
+    "publisher": "株式会社ポケモン",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "switch2-jp-core-002-0002",
+    "platform": "switch2",
+    "title": "Nintendo Switch 2 のひみつ展",
+    "english": null,
+    "release": "2025-06-05",
+    "format": "다운로드",
+    "publisher": "任天堂",
+    "candidates": [],
+    "official": [
+      "https://www.nintendo.com/jp/games/switch2/aahea/products/soft.html"
+    ]
+  },
+  {
+    "key": "switch2-jp-core-002-0007",
+    "platform": "switch2",
+    "title": "Drag x Drive",
+    "english": null,
+    "release": "2025-08-14",
+    "format": "다운로드",
+    "publisher": "任天堂",
+    "candidates": [],
+    "official": [
+      "https://www.nintendo.com/jp/games/switch2/aaaqa/products/soft.html"
+    ]
+  },
+  {
+    "key": "switch2-jp-core-002-0012",
+    "platform": "switch2",
+    "title": "メトロイドプライム4 ビヨンド Nintendo Switch 2 Edition",
+    "english": null,
+    "release": "2025-12-04",
+    "format": "Switch 2 Edition",
+    "publisher": "任天堂",
+    "candidates": [],
+    "official": [
+      "https://www.nintendo.com/jp/games/switch2/bgw5a/products/soft.html"
+    ]
+  },
+  {
+    "key": "switch2-jp-core-002-0023",
+    "platform": "switch2",
+    "title": "ファイアーエムブレム 万紫千紅",
+    "english": null,
+    "release": "2026-09-17",
+    "format": "카트리지 / 다운로드",
+    "publisher": "任天堂",
+    "candidates": [],
+    "official": [
+      "https://www.nintendo.com/jp/games/switch2/aacsa/products/soft.html"
+    ]
+  },
+  {
+    "key": "switch2-jp-core-002-0024",
+    "platform": "switch2",
+    "title": "Nintendo Switch Sports Resort",
+    "english": null,
+    "release": "2026-10-22",
+    "format": "카트리지 / 다운로드",
+    "publisher": "任天堂",
+    "candidates": [],
+    "official": [
+      "https://www.nintendo.com/jp/games/switch2/aacha/products/soft.html"
+    ]
+  },
+  {
+    "key": "switch2-jp-core-002-0025",
+    "platform": "switch2",
+    "title": "ゼルダの伝説 時のオカリナ",
+    "english": null,
+    "release": "2026-11-05",
+    "format": "카트리지 / 다운로드",
+    "publisher": "任天堂",
+    "candidates": [],
+    "official": [
+      "https://www.nintendo.com/jp/games/switch2/aa9ja/products/soft.html"
+    ]
+  },
+  {
+    "key": "switch2-jp-pikmin4-edition",
+    "platform": "switch2",
+    "title": "ピクミン4 Nintendo Switch 2 Edition + だれでもチャレンジ! ダンドリ検定",
+    "english": null,
+    "release": "2026-11-12",
+    "format": "Switch 2 Edition",
+    "publisher": "任天堂",
+    "candidates": [],
+    "official": [
+      "https://www.nintendo.com/jp/games/switch2/ampyc/products/soft.html"
+    ]
+  },
+  {
+    "key": "wii-jp-2008-0006",
+    "platform": "wii",
+    "title": "メジャーWii 投げろ!ジャイロボール!!",
+    "english": null,
+    "release": "2008-02-07",
+    "format": "physical",
+    "publisher": "タカラトミー",
+    "candidates": [
+      {
+        "url": "https://art.gametdb.com/wii/cover/JA/RMEJDA.png",
+        "source": "https://www.gametdb.com/Wii/RMEJDA",
+        "kind": "package",
+        "match": "Japanese GameTDB ID"
+      }
+    ],
+    "official": []
+  },
+  {
+    "key": "wii-jp-2008-0011",
+    "platform": "wii",
+    "title": "ミブリー&テブリー",
+    "english": null,
+    "release": "2008-02-21",
+    "format": "physical",
+    "publisher": "セガ",
+    "candidates": [
+      {
+        "url": "https://art.gametdb.com/wii/cover/JA/RXMJ8P.png",
+        "source": "https://www.gametdb.com/Wii/RXMJ8P",
+        "kind": "package",
+        "match": "Japanese GameTDB ID"
+      }
+    ],
+    "official": []
+  },
+  {
+    "key": "wii-jp-2008-0017",
+    "platform": "wii",
+    "title": "みんなの常識力テレビ",
+    "english": null,
+    "release": "2008-03-06",
+    "format": "physical",
+    "publisher": "任天堂",
+    "candidates": [
+      {
+        "url": "https://art.gametdb.com/wii/cover/JA/RJTJ01.png",
+        "source": "https://www.gametdb.com/Wii/RJTJ01",
+        "kind": "package",
+        "match": "Japanese GameTDB ID"
+      }
+    ],
+    "official": []
+  },
+  {
+    "key": "wii-jp-2008-0021",
+    "platform": "wii",
+    "title": "ウイニングポスト7 マキシマム2008",
+    "english": null,
+    "release": "2008-03-13",
+    "format": "physical",
+    "publisher": "コーエー",
+    "candidates": [
+      {
+        "url": "https://art.gametdb.com/wii/cover/JA/RUPJC8.png",
+        "source": "https://www.gametdb.com/Wii/RUPJC8",
+        "kind": "package",
+        "match": "Japanese GameTDB ID"
+      }
+    ],
+    "official": []
+  },
+  {
+    "key": "wii-jp-2008-0044",
+    "platform": "wii",
+    "title": "ザ・ワールド・オブ・ゴールデンエッグス ノリノリリズム系",
+    "english": null,
+    "release": "2008-06-26",
+    "format": "physical",
+    "publisher": "AQインタラクティブ",
+    "candidates": [
+      {
+        "url": "https://art.gametdb.com/wii/cover/JA/RGEJJ9.png",
+        "source": "https://www.gametdb.com/Wii/RGEJJ9",
+        "kind": "package",
+        "match": "Japanese GameTDB ID"
+      }
+    ],
+    "official": []
+  },
+  {
+    "key": "wii-jp-2008-0046",
+    "platform": "wii",
+    "title": "アッコでポン!〜イカサマ放浪記〜",
+    "english": "Akko de Pon! Ikasama Hourou-ki",
+    "release": "2008-07-03",
+    "format": "physical",
+    "publisher": "サクセス",
+    "candidates": [
+      {
+        "url": "https://art.gametdb.com/wii/cover/JA/RHPJ8N.png",
+        "source": "https://www.gametdb.com/Wii/RHPJ8N",
+        "kind": "package",
+        "match": "Japanese GameTDB ID"
+      }
+    ],
+    "official": []
+  },
+  {
+    "key": "wii-jp-2008-0047",
+    "platform": "wii",
+    "title": "JAWA〜マンモスとヒミツの石〜",
+    "english": "Jawa: Mammoth to Himitsu no Ishi",
+    "release": "2008-07-03",
+    "format": "physical",
+    "publisher": "スパイク",
+    "candidates": [
+      {
+        "url": "https://art.gametdb.com/wii/cover/JA/RJWJEL.png",
+        "source": "https://www.gametdb.com/Wii/RJWJEL",
+        "kind": "package",
+        "match": "Japanese GameTDB ID"
+      }
+    ],
+    "official": []
+  },
+  {
+    "key": "wii-jp-2008-0055",
+    "platform": "wii",
+    "title": "実況パワフルプロ野球15",
+    "english": "Jikkyou Powerful Pro Yakyuu 15",
+    "release": "2008-07-24",
+    "format": "physical",
+    "publisher": "コナミデジタルエンタテインメント",
+    "candidates": [
+      {
+        "url": "https://art.gametdb.com/wii/cover/JA/RP5JA4.png",
+        "source": "https://www.gametdb.com/Wii/RP5JA4",
+        "kind": "package",
+        "match": "Japanese GameTDB ID"
+      }
+    ],
+    "official": []
+  },
+  {
+    "key": "wii-jp-2008-0057",
+    "platform": "wii",
+    "title": "財団法人日本漢字能力検定協会公式ソフト 250万人の漢検 Wiiでとことん漢字脳",
+    "english": "Zaidan Houjin Nihon Kanji Nouryoku Kentei Kyoukai Koushiki Soft: 250 Mannin no Kanken: Wii de Tokoton Kanji Nou",
+    "release": "2008-07-31",
+    "format": "physical",
+    "publisher": "IEインスティテュート",
+    "candidates": [
+      {
+        "url": "https://art.gametdb.com/wii/cover/JA/RKJJ0Q.png",
+        "source": "https://www.gametdb.com/Wii/RKJJ0Q",
+        "kind": "package",
+        "match": "Japanese GameTDB ID"
+      }
+    ],
+    "official": []
+  },
+  {
+    "key": "wii-jp-2008-0071",
+    "platform": "wii",
+    "title": "実況パワフルメジャーリーグ3",
+    "english": "Jikkyou Powerful Major League 3",
+    "release": "2008-10-02",
+    "format": "physical",
+    "publisher": "コナミデジタルエンタテインメント",
+    "candidates": [
+      {
+        "url": "https://art.gametdb.com/wii/cover/JA/R3FJA4.png",
+        "source": "https://www.gametdb.com/Wii/R3FJA4",
+        "kind": "package",
+        "match": "Japanese GameTDB ID"
+      }
+    ],
+    "official": []
+  },
+  {
+    "key": "wii-jp-2008-0079",
+    "platform": "wii",
+    "title": "プロゴルファー猿",
+    "english": "Pro Golfer Saru",
+    "release": "2008-10-23",
+    "format": "physical",
+    "publisher": "バンダイナムコゲームス",
+    "candidates": [
+      {
+        "url": "https://art.gametdb.com/wii/cover/JA/RP3JAF.png",
+        "source": "https://www.gametdb.com/Wii/RP3JAF",
+        "kind": "package",
+        "match": "Japanese GameTDB ID"
+      }
+    ],
+    "official": []
+  },
+  {
+    "key": "wii-jp-2008-0081",
+    "platform": "wii",
+    "title": "ぼくとシムのまち キングダム",
+    "english": "Boku to Sim no Machi Kingdom",
+    "release": "2008-10-30",
+    "format": "physical",
+    "publisher": "エレクトロニック・アーツ",
+    "candidates": [
+      {
+        "url": "https://art.gametdb.com/wii/cover/JA/RSHJ13.png",
+        "source": "https://www.gametdb.com/Wii/RSHJ13",
+        "kind": "package",
+        "match": "Japanese GameTDB ID"
+      }
+    ],
+    "official": []
+  },
+  {
+    "key": "wii-jp-2008-0082",
+    "platform": "wii",
+    "title": "Hula Wii フラで始める 美と健康！",
+    "english": "Hula Wii: Hula de Hajimeru: Bi to Kenkou!",
+    "release": "2008-10-30",
+    "format": "physical",
+    "publisher": "マイルストーン",
+    "candidates": [
+      {
+        "url": "https://art.gametdb.com/wii/cover/JA/R2LJMS.png",
+        "source": "https://www.gametdb.com/Wii/R2LJMS",
+        "kind": "package",
+        "match": "Japanese GameTDB ID"
+      }
+    ],
+    "official": []
+  },
+  {
+    "key": "wii-jp-2008-0084",
+    "platform": "wii",
+    "title": "シェイプボクシング Wiiでエンジョイ!ダイエット",
+    "english": "Shape Boxing: Wii de Enjoy Diet!",
+    "release": "2008-10-30",
+    "format": "physical",
+    "publisher": "ロケットカンパニー",
+    "candidates": [
+      {
+        "url": "https://art.gametdb.com/wii/cover/JA/REKJ2N.png",
+        "source": "https://www.gametdb.com/Wii/REKJ2N",
+        "kind": "package",
+        "match": "Japanese GameTDB ID"
+      }
+    ],
+    "official": []
+  },
+  {
+    "key": "wii-jp-2008-0085",
+    "platform": "wii",
+    "title": "NEW 右脳キッズWii",
+    "english": "New Unou Kids Wii",
+    "release": "2008-11-13",
+    "format": "physical",
+    "publisher": "IEインスティテュート",
+    "candidates": [
+      {
+        "url": "https://art.gametdb.com/wii/cover/JA/RUNJ0Q.png",
+        "source": "https://www.gametdb.com/Wii/RUNJ0Q",
+        "kind": "package",
+        "match": "Japanese GameTDB ID"
+      }
+    ],
+    "official": []
+  },
+  {
+    "key": "wii-jp-2008-0088",
+    "platform": "wii",
+    "title": "ブロブ カラフルなきぼう",
+    "english": "Blob: Colorful na Kibou",
+    "release": "2008-11-13",
+    "format": "physical",
+    "publisher": "THQ",
+    "candidates": [
+      {
+        "url": "https://art.gametdb.com/wii/cover/JA/R6BJ78.png",
+        "source": "https://www.gametdb.com/Wii/R6BJ78",
+        "kind": "package",
+        "match": "Japanese GameTDB ID"
+      }
+    ],
+    "official": []
+  },
+  {
+    "key": "wii-jp-2008-0091",
+    "platform": "wii",
+    "title": "スゴロクロニクル 〜右手に剣を左手にサイコロを〜",
+    "english": "Sugoro Chronicle: Migite ni Ken o Hidarite ni Saikoro o",
+    "release": "2008-11-20",
+    "format": "physical",
+    "publisher": "コンパイルハート",
+    "candidates": [
+      {
+        "url": "https://art.gametdb.com/wii/cover/JA/RDUJDQ.png",
+        "source": "https://www.gametdb.com/Wii/RDUJDQ",
+        "kind": "package",
+        "match": "Japanese GameTDB ID"
+      }
+    ],
+    "official": []
+  },
+  {
+    "key": "wii-jp-2008-0092",
+    "platform": "wii",
+    "title": "家庭教師ヒットマンREBORN! 禁断の闇のデルタ",
+    "english": "Katekyoo Hitman Reborn! Kindan no Yami no Delta",
+    "release": "2008-11-20",
+    "format": "physical",
+    "publisher": "マーベラスエンターテイメント",
+    "candidates": [
+      {
+        "url": "https://art.gametdb.com/wii/cover/JA/RE8J99.png",
+        "source": "https://www.gametdb.com/Wii/RE8J99",
+        "kind": "package",
+        "match": "Japanese GameTDB ID"
+      }
+    ],
+    "official": []
+  },
+  {
+    "key": "wii-jp-2008-0095",
+    "platform": "wii",
+    "title": "ことばのパズル もじぴったんWii デラックス",
+    "english": "Kotoba no Puzzle: Mojipittan Wii Deluxe",
+    "release": "2008-11-27",
+    "format": "physical",
+    "publisher": "バンダイナムコゲームス",
+    "candidates": [
+      {
+        "url": "https://art.gametdb.com/wii/cover/JA/R5MJAF.png",
+        "source": "https://www.gametdb.com/Wii/R5MJAF",
+        "kind": "package",
+        "match": "Japanese GameTDB ID"
+      }
+    ],
+    "official": []
+  },
+  {
+    "key": "wii-jp-2008-0105",
+    "platform": "wii",
+    "title": "メジャーWii パーフェクトクローザー",
+    "english": "Major Dream: Major Wii: Perfect Closer",
+    "release": "2008-12-11",
+    "format": "physical",
+    "publisher": "タカラトミー",
+    "candidates": [
+      {
+        "url": "https://art.gametdb.com/wii/cover/JA/RXEJDA.png",
+        "source": "https://www.gametdb.com/Wii/RXEJDA",
+        "kind": "package",
+        "match": "Japanese GameTDB ID"
+      }
+    ],
+    "official": []
+  },
+  {
+    "key": "wii-jp-2008-0107",
+    "platform": "wii",
+    "title": "アルゴスの戦士 マッスルインパクト",
+    "english": "Argos no Senshi: Muscle Impact",
+    "release": "2008-12-11",
+    "format": "physical",
+    "publisher": "テクモ",
+    "candidates": [
+      {
+        "url": "https://art.gametdb.com/wii/cover/JA/RYGJ9B.png",
+        "source": "https://www.gametdb.com/Wii/RYGJ9B",
+        "kind": "package",
+        "match": "Japanese GameTDB ID"
+      }
+    ],
+    "official": []
+  },
+  {
+    "key": "wii-jp-2008-0114",
+    "platform": "wii",
+    "title": "ディズニーTH!NK 早押しクイズ",
+    "english": "Disney Th!nk: Haya Oshi Quiz",
+    "release": "2008-12-18",
+    "format": "physical",
+    "publisher": "ディズニー・インタラクティブ・スタジオ",
+    "candidates": [
+      {
+        "url": "https://art.gametdb.com/wii/cover/JA/RXDJ4Q.png",
+        "source": "https://www.gametdb.com/Wii/RXDJ4Q",
+        "kind": "package",
+        "match": "Japanese GameTDB ID"
+      }
+    ],
+    "official": []
+  },
+  {
+    "key": "wii-jp-2008-0115",
+    "platform": "wii",
+    "title": "カラオケJOYSOUND Wii",
+    "english": "Karaoke Joysound Wii",
+    "release": "2008-12-18",
+    "format": "physical",
+    "publisher": "ハドソン",
+    "candidates": [
+      {
+        "url": "https://art.gametdb.com/wii/cover/JA/ROKJ18.png",
+        "source": "https://www.gametdb.com/Wii/ROKJ18",
+        "kind": "package",
+        "match": "Japanese GameTDB ID"
+      }
+    ],
+    "official": []
+  },
+  {
+    "key": "wii-jp-2009-0014",
+    "platform": "wii",
+    "title": "リラックマ みんなでごゆるり生活",
+    "english": "Rilakkuma: Minna de Goyururi Seikatsu",
+    "release": "2009-03-05",
+    "format": "physical",
+    "publisher": "エム・ティー・オー",
+    "candidates": [
+      {
+        "url": "https://art.gametdb.com/wii/cover/JA/RKOJBL.png",
+        "source": "https://www.gametdb.com/Wii/RKOJBL",
+        "kind": "package",
+        "match": "Japanese GameTDB ID"
+      }
+    ],
+    "official": []
+  },
+  {
+    "key": "wii-jp-2009-0021",
+    "platform": "wii",
+    "title": "ダーツWii DX",
+    "english": null,
+    "release": "2009-03-19",
+    "format": "physical",
+    "publisher": "アルファ・ユニット",
+    "candidates": [
+      {
+        "url": "https://art.gametdb.com/wii/cover/JA/R82JG0.png",
+        "source": "https://www.gametdb.com/Wii/R82JG0",
+        "kind": "package",
+        "match": "Japanese GameTDB ID"
+      }
+    ],
+    "official": []
+  },
+  {
+    "key": "wii-jp-2009-0036",
+    "platform": "wii",
+    "title": "□いアタマを○くする。Wii",
+    "english": null,
+    "release": "2009-04-29",
+    "format": "physical",
+    "publisher": "IEインスティテュート",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "wii-jp-2009-0037",
+    "platform": "wii",
+    "title": "実況パワフルメジャーリーグ2009",
+    "english": null,
+    "release": "2009-04-29",
+    "format": "physical",
+    "publisher": "コナミデジタルエンタテインメント",
+    "candidates": [
+      {
+        "url": "https://art.gametdb.com/wii/cover/JA/R4WJA4.png",
+        "source": "https://www.gametdb.com/Wii/R4WJA4",
+        "kind": "package",
+        "match": "Japanese GameTDB ID"
+      }
+    ],
+    "official": []
+  },
+  {
+    "key": "wii-jp-2009-0042",
+    "platform": "wii",
+    "title": "黄金の絆",
+    "english": null,
+    "release": "2009-05-28",
+    "format": "physical",
+    "publisher": "ジャレコ",
+    "candidates": [
+      {
+        "url": "https://art.gametdb.com/wii/cover/JA/RK7J0A.png",
+        "source": "https://www.gametdb.com/Wii/RK7J0A",
+        "kind": "package",
+        "match": "Japanese GameTDB ID"
+      }
+    ],
+    "official": []
+  },
+  {
+    "key": "wii-jp-2009-0044",
+    "platform": "wii",
+    "title": "Wiiであそぶ ちびロボ!",
+    "english": null,
+    "release": "2009-06-11",
+    "format": "physical",
+    "publisher": "任天堂",
+    "candidates": [
+      {
+        "url": "https://art.gametdb.com/wii/cover/JA/R24J01.png",
+        "source": "https://www.gametdb.com/Wii/R24J01",
+        "kind": "package",
+        "match": "Japanese GameTDB ID"
+      }
+    ],
+    "official": []
+  },
+  {
+    "key": "wii-jp-2009-0052",
+    "platform": "wii",
+    "title": "テレしばいWii",
+    "english": null,
+    "release": "2009-07-30",
+    "format": "physical",
+    "publisher": "コナミデジタルエンタテインメント",
+    "candidates": [
+      {
+        "url": "https://art.gametdb.com/wii/cover/JA/R4VJA4.png",
+        "source": "https://www.gametdb.com/Wii/R4VJA4",
+        "kind": "package",
+        "match": "Japanese GameTDB ID"
+      }
+    ],
+    "official": []
+  },
+  {
+    "key": "wii-jp-2009-0069",
+    "platform": "wii",
+    "title": "Hula Wii 楽しくフラを踊ろう!!",
+    "english": "Hula Wii: Tanoshiku Hula o Odorou!!",
+    "release": "2009-10-22",
+    "format": "physical",
+    "publisher": "マイルストーン",
+    "candidates": [
+      {
+        "url": "https://art.gametdb.com/wii/cover/JA/SH2JMS.png",
+        "source": "https://www.gametdb.com/Wii/SH2JMS",
+        "kind": "package",
+        "match": "Japanese GameTDB ID"
+      }
+    ],
+    "official": []
+  },
+  {
+    "key": "wii-jp-2009-0071",
+    "platform": "wii",
+    "title": "女番社長レナWii 猫社長、つかえる社員大募集。",
+    "english": "Sukeban Shachou Rena Wii: Neko Shachou, Tsukaeru Shain Daiboshuu.",
+    "release": "2009-10-22",
+    "format": "physical",
+    "publisher": "ジョルダン",
+    "candidates": [
+      {
+        "url": "https://art.gametdb.com/wii/cover/JA/R4YJ2M.png",
+        "source": "https://www.gametdb.com/Wii/R4YJ2M",
+        "kind": "package",
+        "match": "Japanese GameTDB ID"
+      }
+    ],
+    "official": []
+  },
+  {
+    "key": "wii-jp-2009-0075",
+    "platform": "wii",
+    "title": "マリオ&ソニック AT バンクーバーオリンピック",
+    "english": "Mario & Sonic at Vancouver Olympic",
+    "release": "2009-11-05",
+    "format": "physical",
+    "publisher": "任天堂",
+    "candidates": [
+      {
+        "url": "https://art.gametdb.com/wii/cover/JA/ROLJ01.png",
+        "source": "https://www.gametdb.com/Wii/ROLJ01",
+        "kind": "package",
+        "match": "Japanese GameTDB ID"
+      }
+    ],
+    "official": []
+  },
+  {
+    "key": "wii-jp-2009-0080",
+    "platform": "wii",
+    "title": "太鼓の達人Wii ドドーンと2代目!",
+    "english": "Taiko no Tatsujin Wii: Dodoon to 2-daime!",
+    "release": "2009-11-19",
+    "format": "physical",
+    "publisher": "バンダイナムコゲームス",
+    "candidates": [
+      {
+        "url": "https://art.gametdb.com/wii/cover/JA/S2TJAF.png",
+        "source": "https://www.gametdb.com/Wii/S2TJAF",
+        "kind": "package",
+        "match": "Japanese GameTDB ID"
+      }
+    ],
+    "official": []
+  },
+  {
+    "key": "wii-jp-2009-0082",
+    "platform": "wii",
+    "title": "NARUTO-ナルト-疾風伝 龍刃記",
+    "english": "Naruto Shippuuden: Ryuu Jin-ki",
+    "release": "2009-11-26",
+    "format": "physical",
+    "publisher": "タカラトミー",
+    "candidates": [
+      {
+        "url": "https://art.gametdb.com/wii/cover/JA/SN4JDA.png",
+        "source": "https://www.gametdb.com/Wii/SN4JDA",
+        "kind": "package",
+        "match": "Japanese GameTDB ID"
+      }
+    ],
+    "official": []
+  },
+  {
+    "key": "wii-jp-2009-0083",
+    "platform": "wii",
+    "title": "ぷよぷよ7",
+    "english": "Puyo Puyo 7",
+    "release": "2009-11-26",
+    "format": "physical",
+    "publisher": "セガ",
+    "candidates": [
+      {
+        "url": "https://art.gametdb.com/wii/cover/JA/RY4J8P.png",
+        "source": "https://www.gametdb.com/Wii/RY4J8P",
+        "kind": "package",
+        "match": "Japanese GameTDB ID"
+      }
+    ],
+    "official": []
+  },
+  {
+    "key": "wii-jp-2009-0084",
+    "platform": "wii",
+    "title": "桃太郎電鉄2010 戦国・維新のヒーロー大集合!の巻",
+    "english": "Momotarou Dentetsu 2010: Sengoku Ishin no Hero Daishuugou! no Maki",
+    "release": "2009-11-26",
+    "format": "physical",
+    "publisher": "ハドソン",
+    "candidates": [
+      {
+        "url": "https://art.gametdb.com/wii/cover/JA/SMTJ18.png",
+        "source": "https://www.gametdb.com/Wii/SMTJ18",
+        "kind": "package",
+        "match": "Japanese GameTDB ID"
+      }
+    ],
+    "official": []
+  },
+  {
+    "key": "wii-jp-2009-0085",
+    "platform": "wii",
+    "title": "カラオケJOYSOUND Wii DX",
+    "english": "Karaoke Joysound Wii DX",
+    "release": "2009-11-26",
+    "format": "physical",
+    "publisher": "ハドソン",
+    "candidates": [
+      {
+        "url": "https://art.gametdb.com/wii/cover/JA/SOKJ18.png",
+        "source": "https://www.gametdb.com/Wii/SOKJ18",
+        "kind": "package",
+        "match": "Japanese GameTDB ID"
+      }
+    ],
+    "official": []
+  },
+  {
+    "key": "wii-jp-2009-0087",
+    "platform": "wii",
+    "title": "アイソメトリック&カラテエクササイズ Wiiで骨盤Fitness",
+    "english": "Isometric & Karate Exercise: Wii de Kotsuban Fitness",
+    "release": "2009-12-03",
+    "format": "physical",
+    "publisher": "IEインスティテュート",
+    "candidates": [
+      {
+        "url": "https://art.gametdb.com/wii/cover/JA/SISJ0Q.png",
+        "source": "https://www.gametdb.com/Wii/SISJ0Q",
+        "kind": "package",
+        "match": "Japanese GameTDB ID"
+      }
+    ],
+    "official": []
+  },
+  {
+    "key": "wii-jp-2009-0095",
+    "platform": "wii",
+    "title": "闘真伝",
+    "english": "Toushinden",
+    "release": "2009-12-10",
+    "format": "physical",
+    "publisher": "タカラトミー",
+    "candidates": [
+      {
+        "url": "https://art.gametdb.com/wii/cover/JA/RO4JDA.png",
+        "source": "https://www.gametdb.com/Wii/RO4JDA",
+        "kind": "package",
+        "match": "Japanese GameTDB ID"
+      }
+    ],
+    "official": []
+  },
+  {
+    "key": "wii-jp-early-0001",
+    "platform": "wii",
+    "title": "クレヨンしんちゃん 最強家族カスカベキング うぃ〜",
+    "english": null,
+    "release": "2006-12-02",
+    "format": "physical",
+    "publisher": "バンプレスト",
+    "candidates": [
+      {
+        "url": "https://art.gametdb.com/wii/cover/JA/RC4JD9.png",
+        "source": "https://www.gametdb.com/Wii/RC4JD9",
+        "kind": "package",
+        "match": "Japanese GameTDB ID"
+      }
+    ],
+    "official": []
+  },
+  {
+    "key": "wii-jp-early-0017",
+    "platform": "wii",
+    "title": "実戦パチスロ・パチンコ必勝法!Sammy's Collection 北斗の拳 Wii",
+    "english": "Jissen Pachi-Slot Pachinko Hisshouhou! Sammy's Collection: Hokuto no Ken Wii",
+    "release": "2007-05-24",
+    "format": "physical",
+    "publisher": "セガ",
+    "candidates": [
+      {
+        "url": "https://art.gametdb.com/wii/cover/JA/RH7J8P.png",
+        "source": "https://www.gametdb.com/Wii/RH7J8P",
+        "kind": "package",
+        "match": "Japanese GameTDB ID"
+      }
+    ],
+    "official": []
+  },
+  {
+    "key": "wii-jp-early-0021",
+    "platform": "wii",
+    "title": "ネギま!? ネオ・パクティオーファイト!!",
+    "english": "Negima! Neo-Pactio Fight!!",
+    "release": "2007-06-14",
+    "format": "physical",
+    "publisher": "マーベラスインタラクティブ",
+    "candidates": [
+      {
+        "url": "https://art.gametdb.com/wii/cover/JA/RNGJ99.png",
+        "source": "https://www.gametdb.com/Wii/RNGJ99",
+        "kind": "package",
+        "match": "Japanese GameTDB ID"
+      }
+    ],
+    "official": []
+  },
+  {
+    "key": "wii-jp-early-0026",
+    "platform": "wii",
+    "title": "実況パワフルプロ野球Wii",
+    "english": "Jikkyou Powerful Pro Yakyuu Wii",
+    "release": "2007-07-19",
+    "format": "physical",
+    "publisher": "コナミデジタルエンタテインメント",
+    "candidates": [
+      {
+        "url": "https://art.gametdb.com/wii/cover/JA/RJPJA4.png",
+        "source": "https://www.gametdb.com/Wii/RJPJA4",
+        "kind": "package",
+        "match": "Japanese GameTDB ID"
+      }
+    ],
+    "official": []
+  },
+  {
+    "key": "wii-jp-early-0027",
+    "platform": "wii",
+    "title": "桃太郎電鉄16 北海道大移動の巻!",
+    "english": "Momotarou Dentetsu 16: Hokkaido Daiidou no Maki!",
+    "release": "2007-07-19",
+    "format": "physical",
+    "publisher": "ハドソン",
+    "candidates": [
+      {
+        "url": "https://art.gametdb.com/wii/cover/JA/RMTJ18.png",
+        "source": "https://www.gametdb.com/Wii/RMTJ18",
+        "kind": "package",
+        "match": "Japanese GameTDB ID"
+      }
+    ],
+    "official": []
+  },
+  {
+    "key": "wii-jp-early-0030",
+    "platform": "wii",
+    "title": "ぷよぷよ! Puyopuyo 15th anniversary",
+    "english": null,
+    "release": "2007-07-26",
+    "format": "physical",
+    "publisher": "セガ",
+    "candidates": [
+      {
+        "url": "https://art.gametdb.com/wii/cover/JA/RPUJ8P.png",
+        "source": "https://www.gametdb.com/Wii/RPUJ8P",
+        "kind": "package",
+        "match": "Japanese GameTDB ID"
+      }
+    ],
+    "official": []
+  },
+  {
+    "key": "wii-jp-early-0040",
+    "platform": "wii",
+    "title": "バスフィッシングWii 〜ロクマル伝説〜",
+    "english": null,
+    "release": "2007-09-27",
+    "format": "physical",
+    "publisher": "アークシステムワークス",
+    "candidates": [
+      {
+        "url": "https://art.gametdb.com/wii/cover/JA/RXPJJF.png",
+        "source": "https://www.gametdb.com/Wii/RXPJJF",
+        "kind": "package",
+        "match": "Japanese GameTDB ID"
+      }
+    ],
+    "official": []
+  },
+  {
+    "key": "wii-jp-early-0041",
+    "platform": "wii",
+    "title": "ぼくとシムのまち",
+    "english": "Boku to Sim no Machi",
+    "release": "2007-09-27",
+    "format": "physical",
+    "publisher": "エレクトロニック・アーツ",
+    "candidates": [
+      {
+        "url": "https://art.gametdb.com/wii/cover/JA/RSIJ13.png",
+        "source": "https://www.gametdb.com/Wii/RSIJ13",
+        "kind": "package",
+        "match": "Japanese GameTDB ID"
+      }
+    ],
+    "official": []
+  },
+  {
+    "key": "wii-jp-early-0043",
+    "platform": "wii",
+    "title": "実況パワフルメジャーリーグ2 Wii",
+    "english": "Jikkyou Powerful Major League 2 Wii",
+    "release": "2007-10-04",
+    "format": "physical",
+    "publisher": "コナミデジタルエンタテインメント",
+    "candidates": [
+      {
+        "url": "https://art.gametdb.com/wii/cover/JA/RPMJA4.png",
+        "source": "https://www.gametdb.com/Wii/RPMJA4",
+        "kind": "package",
+        "match": "Japanese GameTDB ID"
+      }
+    ],
+    "official": []
+  },
+  {
+    "key": "wii-jp-early-0048",
+    "platform": "wii",
+    "title": "SIMPLE Wiiシリーズ Vol.1 THE みんなでカート・レース",
+    "english": "Simple Wii Series Vol. 1: The Minna de Kart Race",
+    "release": "2007-10-25",
+    "format": "physical",
+    "publisher": "ディースリー・パブリッシャー",
+    "candidates": [
+      {
+        "url": "https://art.gametdb.com/wii/cover/JA/RZ2JG9.png",
+        "source": "https://www.gametdb.com/Wii/RZ2JG9",
+        "kind": "package",
+        "match": "Japanese GameTDB ID"
+      }
+    ],
+    "official": []
+  },
+  {
+    "key": "wii-jp-early-0049",
+    "platform": "wii",
+    "title": "SIMPLE Wiiシリーズ Vol.2 THE みんなでバス釣り大会",
+    "english": "Simple Wii Series Vol. 2: The Minna de Bass Tsuri Taikai",
+    "release": "2007-10-25",
+    "format": "physical",
+    "publisher": "ディースリー・パブリッシャー",
+    "candidates": [
+      {
+        "url": "https://art.gametdb.com/wii/cover/JA/RZ3JG9.png",
+        "source": "https://www.gametdb.com/Wii/RZ3JG9",
+        "kind": "package",
+        "match": "Japanese GameTDB ID"
+      }
+    ],
+    "official": []
+  },
+  {
+    "key": "wii-jp-early-0056",
+    "platform": "wii",
+    "title": "ゲゲゲの鬼太郎 妖怪大運動会",
+    "english": "Gegege no Kitarou: Youkai Daiundoukai",
+    "release": "2007-11-22",
+    "format": "physical",
+    "publisher": "バンダイナムコゲームス",
+    "candidates": [
+      {
+        "url": "https://art.gametdb.com/wii/cover/JA/RGGJAF.png",
+        "source": "https://www.gametdb.com/Wii/RGGJAF",
+        "kind": "package",
+        "match": "Japanese GameTDB ID"
+      }
+    ],
+    "official": []
+  },
+  {
+    "key": "wii-jp-early-0057",
+    "platform": "wii",
+    "title": "戦国BASARA2 英雄外伝(HEROES) ダブルパック",
+    "english": null,
+    "release": "2007-11-29",
+    "format": "physical",
+    "publisher": "カプコン",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "wii-jp-early-0058",
+    "platform": "wii",
+    "title": "NARUTO -ナルト- 疾風伝 激闘忍者大戦!EX2",
+    "english": "Naruto Shippuuden: Gekitou Ninja Taisen! EX2",
+    "release": "2007-11-29",
+    "format": "physical",
+    "publisher": "タカラトミー",
+    "candidates": [
+      {
+        "url": "https://art.gametdb.com/wii/cover/JA/RNYJDA.png",
+        "source": "https://www.gametdb.com/Wii/RNYJDA",
+        "kind": "package",
+        "match": "Japanese GameTDB ID"
+      }
+    ],
+    "official": []
+  },
+  {
+    "key": "wii-jp-early-0068",
+    "platform": "wii",
+    "title": "プチコプターWii アドベンチャーフライト",
+    "english": "Petit Copter Wii: Adventure Flight",
+    "release": "2007-12-13",
+    "format": "physical",
+    "publisher": "アークシステムワークス",
+    "candidates": [
+      {
+        "url": "https://art.gametdb.com/wii/cover/JA/RGCJJF.png",
+        "source": "https://www.gametdb.com/Wii/RGCJJF",
+        "kind": "package",
+        "match": "Japanese GameTDB ID"
+      }
+    ],
+    "official": []
+  },
+  {
+    "key": "wii-jp-early-0070",
+    "platform": "wii",
+    "title": "上海",
+    "english": "Shanghai",
+    "release": "2007-12-13",
+    "format": "physical",
+    "publisher": "サクセス",
+    "candidates": [
+      {
+        "url": "https://art.gametdb.com/wii/cover/JA/RS8J8N.png",
+        "source": "https://www.gametdb.com/Wii/RS8J8N",
+        "kind": "package",
+        "match": "Japanese GameTDB ID"
+      }
+    ],
+    "official": []
+  },
+  {
+    "key": "wii-jp-early-0071",
+    "platform": "wii",
+    "title": "チョコボの不思議なダンジョン 時忘れの迷宮",
+    "english": "Chocobo no Fushigi na Dungeon: Toki-wasure no Meikyuu",
+    "release": "2007-12-13",
+    "format": "physical",
+    "publisher": "スクウェア・エニックス",
+    "candidates": [
+      {
+        "url": "https://art.gametdb.com/wii/cover/JA/R7FJGD.png",
+        "source": "https://www.gametdb.com/Wii/R7FJGD",
+        "kind": "package",
+        "match": "Japanese GameTDB ID"
+      }
+    ],
+    "official": []
+  },
+  {
+    "key": "wii-jp-early-0075",
+    "platform": "wii",
+    "title": "実況パワフルプロ野球Wii決定版",
+    "english": "Jikkyou Powerful Pro Yakyuu Wii: Ketteiban",
+    "release": "2007-12-20",
+    "format": "physical",
+    "publisher": "コナミデジタルエンタテインメント",
+    "candidates": [
+      {
+        "url": "https://art.gametdb.com/wii/cover/JA/RPZJA4.png",
+        "source": "https://www.gametdb.com/Wii/RPZJA4",
+        "kind": "package",
+        "match": "Japanese GameTDB ID"
+      }
+    ],
+    "official": []
+  },
+  {
+    "key": "wii-jp-early-0083",
+    "platform": "wii",
+    "title": "人生ゲームWii",
+    "english": null,
+    "release": "2007-12-27",
+    "format": "physical",
+    "publisher": "タカラトミー",
+    "candidates": [
+      {
+        "url": "https://art.gametdb.com/wii/cover/JA/RJGJDA.png",
+        "source": "https://www.gametdb.com/Wii/RJGJDA",
+        "kind": "package",
+        "match": "Japanese GameTDB ID"
+      }
+    ],
+    "official": []
+  },
+  {
+    "key": "wii-jp-early-0084",
+    "platform": "wii",
+    "title": "SIMPLE Wiiシリーズ Vol.3 遊んで覚える THE パーティー・カジノ",
+    "english": null,
+    "release": "2007-12-27",
+    "format": "physical",
+    "publisher": "ディースリー・パブリッシャー",
+    "candidates": [
+      {
+        "url": "https://art.gametdb.com/wii/cover/JA/RZ4JG9.png",
+        "source": "https://www.gametdb.com/Wii/RZ4JG9",
+        "kind": "package",
+        "match": "Japanese GameTDB ID"
+      }
+    ],
+    "official": []
+  },
+  {
+    "key": "wii-jp-early-0085",
+    "platform": "wii",
+    "title": "SIMPLE Wiiシリーズ Vol.4 誰でも遊べる THE シューティング・アクション",
+    "english": null,
+    "release": "2007-12-27",
+    "format": "physical",
+    "publisher": "ディースリー・パブリッシャー",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "wii-jp-early-0086",
+    "platform": "wii",
+    "title": "アニメスロットレボリューション パチスロ「機動戦士ガンダムII 〜哀・戦士編〜」",
+    "english": null,
+    "release": "2007-12-27",
+    "format": "physical",
+    "publisher": "バンダイナムコゲームス",
+    "candidates": [
+      {
+        "url": "https://art.gametdb.com/wii/cover/JA/RGPJAF.png",
+        "source": "https://www.gametdb.com/Wii/RGPJAF",
+        "kind": "package",
+        "match": "Japanese GameTDB ID"
+      }
+    ],
+    "official": []
+  },
+  {
+    "key": "wii-jp-early-0088",
+    "platform": "wii",
+    "title": "財団法人日本漢字能力検定協会公認 漢検Wii 〜漢字王決定戦〜",
+    "english": null,
+    "release": "2007-12-27",
+    "format": "physical",
+    "publisher": "ロケットカンパニー",
+    "candidates": [
+      {
+        "url": "https://art.gametdb.com/wii/cover/JA/RKNJ2N.png",
+        "source": "https://www.gametdb.com/Wii/RKNJ2N",
+        "kind": "package",
+        "match": "Japanese GameTDB ID"
+      }
+    ],
+    "official": []
+  },
+  {
+    "key": "wii-jp-late-0020",
+    "platform": "wii",
+    "title": "ウイニングイレブン プレーメーカー2010 蒼き侍の挑戦",
+    "english": null,
+    "release": "2010-05-20",
+    "format": "physical",
+    "publisher": "コナミデジタルエンタテインメント",
+    "candidates": [
+      {
+        "url": "https://art.gametdb.com/wii/cover/JA/SJWJA4.png",
+        "source": "https://www.gametdb.com/Wii/SJWJA4",
+        "kind": "package",
+        "match": "Japanese GameTDB ID"
+      }
+    ],
+    "official": []
+  },
+  {
+    "key": "wii-jp-late-0040",
+    "platform": "wii",
+    "title": "アンパンマン にこにこパーティ",
+    "english": "Anpanman Niko Niko Party",
+    "release": "2010-11-25",
+    "format": "physical",
+    "publisher": "アガツマ・エンタテインメント",
+    "candidates": [
+      {
+        "url": "https://art.gametdb.com/wii/cover/JA/R88J2L.png",
+        "source": "https://www.gametdb.com/Wii/R88J2L",
+        "kind": "package",
+        "match": "Japanese GameTDB ID"
+      }
+    ],
+    "official": []
+  },
+  {
+    "key": "wii-jp-late-0041",
+    "platform": "wii",
+    "title": "仮面ライダー クライマックスヒーローズ オーズ",
+    "english": "Kamen Rider: Climax Heroes OOO",
+    "release": "2010-12-02",
+    "format": "physical",
+    "publisher": "バンダイナムコゲームス",
+    "candidates": [
+      {
+        "url": "https://art.gametdb.com/wii/cover/JA/SCMJAF.png",
+        "source": "https://www.gametdb.com/Wii/SCMJAF",
+        "kind": "package",
+        "match": "Japanese GameTDB ID"
+      }
+    ],
+    "official": []
+  },
+  {
+    "key": "wii-jp-late-0045",
+    "platform": "wii",
+    "title": "カラオケJOYSOUND Wii SUPER DX ひとりでみんなで歌い放題!",
+    "english": null,
+    "release": "2010-12-09",
+    "format": "physical",
+    "publisher": "ハドソン",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "wii-jp-late-0048",
+    "platform": "wii",
+    "title": "シェイプボクシング2 Wiiでエンジョイダイエット!",
+    "english": "Shape Boxing 2: Wii de Enjoy Diet!",
+    "release": "2010-12-16",
+    "format": "physical",
+    "publisher": "ロケットカンパニー",
+    "candidates": [
+      {
+        "url": "https://art.gametdb.com/wii/cover/JA/SHIJ2N.png",
+        "source": "https://www.gametdb.com/Wii/SHIJ2N",
+        "kind": "package",
+        "match": "Japanese GameTDB ID"
+      }
+    ],
+    "official": []
+  },
+  {
+    "key": "wii-jp-late-0050",
+    "platform": "wii",
+    "title": "モムチャンダイエットWii フィギュアロビクスbyチョン・ダヨン",
+    "english": "Momjjang Diet Wii: Figurobics by Jung Da-yeon",
+    "release": "2010-12-23",
+    "format": "physical",
+    "publisher": "IEインスティテュート",
+    "candidates": [
+      {
+        "url": "https://art.gametdb.com/wii/cover/JA/SMMJ0Q.png",
+        "source": "https://www.gametdb.com/Wii/SMMJ0Q",
+        "kind": "package",
+        "match": "Japanese GameTDB ID"
+      }
+    ],
+    "official": []
+  },
+  {
+    "key": "wii-jp-late-0053",
+    "platform": "wii",
+    "title": "戦国無双3 猛将伝",
+    "english": "Sengoku Musou 3: Moushouden",
+    "release": "2011-02-10",
+    "format": "physical",
+    "publisher": "コーエーテクモゲームス",
+    "candidates": [
+      {
+        "url": "https://art.gametdb.com/wii/cover/JA/S5QJC8.png",
+        "source": "https://www.gametdb.com/Wii/S5QJC8",
+        "kind": "package",
+        "match": "Japanese GameTDB ID"
+      }
+    ],
+    "official": []
+  },
+  {
+    "key": "wii-jp-late-0064",
+    "platform": "wii",
+    "title": "スーパー戦隊バトル レンジャークロス",
+    "english": null,
+    "release": "2011-09-08",
+    "format": "physical",
+    "publisher": "バンダイナムコゲームス",
+    "candidates": [
+      {
+        "url": "https://art.gametdb.com/wii/cover/JA/SRJJAF.png",
+        "source": "https://www.gametdb.com/Wii/SRJJAF",
+        "kind": "package",
+        "match": "Japanese GameTDB ID"
+      }
+    ],
+    "official": []
+  },
+  {
+    "key": "wii-jp-late-0066",
+    "platform": "wii",
+    "title": "チャンピオンジョッキー:ギャロップレーサー&ジーワンジョッキー",
+    "english": null,
+    "release": "2011-09-22",
+    "format": "physical",
+    "publisher": "コーエーテクモゲームス",
+    "candidates": [
+      {
+        "url": "https://art.gametdb.com/wii/cover/JA/SGKJC8.png",
+        "source": "https://www.gametdb.com/Wii/SGKJC8",
+        "kind": "package",
+        "match": "Japanese GameTDB ID"
+      }
+    ],
+    "official": []
+  },
+  {
+    "key": "wii-jp-late-0069",
+    "platform": "wii",
+    "title": "戦国BASARA3 宴",
+    "english": null,
+    "release": "2011-11-10",
+    "format": "physical",
+    "publisher": "カプコン",
+    "candidates": [
+      {
+        "url": "https://art.gametdb.com/wii/cover/JA/S3HJ08.png",
+        "source": "https://www.gametdb.com/Wii/S3HJ08",
+        "kind": "package",
+        "match": "Japanese GameTDB ID"
+      }
+    ],
+    "official": []
+  },
+  {
+    "key": "wii-jp-late-0070",
+    "platform": "wii",
+    "title": "太鼓の達人 Wii 決定版",
+    "english": null,
+    "release": "2011-11-23",
+    "format": "physical",
+    "publisher": "バンダイナムコゲームス",
+    "candidates": [
+      {
+        "url": "https://art.gametdb.com/wii/cover/JA/STJJAF.png",
+        "source": "https://www.gametdb.com/Wii/STJJAF",
+        "kind": "package",
+        "match": "Japanese GameTDB ID"
+      }
+    ],
+    "official": []
+  },
+  {
+    "key": "wii-jp-late-0072",
+    "platform": "wii",
+    "title": "仮面ライダー クライマックスヒーローズ フォーゼ",
+    "english": null,
+    "release": "2011-12-01",
+    "format": "physical",
+    "publisher": "バンダイナムコゲームス",
+    "candidates": [
+      {
+        "url": "https://art.gametdb.com/wii/cover/JA/S7CJAF.png",
+        "source": "https://www.gametdb.com/Wii/S7CJAF",
+        "kind": "package",
+        "match": "Japanese GameTDB ID"
+      }
+    ],
+    "official": []
+  },
+  {
+    "key": "wii-jp-late-0076",
+    "platform": "wii",
+    "title": "いっしょに遊ぼう! ドリームテーマパーク",
+    "english": null,
+    "release": "2011-12-15",
+    "format": "physical",
+    "publisher": "バンダイナムコゲームス",
+    "candidates": [
+      {
+        "url": "https://art.gametdb.com/wii/cover/JA/SFDJAF.png",
+        "source": "https://www.gametdb.com/Wii/SFDJAF",
+        "kind": "package",
+        "match": "Japanese GameTDB ID"
+      }
+    ],
+    "official": []
+  },
+  {
+    "key": "wii-jp-late-0078",
+    "platform": "wii",
+    "title": "ドラゴンクエストX 目覚めし五つの種族 オンライン",
+    "english": null,
+    "release": "2012-08-02",
+    "format": "physical",
+    "publisher": "スクウェア・エニックス",
+    "candidates": [
+      {
+        "url": "https://art.gametdb.com/wii/cover/JA/S4MJGD.png",
+        "source": "https://www.gametdb.com/Wii/S4MJGD",
+        "kind": "package",
+        "match": "Japanese GameTDB ID"
+      }
+    ],
+    "official": []
+  },
+  {
+    "key": "wii-jp-late-0080",
+    "platform": "wii",
+    "title": "仮面ライダー 超クライマックスヒーローズ",
+    "english": null,
+    "release": "2012-11-29",
+    "format": "physical",
+    "publisher": "バンダイナムコゲームス",
+    "candidates": [
+      {
+        "url": "https://art.gametdb.com/wii/cover/JA/SKHJAF.png",
+        "source": "https://www.gametdb.com/Wii/SKHJAF",
+        "kind": "package",
+        "match": "Japanese GameTDB ID"
+      }
+    ],
+    "official": []
+  },
+  {
+    "key": "wii-jp-late-0083",
+    "platform": "wii",
+    "title": "プリキュアオールスターズ ぜんいんしゅうごう☆レッツダンス!",
+    "english": null,
+    "release": "2013-03-28",
+    "format": "physical",
+    "publisher": "バンダイナムコゲームス",
+    "candidates": [
+      {
+        "url": "https://art.gametdb.com/wii/cover/JA/SX6JAF.png",
+        "source": "https://www.gametdb.com/Wii/SX6JAF",
+        "kind": "package",
+        "match": "Japanese GameTDB ID"
+      }
+    ],
+    "official": []
+  },
+  {
+    "key": "wii-jp-late-0086",
+    "platform": "wii",
+    "title": "ドラゴンクエストX 眠れる勇者と導きの盟友 オンライン",
+    "english": null,
+    "release": "2013-12-05",
+    "format": "physical",
+    "publisher": "スクウェア・エニックス",
+    "candidates": [
+      {
+        "url": "https://art.gametdb.com/wii/cover/JA/S4SJGD.png",
+        "source": "https://www.gametdb.com/Wii/S4SJGD",
+        "kind": "package",
+        "match": "Japanese GameTDB ID"
+      }
+    ],
+    "official": []
+  },
+  {
+    "key": "wii-jp-late-0087",
+    "platform": "wii",
+    "title": "ドラゴンクエストX オールインワンパッケージ",
+    "english": null,
+    "release": "2014-08-07",
+    "format": "physical",
+    "publisher": "スクウェア・エニックス",
+    "candidates": [
+      {
+        "url": "https://art.gametdb.com/wii/cover/JA/S6TJGD.png",
+        "source": "https://www.gametdb.com/Wii/S6TJGD",
+        "kind": "package",
+        "match": "Japanese GameTDB ID"
+      }
+    ],
+    "official": []
+  },
+  {
+    "key": "wii-jp-late-0088",
+    "platform": "wii",
+    "title": "ドラゴンクエストX いにしえの竜の伝承 オンライン",
+    "english": null,
+    "release": "2015-04-30",
+    "format": "physical",
+    "publisher": "スクウェア・エニックス",
+    "candidates": [
+      {
+        "url": "https://art.gametdb.com/wii/cover/JA/SDQJGD.png",
+        "source": "https://www.gametdb.com/Wii/SDQJGD",
+        "kind": "package",
+        "match": "Japanese GameTDB ID"
+      }
+    ],
+    "official": []
+  },
+  {
+    "key": "wiiu-curated-0012",
+    "platform": "wiiu",
+    "title": "三國志12",
+    "english": "Sangokushi 12",
+    "release": "2012-12-13",
+    "format": "디스크",
+    "publisher": "Koei Tecmo",
+    "candidates": [
+      {
+        "url": "https://art.gametdb.com/wiiu/cover/JA/AG9JC8.png",
+        "source": "https://www.gametdb.com/WiiU/AG9JC8",
+        "kind": "package",
+        "match": "Existing matched Japanese GameTDB ID"
+      },
+      {
+        "url": "https://art.gametdb.com/wiiu/cover/JA/AG9JC8.jpg",
+        "source": "https://www.gametdb.com/WiiU/AG9JC8",
+        "kind": "package",
+        "match": "Existing matched Japanese GameTDB ID"
+      }
+    ],
+    "official": []
+  },
+  {
+    "key": "wiiu-curated-0014",
+    "platform": "wiiu",
+    "title": "スポーツコネクション",
+    "english": "Sports Connection",
+    "release": "2012-12-20",
+    "format": "디스크",
+    "publisher": "Ubisoft",
+    "candidates": [
+      {
+        "url": "https://art.gametdb.com/wiiu/cover/JA/ASPJ41.png",
+        "source": "https://www.gametdb.com/WiiU/ASPJ41",
+        "kind": "package",
+        "match": "Existing matched Japanese GameTDB ID"
+      },
+      {
+        "url": "https://art.gametdb.com/wiiu/cover/JA/ASPJ41.jpg",
+        "source": "https://www.gametdb.com/WiiU/ASPJ41",
+        "kind": "package",
+        "match": "Existing matched Japanese GameTDB ID"
+      }
+    ],
+    "official": []
+  },
+  {
+    "key": "wiiu-curated-0018",
+    "platform": "wiiu",
+    "title": "ニード・フォー・スピード モスト・ウォンテッド U",
+    "english": "Need for Speed: Most Wanted U: A Criterion Game",
+    "release": "2013-03-20",
+    "format": "디스크",
+    "publisher": "Electronic Arts",
+    "candidates": [
+      {
+        "url": "https://art.gametdb.com/wiiu/cover/JA/ANSJ13.png",
+        "source": "https://www.gametdb.com/WiiU/ANSJ13",
+        "kind": "package",
+        "match": "Existing matched Japanese GameTDB ID"
+      },
+      {
+        "url": "https://art.gametdb.com/wiiu/cover/JA/ANSJ13.jpg",
+        "source": "https://www.gametdb.com/WiiU/ANSJ13",
+        "kind": "package",
+        "match": "Existing matched Japanese GameTDB ID"
+      }
+    ],
+    "official": []
+  },
+  {
+    "key": "wiiu-curated-0025",
+    "platform": "wiiu",
+    "title": "スカイランダーズ スパイロの大冒険",
+    "english": "Skylanders: Spyro's Adventure",
+    "release": "2013-07-12",
+    "format": "디스크",
+    "publisher": "Square Enix",
+    "candidates": [
+      {
+        "url": "https://art.gametdb.com/wiiu/cover/JA/AS7JGD.png",
+        "source": "https://www.gametdb.com/WiiU/AS7JGD",
+        "kind": "package",
+        "match": "Existing matched Japanese GameTDB ID"
+      },
+      {
+        "url": "https://art.gametdb.com/wiiu/cover/JA/AS7JGD.jpg",
+        "source": "https://www.gametdb.com/WiiU/AS7JGD",
+        "kind": "package",
+        "match": "Existing matched Japanese GameTDB ID"
+      }
+    ],
+    "official": []
+  },
+  {
+    "key": "wiiu-curated-0032",
+    "platform": "wiiu",
+    "title": "スプリンターセル ブラックリスト",
+    "english": "Tom Clancy's Splinter Cell: Blacklist",
+    "release": "2013-09-05",
+    "format": "디스크",
+    "publisher": "Ubisoft",
+    "candidates": [
+      {
+        "url": "https://art.gametdb.com/wiiu/cover/JA/AS9J41.png",
+        "source": "https://www.gametdb.com/WiiU/AS9J41",
+        "kind": "package",
+        "match": "Existing matched Japanese GameTDB ID"
+      },
+      {
+        "url": "https://art.gametdb.com/wiiu/cover/JA/AS9J41.jpg",
+        "source": "https://www.gametdb.com/WiiU/AS9J41",
+        "kind": "package",
+        "match": "Existing matched Japanese GameTDB ID"
+      }
+    ],
+    "official": []
+  },
+  {
+    "key": "wiiu-curated-0034",
+    "platform": "wiiu",
+    "title": "三國志12 with パワーアップキット",
+    "english": "Sangokushi 12 with Power-Up Kit",
+    "release": "2013-09-26",
+    "format": "디스크",
+    "publisher": "Koei Tecmo",
+    "candidates": [
+      {
+        "url": "https://art.gametdb.com/wiiu/cover/JA/APUJC8.png",
+        "source": "https://www.gametdb.com/WiiU/APUJC8",
+        "kind": "package",
+        "match": "Existing matched Japanese GameTDB ID"
+      },
+      {
+        "url": "https://art.gametdb.com/wiiu/cover/JA/APUJC8.jpg",
+        "source": "https://www.gametdb.com/WiiU/APUJC8",
+        "kind": "package",
+        "match": "Existing matched Japanese GameTDB ID"
+      }
+    ],
+    "official": []
+  },
+  {
+    "key": "wiiu-curated-0048",
+    "platform": "wiiu",
+    "title": "モンスターハンター フロンティアG",
+    "english": null,
+    "release": "2013-12-11",
+    "format": "디스크",
+    "publisher": "Capcom",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "wiiu-curated-0066",
+    "platform": "wiiu",
+    "title": "太鼓の達人 特盛り！",
+    "english": "Taiko no Tatsujin: Tokumori!",
+    "release": "2014-11-20",
+    "format": "디스크",
+    "publisher": "Bandai Namco",
+    "candidates": [
+      {
+        "url": "https://art.gametdb.com/wiiu/cover/JA/BT9JAF.png",
+        "source": "https://www.gametdb.com/WiiU/BT9JAF",
+        "kind": "package",
+        "match": "Existing matched Japanese GameTDB ID"
+      },
+      {
+        "url": "https://art.gametdb.com/wiiu/cover/JA/BT9JAF.jpg",
+        "source": "https://www.gametdb.com/WiiU/BT9JAF",
+        "kind": "package",
+        "match": "Existing matched Japanese GameTDB ID"
+      }
+    ],
+    "official": []
+  },
+  {
+    "key": "wiiu-curated-0075",
+    "platform": "wiiu",
+    "title": "マリオvs.ドンキーコング みんなでミニランド",
+    "english": null,
+    "release": "2015-03-19",
+    "format": "디스크",
+    "publisher": "Nintendo",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "wiiu-curated-0088",
+    "platform": "wiiu",
+    "title": "太鼓の達人 あつめて★ともだち大作戦！",
+    "english": "Taiko no Tatsujin: Atsumete Tomodachi Daisakusen!",
+    "release": "2015-11-26",
+    "format": "디스크",
+    "publisher": "Bandai Namco",
+    "candidates": [
+      {
+        "url": "https://art.gametdb.com/wiiu/cover/JA/BT3JAF.png",
+        "source": "https://www.gametdb.com/WiiU/BT3JAF",
+        "kind": "package",
+        "match": "Existing matched Japanese GameTDB ID"
+      },
+      {
+        "url": "https://art.gametdb.com/wiiu/cover/JA/BT3JAF.jpg",
+        "source": "https://www.gametdb.com/WiiU/BT3JAF",
+        "kind": "package",
+        "match": "Existing matched Japanese GameTDB ID"
+      }
+    ],
+    "official": []
+  },
+  {
+    "key": "wiiu-jp-bayonetta-bundled",
+    "platform": "wiiu",
+    "title": "ベヨネッタ",
+    "english": "Bayonetta",
+    "release": "2014-09-20",
+    "format": "다운로드 / 동봉 디스크",
+    "publisher": "Nintendo",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "wiiu-jp-core-dl-002-0001",
+    "platform": "wiiu",
+    "title": "ポケモンスクランブル U",
+    "english": null,
+    "release": "2013-04-24",
+    "format": "다운로드",
+    "publisher": "株式会社ポケモン",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "wiiu-jp-core-dl-002-0002",
+    "platform": "wiiu",
+    "title": "絵心教室 スケッチ",
+    "english": null,
+    "release": "2013-08-08",
+    "format": "다운로드",
+    "publisher": "任天堂",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "wiiu-jp-core-dl-002-0003",
+    "platform": "wiiu",
+    "title": "ファミコンリミックス",
+    "english": null,
+    "release": "2013-12-19",
+    "format": "다운로드",
+    "publisher": "任天堂",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "wiiu-jp-core-dl-002-0004",
+    "platform": "wiiu",
+    "title": "Dr.LUIGI & 細菌撲滅",
+    "english": null,
+    "release": "2014-01-15",
+    "format": "다운로드",
+    "publisher": "任天堂",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "wiiu-jp-core-dl-002-0005",
+    "platform": "wiiu",
+    "title": "ファミコンリミックス2",
+    "english": null,
+    "release": "2014-04-24",
+    "format": "다운로드",
+    "publisher": "任天堂",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "wiiu-jp-core-dl-002-0006",
+    "platform": "wiiu",
+    "title": "引ク押ス ワールド",
+    "english": null,
+    "release": "2014-06-19",
+    "format": "다운로드",
+    "publisher": "任天堂",
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "wiiu-jp-dl-0001",
+    "platform": "wiiu",
+    "title": "Tiny Thief（タイニーシーフ）",
+    "english": null,
+    "release": "2015-11-13",
+    "format": "다운로드",
+    "publisher": null,
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "wiiu-jp-dl-0002",
+    "platform": "wiiu",
+    "title": "Year Walk（イヤーウォーク） 最後の啓示",
+    "english": null,
+    "release": "2015-11-13",
+    "format": "다운로드",
+    "publisher": null,
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "wiiu-jp-dl-0003",
+    "platform": "wiiu",
+    "title": "Swords & Soldiers（ソード アンド ソルジャーズ）",
+    "english": null,
+    "release": "2015-11-13",
+    "format": "다운로드",
+    "publisher": null,
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "wiiu-jp-dl-0004",
+    "platform": "wiiu",
+    "title": "Swords & Soldiers II（ソード アンド ソルジャーズ II）",
+    "english": null,
+    "release": "2015-12-09",
+    "format": "다운로드",
+    "publisher": null,
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "wiiu-jp-dl-0005",
+    "platform": "wiiu",
+    "title": "Little Inferno（リトル インフェルノ）",
+    "english": null,
+    "release": "2015-04-02",
+    "format": "다운로드",
+    "publisher": null,
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "wiiu-jp-dl-0006",
+    "platform": "wiiu",
+    "title": "THE SWAPPER（ザ・スワッパー）",
+    "english": null,
+    "release": "2015-04-02",
+    "format": "다운로드",
+    "publisher": null,
+    "candidates": [],
+    "official": []
+  },
+  {
+    "key": "wiiu-jp-dl-0007",
+    "platform": "wiiu",
+    "title": "TRINE 2（トライン 2） 三つの力と不可思議の森",
+    "english": null,
+    "release": "2014-01-22",
+    "format": "다운로드",
+    "publisher": null,
+    "candidates": [],
+    "official": []
+  }
+]
