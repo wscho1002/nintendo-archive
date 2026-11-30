@@ -1,6 +1,6 @@
 # Korean cover audit backlog — 2026-12-01 final pass
 
-112 editions without a Korean cover URL. A master cover is a display fallback only; do not count it as region-verified. Image URL association does not certify live browser loading.
+111 editions without a Korean cover URL. A master cover is a display fallback only; do not count it as region-verified. Image URL association does not certify live browser loading.
 
 | Platform | Source key | Title | Edition | Fallback | Source |
 |---|---|---|---|---|---|
@@ -45,7 +45,6 @@
 | ds | kr-ds-bulk2-095 | 짱구는 못말려 부리부리 떡잎마을 대모험! | 한국 정발판 | master cover available | https://ko.wikipedia.org/wiki/닌텐도_DS의_게임_목록 |
 | ds | kr-ds-bulk2-090 | 짱구는 못말려 원 플러스 원! 쇼크성랜드 대결전!! | 한국 정발판 | master cover available | https://ko.wikipedia.org/wiki/닌텐도_DS의_게임_목록 |
 | ds | kr-ds-bulk2-094 | 파워레인저 캡틴 포스 변신! 35전대! | 한국 정발판 | master cover available | https://ko.wikipedia.org/wiki/닌텐도_DS의_게임_목록 |
-| ds | kr-ds-bulk2-009 | 한국인의 상식력 DS | 한국 정발판 | no master cover | https://ko.wikipedia.org/wiki/닌텐도_DS의_게임_목록 |
 | switch | kr-switch-jp-core-0002 | 1-2-Switch | 한국 정발판 | master cover available | https://www.namu.moe/w/Nintendo%20Switch/게임%20목록/정식%20발매 |
 | switch | kr-bulk4-switch-jp-core-0022 | Captain Toad: Treasure Tracker | 한국 정발판 | master cover available | https://www.nintendo.com/kr/software/switch?sftab=package&spage=26 |
 | switch | kr-bulk3-switch-jp-core-0096 | Everybody 1-2-Switch!(에브리바디 원 투 스위치) | 한국 정발판 | master cover available | https://www.nintendo.com/kr/switch/argta/products/soft.html |
