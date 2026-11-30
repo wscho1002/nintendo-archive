@@ -1,0 +1,20 @@
+-- Korean retail cover art visually checked for Korean rating label and matching game/platform.
+with v(k,u,s) as(values ('kr-switch-jp-core-0015','https://i.ebayimg.com/images/g/aIMAAOSwQ49g65fk/s-l1200.jpg','https://www.ebay.com/itm/393438021047'),
+('kr-switch-jp-core-0111','https://image.yes24.com/goods/138954299/XL','https://www.yes24.com/product/goods/138954299'),
+('kr-switch-jp-core-0041','https://sitem.ssgcdn.com/52/58/76/item/1000036765852_i1_750.jpg','https://www.ssg.com/item/itemView.ssg?itemId=1000036765852'),
+('kr-switch-jp-core-0084','https://i.ebayimg.com/images/g/1ekAAOSwOZxjGgCf/s-l1200.jpg','https://www.ebay.com/itm/394234485725'),
+('kr-switch-jp-core-0097','https://mstatic1.e-himart.co.kr/contents/goods/00/20/63/19/50/0020631950__HAC-P-AMPYA-KOR__M_640_640.jpg','https://www.e-himart.co.kr/app/goods/goodsDetail?goodsNo=0020631950'),
+('kr-switch-jp-core-0112','https://asset.m-gs.kr/prod/1077405772/1/2000','https://m.gsshop.com/prd/prd.gs?prdid=1077405772'),
+('kr-switch-jp-core-0086','https://ecimg.cafe24img.com/pg477b04637374014/gmon20/web/product/big/20230728/545e90e3288df1fb4e8959cac1aff0ea.jpg','https://game-mon.com/product/detail.html?product_no=34'),
+('kr-switch-jp-core-0107','https://img.danawa.com/prod_img/500000/690/395/img/48395690_1.jpg?_v=20240529143027','https://prod.danawa.com/info/?pcode=48395690'),
+('kr-switch-jp-core-0087','https://img.danuri.io/catalog-image/224/557/016/47b21cced9f34f1bb5f398a10c1b2bc8.jpg?_v=20260406113353&shrink=360%3A360','https://prod.danawa.com/info/?pcode=16557224'),
+('kr-switch-jp-core-0102','https://img.danuri.io/catalog-image/147/643/028/19ce7371af284b378341c49d1549d218.jpg?_v=20260407191332','https://prod.danawa.com/info/?pcode=28643147'),
+('kr-bulk4-switch2-jp-core-002-0010','https://static2.e-himart.co.kr/contents/goods/00/54/61/42/17/0054614217__BEE-P-AAGAB__M_640_640.jpg','https://www.e-himart.co.kr/app/goods/goodsDetail?goodsNo=0054614217'),
+('kr-switch2-jp-core-002-0014','https://gamewoori.com/web/product/big/202601/ea73a80dd1414de2fcd63928ec8e1185.jpg','https://gamewoori.com/product/detail.html?product_no=18351'),
+('kr-bulk4-switch2-jp-core-002-0013','https://gamewoori.com/web/product/extra/big/202512/2ba500008e8a5ed4c006307fc110f075.jpg','https://gamewoori.com/product/detail.html?product_no=18251'),
+('kr-switch-jp-core-0021','https://img.danuri.io/catalog-image/638/811/005/d2975a911b524ccea7ece45101030ca1.jpg?_v=20260416032923&shrink=360%3A360','https://prod.danawa.com/info/?pcode=5811638'),
+('kr-switch-jp-core-0028','https://sitem.ssgcdn.com/56/68/50/item/1000030506856_i1_750.jpg','https://www.ssg.com/item/itemView.ssg?itemId=1000030506856'),
+('kr-switch-jp-core-0029','https://sitem.ssgcdn.com/37/15/28/item/1000031281537_i1_750.jpg','https://www.ssg.com/item/itemView.ssg?itemId=1000031281537'),
+('kr-switch-jp-core-0074','https://img.danuri.io/catalog-image/278/672/015/8328a9f8cd70496893c695ced43184db.jpg?_v=20260416205236','https://prod.danawa.com/info/?pcode=15672278'),
+('kr-switch-jp-core-0005','https://gdimg.gmarket.co.kr/1524214152/still/400?ver=1708831749','https://global.gmarket.co.kr/item?goodsCode=1524214152'))
+update game_editions e set cover_url=v.u,source_urls=array(select distinct x from unnest(coalesce(e.source_urls,array[]::text[])||array[v.s]) x) from v where e.source_key=v.k and e.region='KR' and nullif(e.cover_url,'') is null;
