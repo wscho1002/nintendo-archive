@@ -1,0 +1,5 @@
+-- Korean product photo and GameFAQs Korea NTR-B2YK-KOR box thumbnail; exact source href, image rendering pending.
+update public.game_editions e set cover_url=v.cover, source_urls=array(select distinct s from unnest(coalesce(e.source_urls,'{}'::text[])||array[v.source]) s) from (values
+('eeb9b7f7-c99b-4d29-bcc9-9d1d3f25340c'::uuid,'https://sj-game.com/web/product/big/201501/164_shop1_483659.jpg','https://sj-game.com/product/3ds-%EC%A7%B1%EA%B5%AC%EB%8A%94-%EB%AA%BB%EB%A7%90%EB%A0%A4-%ED%8C%90%ED%83%80%EC%8A%A4%ED%8B%B1-%EC%9A%B0%EC%A3%BC%EB%B3%84-%EB%8C%80%EB%AA%A8%ED%97%98-%ED%95%9C%EA%B8%80%ED%8C%90/164/'),
+('79d8da6a-6cc8-4635-afc1-0535b1609003'::uuid,'https://gamefaqs.gamespot.com/a/box/6/9/8/737698_thumb.jpg','https://gamefaqs.gamespot.com/ds/280754-piyodamari-ds/data')
+) v(id,cover,source) where e.id=v.id and e.region='KR' and nullif(e.cover_url,'') is null returning e.local_title,e.cover_url;
