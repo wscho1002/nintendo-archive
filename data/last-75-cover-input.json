@@ -1,0 +1,862 @@
+[
+  {
+    "key": "ds-list-0230",
+    "platform": "ds",
+    "title": "ニンテンドーDSブラウザー",
+    "english": null,
+    "release": "2006-07-24",
+    "format": "카트리지",
+    "sources": [
+      "https://www.nintendo.co.jp/ds/softlist/index.html",
+      "https://github.com/game-soft/nintendo-ds/blob/main/data/soft_list.json"
+    ]
+  },
+  {
+    "key": "ds-list-0521",
+    "platform": "ds",
+    "title": "タッチ・デ・ウノー!DS",
+    "english": null,
+    "release": "2007-06-21",
+    "format": "카트리지",
+    "sources": [
+      "https://github.com/game-soft/nintendo-ds/blob/main/data/soft_list.json",
+      "https://titlescreen.org/downloads"
+    ]
+  },
+  {
+    "key": "ds-list-0696",
+    "platform": "ds",
+    "title": "財団法人日本漢字能力検定協会公式ソフト 250万人の漢検 新とことん漢字脳",
+    "english": null,
+    "release": "2007-11-01",
+    "format": "카트리지",
+    "sources": [
+      "https://github.com/game-soft/nintendo-ds/blob/main/data/soft_list.json"
+    ]
+  },
+  {
+    "key": "ds-list-0735",
+    "platform": "ds",
+    "title": "SIMPLE DSシリーズ Vol.28 THE イラストパズル&数字パズル2",
+    "english": null,
+    "release": "2007-11-29",
+    "format": "카트리지",
+    "sources": [
+      "https://github.com/game-soft/nintendo-ds/blob/main/data/soft_list.json",
+      "https://maru-chang.com/gamedb/gamelist.php/DScard_new/23"
+    ]
+  },
+  {
+    "key": "ds-list-0808",
+    "platform": "ds",
+    "title": "得点力学習DS 中1英語",
+    "english": null,
+    "release": "2008-01-31",
+    "format": "카트리지",
+    "sources": [
+      "https://github.com/game-soft/nintendo-ds/blob/main/data/soft_list.json"
+    ]
+  },
+  {
+    "key": "ds-list-0809",
+    "platform": "ds",
+    "title": "得点力学習DS 中1数学",
+    "english": null,
+    "release": "2008-01-31",
+    "format": "카트리지",
+    "sources": [
+      "https://github.com/game-soft/nintendo-ds/blob/main/data/soft_list.json",
+      "https://titlescreen.org/downloads"
+    ]
+  },
+  {
+    "key": "ds-list-0811",
+    "platform": "ds",
+    "title": "得点力学習DS 中2英語",
+    "english": null,
+    "release": "2008-01-31",
+    "format": "카트리지",
+    "sources": [
+      "https://github.com/game-soft/nintendo-ds/blob/main/data/soft_list.json"
+    ]
+  },
+  {
+    "key": "ds-list-0819",
+    "platform": "ds",
+    "title": "得点力学習DS 中学地理",
+    "english": null,
+    "release": "2008-01-31",
+    "format": "카트리지",
+    "sources": [
+      "https://github.com/game-soft/nintendo-ds/blob/main/data/soft_list.json"
+    ]
+  },
+  {
+    "key": "ds-list-0820",
+    "platform": "ds",
+    "title": "得点力学習DS 中学歴史",
+    "english": null,
+    "release": "2008-01-31",
+    "format": "카트리지",
+    "sources": [
+      "https://github.com/game-soft/nintendo-ds/blob/main/data/soft_list.json"
+    ]
+  },
+  {
+    "key": "ds-list-0827",
+    "platform": "ds",
+    "title": "パッと解ける インド数学ドリル 自慢したくなる暗算法",
+    "english": null,
+    "release": "2008-02-07",
+    "format": "카트리지",
+    "sources": [
+      "https://github.com/game-soft/nintendo-ds/blob/main/data/soft_list.json"
+    ]
+  },
+  {
+    "key": "ds-list-0831",
+    "platform": "ds",
+    "title": "全脳シリーズVol.02 インド式計算全脳ドリル",
+    "english": null,
+    "release": "2008-02-14",
+    "format": "카트리지",
+    "sources": [
+      "https://github.com/game-soft/nintendo-ds/blob/main/data/soft_list.json"
+    ]
+  },
+  {
+    "key": "ds-list-0865",
+    "platform": "ds",
+    "title": "SIMPLE DSシリーズ Vol.33 THE クロスワード&漢字パズル",
+    "english": null,
+    "release": "2008-03-13",
+    "format": "카트리지",
+    "sources": [
+      "https://github.com/game-soft/nintendo-ds/blob/main/data/soft_list.json",
+      "https://maru-chang.com/gamedb/gamelist.php/DScard_new/20"
+    ]
+  },
+  {
+    "key": "ds-list-0937",
+    "platform": "ds",
+    "title": "日本数学検定協会公認 数検DS 大人が解けない!?子供の算数",
+    "english": null,
+    "release": "2008-04-24",
+    "format": "카트리지",
+    "sources": [
+      "https://github.com/game-soft/nintendo-ds/blob/main/data/soft_list.json"
+    ]
+  },
+  {
+    "key": "ds-list-1040",
+    "platform": "ds",
+    "title": "スティールプリンセス -盗賊皇女-",
+    "english": null,
+    "release": "2008-07-31",
+    "format": "카트리지",
+    "sources": [
+      "https://github.com/game-soft/nintendo-ds/blob/main/data/soft_list.json"
+    ]
+  },
+  {
+    "key": "ds-list-1079",
+    "platform": "ds",
+    "title": "得点力学習DS 高校受験5教科パック",
+    "english": null,
+    "release": "2008-08-25",
+    "format": "카트리지",
+    "sources": [
+      "https://github.com/game-soft/nintendo-ds/blob/main/data/soft_list.json"
+    ]
+  },
+  {
+    "key": "ds-list-1082",
+    "platform": "ds",
+    "title": "新世紀エヴァンゲリオン 綾波育成計画DS with アスカ補完計画",
+    "english": null,
+    "release": "2008-08-28",
+    "format": "카트리지",
+    "sources": [
+      "https://github.com/game-soft/nintendo-ds/blob/main/data/soft_list.json"
+    ]
+  },
+  {
+    "key": "ds-list-1085",
+    "platform": "ds",
+    "title": "To LOVEる -とらぶる- ワクワク! 林間学校編",
+    "english": null,
+    "release": "2008-08-28",
+    "format": "카트리지",
+    "sources": [
+      "https://github.com/game-soft/nintendo-ds/blob/main/data/soft_list.json",
+      "https://maru-chang.com/gamedb/gamelist.php/DScard_new/16"
+    ]
+  },
+  {
+    "key": "ds-list-1086",
+    "platform": "ds",
+    "title": "のりもの王国DS 〜YOU!運転しちゃいなよ!〜",
+    "english": null,
+    "release": "2008-08-28",
+    "format": "카트리지",
+    "sources": [
+      "https://github.com/game-soft/nintendo-ds/blob/main/data/soft_list.json",
+      "https://titlescreen.org/downloads"
+    ]
+  },
+  {
+    "key": "ds-list-1138",
+    "platform": "ds",
+    "title": "Yes!プリキュア5GoGo! 全員しゅーGO! ドリームフェスティバル",
+    "english": null,
+    "release": "2008-10-30",
+    "format": "카트리지",
+    "sources": [
+      "https://github.com/game-soft/nintendo-ds/blob/main/data/soft_list.json"
+    ]
+  },
+  {
+    "key": "ds-list-1215",
+    "platform": "ds",
+    "title": "パワプロクンポケット11",
+    "english": null,
+    "release": "2008-12-18",
+    "format": "카트리지",
+    "sources": [
+      "https://github.com/game-soft/nintendo-ds/blob/main/data/soft_list.json",
+      "https://titlescreen.org/downloads"
+    ]
+  },
+  {
+    "key": "ds-list-1272",
+    "platform": "ds",
+    "title": "テイクアウト!DSシリーズ2 にっぽんの野鳥大図鑑",
+    "english": null,
+    "release": "2009-02-26",
+    "format": "카트리지",
+    "sources": [
+      "https://github.com/game-soft/nintendo-ds/blob/main/data/soft_list.json"
+    ]
+  },
+  {
+    "key": "ds-list-1284",
+    "platform": "ds",
+    "title": "SIMPLE DSシリーズ Vol.43 THE ホストしようぜ! 〜DXナイトキング〜",
+    "english": null,
+    "release": "2009-03-12",
+    "format": "카트리지",
+    "sources": [
+      "https://github.com/game-soft/nintendo-ds/blob/main/data/soft_list.json"
+    ]
+  },
+  {
+    "key": "ds-list-1285",
+    "platform": "ds",
+    "title": "ときめきメモリアル Girl's Side 1st Love Plus",
+    "english": null,
+    "release": "2009-03-12",
+    "format": "카트리지",
+    "sources": [
+      "https://github.com/game-soft/nintendo-ds/blob/main/data/soft_list.json",
+      "https://titlescreen.org/downloads"
+    ]
+  },
+  {
+    "key": "ds-list-1293",
+    "platform": "ds",
+    "title": "カジュアルシリーズ2980 Petz Dogz",
+    "english": null,
+    "release": "2009-03-19",
+    "format": "카트리지",
+    "sources": [
+      "https://github.com/game-soft/nintendo-ds/blob/main/data/soft_list.json"
+    ]
+  },
+  {
+    "key": "ds-list-1313",
+    "platform": "ds",
+    "title": "テニスの王子様 ダブルスの王子様 BOYS, BE GLORIOUS!",
+    "english": null,
+    "release": "2009-03-26",
+    "format": "카트리지",
+    "sources": [
+      "https://github.com/game-soft/nintendo-ds/blob/main/data/soft_list.json"
+    ]
+  },
+  {
+    "key": "ds-list-1321",
+    "platform": "ds",
+    "title": "ティンカー・ベル",
+    "english": null,
+    "release": "2009-04-02",
+    "format": "카트리지",
+    "sources": [
+      "https://github.com/game-soft/nintendo-ds/blob/main/data/soft_list.json",
+      "https://titlescreen.org/downloads"
+    ]
+  },
+  {
+    "key": "ds-list-1323",
+    "platform": "ds",
+    "title": "パチ&スロ必勝本DS",
+    "english": null,
+    "release": "2009-04-02",
+    "format": "카트리지",
+    "sources": [
+      "https://github.com/game-soft/nintendo-ds/blob/main/data/soft_list.json",
+      "https://titlescreen.org/downloads"
+    ]
+  },
+  {
+    "key": "ds-list-1329",
+    "platform": "ds",
+    "title": "ポケット地球儀 さわって楽しむ人類5000年の歩み",
+    "english": null,
+    "release": "2009-04-09",
+    "format": "카트리지",
+    "sources": [
+      "https://github.com/game-soft/nintendo-ds/blob/main/data/soft_list.json"
+    ]
+  },
+  {
+    "key": "ds-list-1353",
+    "platform": "ds",
+    "title": "プロ野球チームをつくろう!2",
+    "english": null,
+    "release": "2009-05-21",
+    "format": "카트리지",
+    "sources": [
+      "https://github.com/game-soft/nintendo-ds/blob/main/data/soft_list.json",
+      "https://titlescreen.org/downloads"
+    ]
+  },
+  {
+    "key": "ds-list-1367",
+    "platform": "ds",
+    "title": "孫子の兵法DS",
+    "english": null,
+    "release": "2009-06-04",
+    "format": "카트리지",
+    "sources": [
+      "https://github.com/game-soft/nintendo-ds/blob/main/data/soft_list.json"
+    ]
+  },
+  {
+    "key": "ds-list-1420",
+    "platform": "ds",
+    "title": "旺文社 でる順 歴史DS",
+    "english": null,
+    "release": "2009-08-13",
+    "format": "카트리지",
+    "sources": [
+      "https://github.com/game-soft/nintendo-ds/blob/main/data/soft_list.json"
+    ]
+  },
+  {
+    "key": "ds-list-1452",
+    "platform": "ds",
+    "title": "少年サンデー&少年マガジン WHITE COMIC",
+    "english": null,
+    "release": "2009-10-15",
+    "format": "카트리지",
+    "sources": [
+      "https://github.com/game-soft/nintendo-ds/blob/main/data/soft_list.json",
+      "https://titlescreen.org/downloads"
+    ]
+  },
+  {
+    "key": "ds-list-1481",
+    "platform": "ds",
+    "title": "モンスターファインダー",
+    "english": null,
+    "release": "2009-11-19",
+    "format": "카트리지",
+    "sources": [
+      "https://github.com/game-soft/nintendo-ds/blob/main/data/soft_list.json"
+    ]
+  },
+  {
+    "key": "ds-list-1491",
+    "platform": "ds",
+    "title": "てきぱき救急・急変トレーニングDS",
+    "english": null,
+    "release": "2009-11-27",
+    "format": "카트리지",
+    "sources": [
+      "https://github.com/game-soft/nintendo-ds/blob/main/data/soft_list.json"
+    ]
+  },
+  {
+    "key": "ds-list-1523",
+    "platform": "ds",
+    "title": "ニード・フォー・スピード ナイトロ",
+    "english": null,
+    "release": "2009-12-17",
+    "format": "카트리지",
+    "sources": [
+      "https://github.com/game-soft/nintendo-ds/blob/main/data/soft_list.json",
+      "https://titlescreen.org/downloads"
+    ]
+  },
+  {
+    "key": "ds-list-1540",
+    "platform": "ds",
+    "title": "DS隂山メソッド 電脳反復 地理・歴史・公民 まる×まる社会科",
+    "english": null,
+    "release": "2010-01-28",
+    "format": "카트리지",
+    "sources": [
+      "https://github.com/game-soft/nintendo-ds/blob/main/data/soft_list.json"
+    ]
+  },
+  {
+    "key": "ds-list-1544",
+    "platform": "ds",
+    "title": "山川出版社監修 詳説世界史B 新・総合トレーニング PLUS",
+    "english": null,
+    "release": "2010-02-04",
+    "format": "카트리지",
+    "sources": [
+      "https://github.com/game-soft/nintendo-ds/blob/main/data/soft_list.json"
+    ]
+  },
+  {
+    "key": "ds-list-1545",
+    "platform": "ds",
+    "title": "山川出版社監修 詳説日本史B 新・総合トレーニング PLUS",
+    "english": null,
+    "release": "2010-02-04",
+    "format": "카트리지",
+    "sources": [
+      "https://github.com/game-soft/nintendo-ds/blob/main/data/soft_list.json"
+    ]
+  },
+  {
+    "key": "ds-list-1549",
+    "platform": "ds",
+    "title": "テニスの王子様 もっと学園祭の王子様 - More Sweet Edition -",
+    "english": null,
+    "release": "2010-02-11",
+    "format": "카트리지",
+    "sources": [
+      "https://github.com/game-soft/nintendo-ds/blob/main/data/soft_list.json",
+      "https://titlescreen.org/downloads"
+    ]
+  },
+  {
+    "key": "ds-list-1562",
+    "platform": "ds",
+    "title": "TOEIC TEST スーパーコーチ@DS",
+    "english": null,
+    "release": "2010-02-25",
+    "format": "카트리지",
+    "sources": [
+      "https://github.com/game-soft/nintendo-ds/blob/main/data/soft_list.json",
+      "https://titlescreen.org/downloads"
+    ]
+  },
+  {
+    "key": "ds-list-1566",
+    "platform": "ds",
+    "title": "ワイズマンズワールド",
+    "english": null,
+    "release": "2010-02-25",
+    "format": "카트리지",
+    "sources": [
+      "https://github.com/game-soft/nintendo-ds/blob/main/data/soft_list.json"
+    ]
+  },
+  {
+    "key": "ds-list-1572",
+    "platform": "ds",
+    "title": "RPGツクールDS",
+    "english": null,
+    "release": "2010-03-11",
+    "format": "카트리지",
+    "sources": [
+      "https://github.com/game-soft/nintendo-ds/blob/main/data/soft_list.json"
+    ]
+  },
+  {
+    "key": "ds-list-1584",
+    "platform": "ds",
+    "title": "さくさく人工呼吸ケアトレーニングDS",
+    "english": null,
+    "release": "2010-03-18",
+    "format": "카트리지",
+    "sources": [
+      "https://github.com/game-soft/nintendo-ds/blob/main/data/soft_list.json"
+    ]
+  },
+  {
+    "key": "ds-list-1585",
+    "platform": "ds",
+    "title": "生徒会の一存-DSする生徒会-",
+    "english": null,
+    "release": "2010-03-25",
+    "format": "카트리지",
+    "sources": [
+      "https://github.com/game-soft/nintendo-ds/blob/main/data/soft_list.json"
+    ]
+  },
+  {
+    "key": "ds-list-1591",
+    "platform": "ds",
+    "title": "スポア キミがつくるヒーロー",
+    "english": null,
+    "release": "2010-04-01",
+    "format": "카트리지",
+    "sources": [
+      "https://github.com/game-soft/nintendo-ds/blob/main/data/soft_list.json"
+    ]
+  },
+  {
+    "key": "ds-list-1608",
+    "platform": "ds",
+    "title": "TRICK DS版 〜隠し神の棲む館〜",
+    "english": null,
+    "release": "2010-05-13",
+    "format": "카트리지",
+    "sources": [
+      "https://github.com/game-soft/nintendo-ds/blob/main/data/soft_list.json"
+    ]
+  },
+  {
+    "key": "ds-list-1616",
+    "platform": "ds",
+    "title": "世界の果てまでイッテQ! 珍獣ハンターイモトの大冒険",
+    "english": null,
+    "release": "2010-05-27",
+    "format": "카트리지",
+    "sources": [
+      "https://github.com/game-soft/nintendo-ds/blob/main/data/soft_list.json",
+      "https://titlescreen.org/downloads"
+    ]
+  },
+  {
+    "key": "ds-list-1626",
+    "platform": "ds",
+    "title": "たまごっちのピチピチおみせっち",
+    "english": null,
+    "release": "2010-06-17",
+    "format": "카트리지",
+    "sources": [
+      "https://github.com/game-soft/nintendo-ds/blob/main/data/soft_list.json",
+      "https://titlescreen.org/downloads"
+    ]
+  },
+  {
+    "key": "ds-list-1634",
+    "platform": "ds",
+    "title": "エルミナージュII DS REMIX〜双生の女神と運命の大地〜",
+    "english": null,
+    "release": "2010-07-01",
+    "format": "카트리지",
+    "sources": [
+      "https://github.com/game-soft/nintendo-ds/blob/main/data/soft_list.json"
+    ]
+  },
+  {
+    "key": "ds-list-1669",
+    "platform": "ds",
+    "title": "マネパ1000万人のFXトレーニング 〜レバレッジ規制対応版〜",
+    "english": null,
+    "release": "2010-09-16",
+    "format": "카트리지",
+    "sources": [
+      "https://github.com/game-soft/nintendo-ds/blob/main/data/soft_list.json"
+    ]
+  },
+  {
+    "key": "ds-list-1682",
+    "platform": "ds",
+    "title": "東京トワイライト・バスターズ 〜禁断の生贄帝都地獄変〜",
+    "english": null,
+    "release": "2010-10-14",
+    "format": "카트리지",
+    "sources": [
+      "https://github.com/game-soft/nintendo-ds/blob/main/data/soft_list.json",
+      "https://titlescreen.org/downloads"
+    ]
+  },
+  {
+    "key": "ds-list-1684",
+    "platform": "ds",
+    "title": "ストライクウィッチーズ2 いやす・なおす・ぷにぷにする",
+    "english": null,
+    "release": "2010-10-21",
+    "format": "카트리지",
+    "sources": [
+      "https://github.com/game-soft/nintendo-ds/blob/main/data/soft_list.json"
+    ]
+  },
+  {
+    "key": "ds-list-1689",
+    "platform": "ds",
+    "title": "わんニャンどうぶつ病院",
+    "english": null,
+    "release": "2010-10-28",
+    "format": "카트리지",
+    "sources": [
+      "https://github.com/game-soft/nintendo-ds/blob/main/data/soft_list.json"
+    ]
+  },
+  {
+    "key": "ds-list-1709",
+    "platform": "ds",
+    "title": "SDガンダム三国伝 BraveBattleWarriors 真三璃紗大戦",
+    "english": null,
+    "release": "2010-12-02",
+    "format": "카트리지",
+    "sources": [
+      "https://github.com/game-soft/nintendo-ds/blob/main/data/soft_list.json"
+    ]
+  },
+  {
+    "key": "ds-list-1745",
+    "platform": "ds",
+    "title": "飛び出せ!科学くん 〜地球大探検!謎の珍怪生物に挑め!〜",
+    "english": null,
+    "release": "2011-03-03",
+    "format": "카트리지",
+    "sources": [
+      "https://github.com/game-soft/nintendo-ds/blob/main/data/soft_list.json"
+    ]
+  },
+  {
+    "key": "ds-list-1753",
+    "platform": "ds",
+    "title": "すいすいフィジカルアセスメントトレーニングDS",
+    "english": null,
+    "release": "2011-04-01",
+    "format": "카트리지",
+    "sources": [
+      "https://github.com/game-soft/nintendo-ds/blob/main/data/soft_list.json"
+    ]
+  },
+  {
+    "key": "ds-list-1757",
+    "platform": "ds",
+    "title": "Original story from FAIRY TAIL 激突!カルディア大聖堂",
+    "english": null,
+    "release": "2011-04-21",
+    "format": "카트리지",
+    "sources": [
+      "https://github.com/game-soft/nintendo-ds/blob/main/data/soft_list.json",
+      "https://titlescreen.org/downloads"
+    ]
+  },
+  {
+    "key": "ds-list-1758",
+    "platform": "ds",
+    "title": "東大将棋 名人戦道場DS",
+    "english": null,
+    "release": "2011-04-21",
+    "format": "카트리지",
+    "sources": [
+      "https://github.com/game-soft/nintendo-ds/blob/main/data/soft_list.json"
+    ]
+  },
+  {
+    "key": "ds-list-1776",
+    "platform": "ds",
+    "title": "ティンカー・ベルと妖精の家",
+    "english": null,
+    "release": "2011-07-14",
+    "format": "카트리지",
+    "sources": [
+      "https://github.com/game-soft/nintendo-ds/blob/main/data/soft_list.json",
+      "https://titlescreen.org/downloads"
+    ]
+  },
+  {
+    "key": "ds-list-1790",
+    "platform": "ds",
+    "title": "Qさま!!DS プレッシャースタディー×頭が良くなるドリルSP",
+    "english": null,
+    "release": "2011-10-27",
+    "format": "카트리지",
+    "sources": [
+      "https://github.com/game-soft/nintendo-ds/blob/main/data/soft_list.json"
+    ]
+  },
+  {
+    "key": "ds-list-1824",
+    "platform": "ds",
+    "title": "学園ヘタリアDS",
+    "english": null,
+    "release": "2012-03-08",
+    "format": "카트리지",
+    "sources": [
+      "https://github.com/game-soft/nintendo-ds/blob/main/data/soft_list.json"
+    ]
+  },
+  {
+    "key": "gc-list-0040",
+    "platform": "gc",
+    "title": "アルティメット ファイティング チャンピオンシップ2 タップアウト ファイナルスペック",
+    "english": null,
+    "release": "2002-09-05",
+    "format": "디스크",
+    "sources": [
+      "https://github.com/game-soft/gamecube/blob/main/data/soft_list.json"
+    ]
+  },
+  {
+    "key": "gc-list-0131",
+    "platform": "gc",
+    "title": "バイオハザード コレクターズボックス",
+    "english": null,
+    "release": "2003-08-07",
+    "format": "디스크",
+    "sources": [
+      "https://github.com/game-soft/gamecube/blob/main/data/soft_list.json"
+    ]
+  },
+  {
+    "key": "gc-list-0152",
+    "platform": "gc",
+    "title": "R レーシングレボリューション 同梱品 パックマンvs.",
+    "english": null,
+    "release": "2003-11-27",
+    "format": "디스크",
+    "sources": [
+      "https://github.com/game-soft/gamecube/blob/main/data/soft_list.json"
+    ]
+  },
+  {
+    "key": "sfc-list-1417",
+    "platform": "sfc",
+    "title": "スーパーパンチアウト!!",
+    "english": null,
+    "release": "1998-03-01",
+    "format": "Nintendo Power",
+    "sources": [
+      "https://github.com/game-soft/super-famicom/blob/master/data/soft_list.json",
+      "https://www.nintendo.co.jp/n03/index.html",
+      "https://www.super-famicom.jp/d_03.html"
+    ]
+  },
+  {
+    "key": "sfc-list-1423",
+    "platform": "sfc",
+    "title": "ドクターマリオ",
+    "english": null,
+    "release": "1998-06-01",
+    "format": "Nintendo Power",
+    "sources": [
+      "https://github.com/game-soft/super-famicom/blob/master/data/soft_list.json",
+      "https://www.nintendo.co.jp/n03/index.html",
+      "https://www.super-famicom.jp/d_03.html"
+    ]
+  },
+  {
+    "key": "sfc-list-1428",
+    "platform": "sfc",
+    "title": "ダービースタリオン98",
+    "english": null,
+    "release": "1998-08-25",
+    "format": "Nintendo Power",
+    "sources": [
+      "https://github.com/game-soft/super-famicom/blob/master/data/soft_list.json",
+      "https://www.nintendo.co.jp/n03/index.html",
+      "https://www.super-famicom.jp/data/ta/index.html"
+    ]
+  },
+  {
+    "key": "sfc-list-1439",
+    "platform": "sfc",
+    "title": "コラムス",
+    "english": null,
+    "release": "1999-08-01",
+    "format": "Nintendo Power",
+    "sources": [
+      "https://github.com/game-soft/super-famicom/blob/master/data/soft_list.json",
+      "https://www.nintendo.co.jp/n03/index.html",
+      "https://www.super-famicom.jp/d_03.html"
+    ]
+  },
+  {
+    "key": "wii-jp-early-0057",
+    "platform": "wii",
+    "title": "戦国BASARA2 英雄外伝(HEROES) ダブルパック",
+    "english": null,
+    "release": "2007-11-29",
+    "format": "physical",
+    "sources": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧",
+      "https://titlescreen.org/downloads"
+    ]
+  },
+  {
+    "key": "wii-jp-early-0085",
+    "platform": "wii",
+    "title": "SIMPLE Wiiシリーズ Vol.4 誰でも遊べる THE シューティング・アクション",
+    "english": null,
+    "release": "2007-12-27",
+    "format": "physical",
+    "sources": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ]
+  },
+  {
+    "key": "wii-jp-2009-0036",
+    "platform": "wii",
+    "title": "□いアタマを○くする。Wii",
+    "english": null,
+    "release": "2009-04-29",
+    "format": "physical",
+    "sources": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧"
+    ]
+  },
+  {
+    "key": "wii-jp-late-0045",
+    "platform": "wii",
+    "title": "カラオケJOYSOUND Wii SUPER DX ひとりでみんなで歌い放題!",
+    "english": null,
+    "release": "2010-12-09",
+    "format": "physical",
+    "sources": [
+      "https://monobook.org/wiki/Wiiのゲームタイトル一覧",
+      "https://titlescreen.org/downloads"
+    ]
+  },
+  {
+    "key": "wiiu-jp-core-dl-002-0002",
+    "platform": "wiiu",
+    "title": "絵心教室 スケッチ",
+    "english": null,
+    "release": "2013-08-08",
+    "format": "다운로드",
+    "sources": [
+      "https://www.4gamer.net/games/228/G022851/20130808086/",
+      "https://titlescreen.org/downloads"
+    ]
+  },
+  {
+    "key": "wiiu-jp-core-dl-002-0005",
+    "platform": "wiiu",
+    "title": "ファミコンリミックス2",
+    "english": null,
+    "release": "2014-04-24",
+    "format": "다운로드",
+    "sources": [
+      "https://www.nintendo.co.jp/wiiu/wmgj/famicomremix2/index.html",
+      "https://www.mariowiki.com/NES_Remix_2"
+    ]
+  },
+  {
+    "key": "wiiu-jp-bayonetta-bundled",
+    "platform": "wiiu",
+    "title": "ベヨネッタ",
+    "english": "Bayonetta",
+    "release": "2014-09-20",
+    "format": "다운로드 / 동봉 디스크",
+    "sources": [
+      "https://www.nintendo.co.jp/wiiu/aquj/products/index.html",
+      "https://glitchmod.com/wiki/page/wiiu-list-of-every-wii-u-game-released-physically-in-the-ntsc-j-region",
+      "https://www.gametdb.com/WiiU/AAFJ01"
+    ]
+  }
+]
