@@ -86,13 +86,27 @@
     "title": "ポッ拳 POKKÉN TOURNAMENT DX",
     "release": "2017-09-22",
     "format": "카트리지 / 다운로드",
-    "url": "https://www.japanzon.com/11838-product_hd/nintendo-pokken-tournament-dx-pokemon-switch-version.jpg",
+    "url": "https://img-eshop.cdn.nintendo.net/i/12623dc3cb41523591f122ee7fc83f8030b6aece8c690979c8239498df78b58b.jpg",
     "sources": [
       "https://nintendo.fandom.com/wiki/File:Pokken_DX_(JP).jpg",
       "https://w.atwiki.jp/nitendo/pages/3956.html",
       "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games",
       "https://www.japanzon.com/fr/jeux/4711-nintendo-pokken-tournament-dx-pokemon-switch-version-4521329226064.html",
-      "https://static.wikia.nocookie.net/nintendo/images/b/be/Pokken_DX_(JP).jpg/revision/latest"
+      "https://static.wikia.nocookie.net/nintendo/images/b/be/Pokken_DX_(JP).jpg/revision/latest",
+      "https://raw.githubusercontent.com/ch0c01dxyz/nsw-titledb/master/JP.ja.json"
+    ]
+  },
+  {
+    "key": "switch-jp-core-002-0032",
+    "title": "ファイアーエムブレム無双",
+    "release": "2017-09-28",
+    "format": "카트리지 / 다운로드",
+    "url": "https://img-eshop.cdn.nintendo.net/i/a4c5793259e52c708b3c5dd50a598dc4351304cc7448efcc9d2b919138d28002.jpg",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games",
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://nintendo.fandom.com/wiki/File:Fire_Emblem_Warriors_(Switch_JP)_boxart.png",
+      "https://raw.githubusercontent.com/ch0c01dxyz/nsw-titledb/master/JP.ja.json"
     ]
   },
   {
@@ -114,11 +128,12 @@
     "title": "いっしょにチョキッと スニッパーズ プラス",
     "release": "2017-11-10",
     "format": "카트리지 / 다운로드",
-    "url": "https://online.nojima.co.jp/image/shop/1/commodity/4902370538137_l.jpg",
+    "url": "https://img-eshop.cdn.nintendo.net/i/a63560b8de6303c8ecd8ca82760987752268c3925257f97799cdc7935fb9c9d5.jpg",
     "sources": [
       "https://w.atwiki.jp/nitendo/pages/3956.html",
       "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games",
-      "https://online.nojima.co.jp/commodity/1/4902370538137/"
+      "https://online.nojima.co.jp/commodity/1/4902370538137/",
+      "https://raw.githubusercontent.com/ch0c01dxyz/nsw-titledb/master/JP.ja.json"
     ]
   },
   {
@@ -126,7 +141,7 @@
     "title": "ゼノブレイド2",
     "release": "2017-12-01",
     "format": "카트리지 / 다운로드",
-    "url": "https://www.japanzon.com/13199-product_hd/monolith-xenoblade-2-nintendo-switch.jpg",
+    "url": "https://www.nintendo.com/jp/switch/adena/products/img/soft/img__package.png",
     "sources": [
       "https://www.nintendo.com/kr/software/switch?sftab=package&spage=26",
       "https://w.atwiki.jp/nitendo/pages/3956.html",
@@ -151,12 +166,13 @@
     "title": "マリオ+ラビッツ キングダムバトル",
     "release": "2018-01-18",
     "format": "카트리지 / 다운로드",
-    "url": "https://www.japanzon.com/13601-product_hd/mario-rabbids-kingdom-battle-nintendo-switch.jpg",
+    "url": "https://img-eshop.cdn.nintendo.net/i/7c3f5a0544623a7df2d2d187ebf6d87e66c6cf0bbf4a01d9953d9a4c01b8dc71.jpg",
     "sources": [
       "https://www.nintendo.com/kr/character/mario/lineup/",
       "https://w.atwiki.jp/nitendo/pages/3956.html",
       "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games",
-      "https://www.japanzon.com/en/game/4981-mario-rabbids-kingdom-battle-nintendo-switch-4902370538373.html"
+      "https://www.japanzon.com/en/game/4981-mario-rabbids-kingdom-battle-nintendo-switch-4902370538373.html",
+      "https://raw.githubusercontent.com/ch0c01dxyz/nsw-titledb/master/JP.ja.json"
     ]
   },
   {
@@ -176,13 +192,14 @@
     "title": "ベヨネッタ2",
     "release": "2018-02-17",
     "format": "카트리지 / 다운로드",
-    "url": "https://www.japanzon.com/13978-product_hd/bayonetta-2-nintendo-switch.jpg",
+    "url": "https://www.platinumgames.co.jp/wp-content/uploads/2017/12/bayo2_switch_pkg-1200x1943.png",
     "sources": [
       "https://w.atwiki.jp/nitendo/pages/3956.html",
       "https://nintendo.fandom.com/wiki/File:Bayonetta_2_(JP_-_Switch).jpg",
       "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games",
       "https://static.wikia.nocookie.net/nintendo/images/7/73/Bayonetta_2_(JP_-_Switch).jpg/revision/latest",
-      "https://www.japanzon.com/fr/jeux/5032-bayonetta-2-nintendo-switch-4902370538847.html"
+      "https://www.japanzon.com/fr/jeux/5032-bayonetta-2-nintendo-switch-4902370538847.html",
+      "https://www.platinumgames.co.jp/games-top/bayonetta-2-on-switch/"
     ]
   },
   {
@@ -200,15 +217,29 @@
     ]
   },
   {
+    "key": "switch-jp-core-002-0033",
+    "title": "ゼルダ無双 ハイラルオールスターズ DX",
+    "release": "2018-03-22",
+    "format": "카트리지 / 다운로드",
+    "url": "https://img-eshop.cdn.nintendo.net/i/984ad0e368a55d9ae7af7daeadeccae4799cf0a18207934f499ea388e66a16fb.jpg",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games",
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://nintendo.fandom.com/wiki/File:Hyrule_Warriors_Definitive_Edition_(JP).jpg",
+      "https://raw.githubusercontent.com/ch0c01dxyz/nsw-titledb/master/JP.ja.json"
+    ]
+  },
+  {
     "key": "switch-jp-core-0016",
     "title": "Nintendo Labo Toy-Con 01: Variety Kit",
     "release": "2018-04-20",
     "format": "카트리지 / 다운로드",
-    "url": "https://moegirl.uk/images/2/29/Nintendo_Switch_JP_-_Nintendo_Labo_Toy-Con_01_Variety_Kit_.png",
+    "url": "https://www.nintendo.com/jp/labo/kit/img/box_variety.jpg",
     "sources": [
       "https://w.atwiki.jp/nitendo/pages/3956.html",
       "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games",
-      "https://moegirl.uk/index.php?title=File%3ANintendo_Switch_JP_-_Nintendo_Labo_Toy-Con_01_Variety_Kit_.png&variant=zh-tw"
+      "https://moegirl.uk/index.php?title=File%3ANintendo_Switch_JP_-_Nintendo_Labo_Toy-Con_01_Variety_Kit_.png&variant=zh-tw",
+      "https://www.nintendo.com/jp/labo/kit/variety.html"
     ]
   },
   {
@@ -248,151 +279,16 @@
     ]
   },
   {
-    "key": "switch-jp-core-002-0026",
-    "title": "メトロイドプライム4 ビヨンド",
-    "release": "2025-12-04",
-    "format": "카트리지 / 다운로드",
-    "url": "https://shop.r10s.jp/mediaworldkaitoriworld/cabinet/1046/2/cg10462242.jpg",
-    "sources": [
-      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games",
-      "https://w.atwiki.jp/nitendo/pages/3956.html",
-      "https://item.rakuten.co.jp/mediaworldkaitoriworld/10462242000/"
-    ]
-  },
-  {
-    "key": "switch-jp-core-002-0027",
-    "title": "ポケットモンスター ファイアレッド",
-    "release": "2026-02-27",
-    "format": "다운로드",
-    "url": "https://www.pokemoncenter-online.com/a/img/item/4571625080211/L/2d97424e6a8ba9daf76b1ffb1e02a0ed0b103ceef92d0203b3e95e02323b2b7b.jpg",
-    "sources": [
-      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games",
-      "https://w.atwiki.jp/nitendo/pages/3956.html",
-      "https://www.pokemoncenter-online.com/4571625080211.html"
-    ]
-  },
-  {
-    "key": "switch-jp-core-002-0028",
-    "title": "ポケットモンスター リーフグリーン",
-    "release": "2026-02-27",
-    "format": "다운로드",
-    "url": "https://i0.wp.com/uploads.saigacdn.com/2026/02/nintendo-switch-pokemon-firered-leafgreen-announcement-06.jpg",
-    "sources": [
-      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games",
-      "https://w.atwiki.jp/nitendo/pages/3956.html",
-      "https://saiganak.com/news/nintendo-switch-pokemon-firered-leafgreen-announcement/"
-    ]
-  },
-  {
-    "key": "switch-jp-core-002-0029",
-    "title": "Pokémon Champions",
-    "release": "2026-04-08",
-    "format": "다운로드",
-    "url": "https://cimg.kgl-systems.io/camion/files/71269/ogp_arai.jpg?x=1280",
-    "sources": [
-      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games",
-      "https://w.atwiki.jp/nitendo/pages/3956.html",
-      "https://dengekionline.com/article/202604/71269"
-    ]
-  },
-  {
-    "key": "switch-jp-core-002-0030",
-    "title": "トモダチコレクション わくわく生活",
-    "release": "2026-04-16",
-    "format": "카트리지 / 다운로드",
-    "url": "https://ec.treasure-f.com/images/1045010334744064/1500/1045010334744064_01_5354w.jpeg",
-    "sources": [
-      "https://www.nintendo.com/jp/switch/blfga/products/soft.html",
-      "https://w.atwiki.jp/nitendo/pages/3956.html",
-      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games",
-      "https://www.nintendo.com/kr/software/switch",
-      "https://ec.treasure-f.com/item/1045010334744064"
-    ]
-  },
-  {
-    "key": "switch-jp-core-002-0031",
-    "title": "リズム天国 ミラクルスターズ",
-    "release": "2026-07-02",
-    "format": "카트리지 / 다운로드",
-    "url": "https://cache.ymall.jp/webcom/item/multiimage/500/2821537017_001.jpg",
-    "sources": [
-      "https://w.atwiki.jp/nitendo/pages/3956.html",
-      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games",
-      "https://www.nintendo.com/kr/software/switch",
-      "https://www.yamada-denkiweb.com/2821537017/"
-    ]
-  },
-  {
-    "key": "switch-jp-core-002-0032",
-    "title": "ファイアーエムブレム無双",
-    "release": "2017-09-28",
-    "format": "카트리지 / 다운로드",
-    "url": "https://static.wikia.nocookie.net/nintendo/images/3/30/Fire_Emblem_Warriors_(Switch_JP)_boxart.png/revision/latest",
-    "sources": [
-      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games",
-      "https://w.atwiki.jp/nitendo/pages/3956.html",
-      "https://nintendo.fandom.com/wiki/File:Fire_Emblem_Warriors_(Switch_JP)_boxart.png"
-    ]
-  },
-  {
-    "key": "switch-jp-core-002-0033",
-    "title": "ゼルダ無双 ハイラルオールスターズ DX",
-    "release": "2018-03-22",
-    "format": "카트리지 / 다운로드",
-    "url": "https://static.wikia.nocookie.net/nintendo/images/c/cd/Hyrule_Warriors_Definitive_Edition_(JP).jpg/revision/latest",
-    "sources": [
-      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games",
-      "https://w.atwiki.jp/nitendo/pages/3956.html",
-      "https://nintendo.fandom.com/wiki/File:Hyrule_Warriors_Definitive_Edition_(JP).jpg"
-    ]
-  },
-  {
-    "key": "switch-jp-core-002-0034",
-    "title": "ゼルダ無双 厄災の黙示録",
-    "release": "2020-11-20",
-    "format": "카트리지 / 다운로드",
-    "url": "https://ec.treasure-f.com/images/1983001221058002/1500/1983001221058002_01_8308w.jpeg",
-    "sources": [
-      "https://www.nintendo.com/kr/software/switch?sftab=nintendo&spage=3",
-      "https://w.atwiki.jp/nitendo/pages/3956.html",
-      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games",
-      "https://ec.treasure-f.com/item/1983001221058002"
-    ]
-  },
-  {
-    "key": "switch-jp-core-002-0035",
-    "title": "ファイアーエムブレム無双 風花雪月",
-    "release": "2022-06-24",
-    "format": "카트리지 / 다운로드",
-    "url": "https://item-shopping.c.yimg.jp/i/n/193_74287",
-    "sources": [
-      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games",
-      "https://w.atwiki.jp/nitendo/pages/3956.html",
-      "https://store.shopping.yahoo.co.jp/193/74287.html"
-    ]
-  },
-  {
-    "key": "switch-jp-core-002-0036",
-    "title": "ケイデンス・オブ・ハイラル: クリプト・オブ・ネクロダンサー feat. ゼルダの伝説",
-    "release": "2019-06-14",
-    "format": "카트리지 / 다운로드",
-    "url": "https://ec.treasure-f.com/images/1983001221072002/1500/1983001221072002_01_2201w.jpeg",
-    "sources": [
-      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games",
-      "https://w.atwiki.jp/nitendo/pages/3956.html",
-      "https://ec.treasure-f.com/item/1983001221072002"
-    ]
-  },
-  {
     "key": "switch-jp-core-0020",
     "title": "超回転 寿司ストライカー The Way of Sushido",
     "release": "2018-06-08",
     "format": "카트리지 / 다운로드",
-    "url": "https://static.wikia.nocookie.net/nintendo/images/8/81/Sushi_Striker_(Switch_-_JP).jpg/revision/latest",
+    "url": "https://img-eshop.cdn.nintendo.net/i/611606c84c9387abe04ca1290f644a8eee2d123788998048e57d5e69aae0d75b.jpg",
     "sources": [
       "https://w.atwiki.jp/nitendo/pages/3956.html",
       "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games",
-      "https://nintendo.fandom.com/wiki/File:Sushi_Striker_(Switch_-_JP).jpg"
+      "https://nintendo.fandom.com/wiki/File:Sushi_Striker_(Switch_-_JP).jpg",
+      "https://raw.githubusercontent.com/ch0c01dxyz/nsw-titledb/master/JP.ja.json"
     ]
   },
   {
@@ -413,11 +309,12 @@
     "title": "進め!キノピオ隊長",
     "release": "2018-07-13",
     "format": "카트리지 / 다운로드",
-    "url": "https://static.wikia.nocookie.net/nintendo/images/4/45/Captain_Toad_(Switch_-_JP).jpg/revision/latest",
+    "url": "https://img-eshop.cdn.nintendo.net/i/e3705f88bbd2c5d2c5896a41cfdd127ee129924c99adc5ba85601d4ea862262f.jpg",
     "sources": [
       "https://w.atwiki.jp/nitendo/pages/3956.html",
       "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games",
-      "https://nintendo.fandom.com/wiki/File:Captain_Toad_(Switch_-_JP).jpg"
+      "https://nintendo.fandom.com/wiki/File:Captain_Toad_(Switch_-_JP).jpg",
+      "https://raw.githubusercontent.com/ch0c01dxyz/nsw-titledb/master/JP.ja.json"
     ]
   },
   {
@@ -425,11 +322,12 @@
     "title": "Nintendo Labo Toy-Con 03: Drive Kit",
     "release": "2018-09-14",
     "format": "카트리지 / 다운로드",
-    "url": "https://img.amiami.jp/images/product/main/183/GAME-0020822.jpg",
+    "url": "https://www.nintendo.com/jp/labo/kit/img/box_drive.jpg",
     "sources": [
       "https://w.atwiki.jp/nitendo/pages/3956.html",
       "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games",
-      "https://www.amiami.jp/top/detail/detail?gcode=GAME-0020822"
+      "https://www.amiami.jp/top/detail/detail?gcode=GAME-0020822",
+      "https://www.nintendo.com/jp/labo/kit/drive.html"
     ]
   },
   {
@@ -449,12 +347,13 @@
     "title": "スーパー マリオパーティ",
     "release": "2018-10-05",
     "format": "카트리지 / 다운로드",
-    "url": "https://img.gamefun-house.com/8/83085/original/cover.jpg",
+    "url": "https://img-eshop.cdn.nintendo.net/i/f223990cbed08393a5e8201cdff4dce3c0b2ec2f37b966d4f18c1db053a20c22.jpg",
     "sources": [
       "https://www.nintendo.com/kr/character/mario/lineup/",
       "https://w.atwiki.jp/nitendo/pages/3956.html",
       "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games",
-      "https://www.gamefun-house.com/product/4902370540437-super-mario-party.html"
+      "https://www.gamefun-house.com/product/4902370540437-super-mario-party.html",
+      "https://raw.githubusercontent.com/ch0c01dxyz/nsw-titledb/master/JP.ja.json"
     ]
   },
   {
@@ -557,6 +456,18 @@
     ]
   },
   {
+    "key": "switch-jp-core-002-0036",
+    "title": "ケイデンス・オブ・ハイラル: クリプト・オブ・ネクロダンサー feat. ゼルダの伝説",
+    "release": "2019-06-14",
+    "format": "카트리지 / 다운로드",
+    "url": "https://ec.treasure-f.com/images/1983001221072002/1500/1983001221072002_01_2201w.jpeg",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games",
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://ec.treasure-f.com/item/1983001221072002"
+    ]
+  },
+  {
     "key": "switch-jp-core-0034",
     "title": "スーパーマリオメーカー 2",
     "release": "2019-06-28",
@@ -602,13 +513,14 @@
     "title": "ASTRAL CHAIN",
     "release": "2019-08-30",
     "format": "카트리지 / 다운로드",
-    "url": "https://game-stock.nl/2873-large_default/astral-chain-jpn.jpg",
+    "url": "https://img-eshop.cdn.nintendo.net/i/57c973b619c873b053ec4a6573efa8c82c798178a0dfb4ba28a71ab909b6db7e.jpg",
     "sources": [
       "https://static.wikia.nocookie.net/nintendo/images/d/dc/Astral_Chain_(JP).jpg/revision/latest",
       "https://w.atwiki.jp/nitendo/pages/3956.html",
       "https://game-stock.nl/nl/nintendo-switch-games/466-astral-chain-jpn-4902370551563.html",
       "https://nintendo.fandom.com/wiki/File:Astral_Chain_(JP).jpg",
-      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games"
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games",
+      "https://raw.githubusercontent.com/ch0c01dxyz/nsw-titledb/master/JP.ja.json"
     ]
   },
   {
@@ -642,11 +554,12 @@
     "title": "リングフィット アドベンチャー",
     "release": "2019-10-18",
     "format": "카트리지 / 다운로드",
-    "url": "https://static.wikia.nocookie.net/nintendo/images/d/d6/Ring_Fit_Adventure_(JP).jpg/revision/latest",
+    "url": "https://img-eshop.cdn.nintendo.net/i/639545a6797c147492117c59af403e712102781599a1561942b9db739dbcf3d9.jpg",
     "sources": [
       "https://w.atwiki.jp/nitendo/pages/3956.html",
       "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games",
-      "https://nintendo.fandom.com/wiki/File:Ring_Fit_Adventure_(JP).jpg"
+      "https://nintendo.fandom.com/wiki/File:Ring_Fit_Adventure_(JP).jpg",
+      "https://raw.githubusercontent.com/ch0c01dxyz/nsw-titledb/master/JP.ja.json"
     ]
   },
   {
@@ -704,12 +617,13 @@
     "title": "東北大学加齢医学研究所 川島隆太教授監修 脳を鍛える大人のNintendo Switchトレーニング",
     "release": "2019-12-27",
     "format": "카트리지 / 다운로드",
-    "url": "https://static.wikia.nocookie.net/nintendo/images/0/06/Dr_Kawashima_Brain_Training_Switch_JP.jpg/revision/latest",
+    "url": "https://img-eshop.cdn.nintendo.net/i/14771cbd0c91dc43d409c80d01b9687d9c98736247c2bbbeb7c4aea1fc3a649c.jpg",
     "sources": [
       "https://www.nintendo.com/kr/software/switch?sftab=nintendo&spage=3",
       "https://w.atwiki.jp/nitendo/pages/3956.html",
       "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games",
-      "https://nintendo.fandom.com/wiki/File:Dr_Kawashima_Brain_Training_Switch_JP.jpg"
+      "https://nintendo.fandom.com/wiki/File:Dr_Kawashima_Brain_Training_Switch_JP.jpg",
+      "https://raw.githubusercontent.com/ch0c01dxyz/nsw-titledb/master/JP.ja.json"
     ]
   },
   {
@@ -717,11 +631,12 @@
     "title": "幻影異聞録♯FE Encore",
     "release": "2020-01-17",
     "format": "카트리지 / 다운로드",
-    "url": "https://static.wikia.nocookie.net/nintendo/images/f/f2/Tokyo_Mirage_Sessions_FE_Encore_(JP).jpg/revision/latest",
+    "url": "https://img-eshop.cdn.nintendo.net/i/c611d2a88b26a243817b216035347335d92a7f1add35c6cac69c18a8af266070.jpg",
     "sources": [
       "https://w.atwiki.jp/nitendo/pages/3956.html",
       "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games",
-      "https://nintendo.fandom.com/wiki/File:Tokyo_Mirage_Sessions_FE_Encore_(JP).jpg"
+      "https://nintendo.fandom.com/wiki/File:Tokyo_Mirage_Sessions_FE_Encore_(JP).jpg",
+      "https://raw.githubusercontent.com/ch0c01dxyz/nsw-titledb/master/JP.ja.json"
     ]
   },
   {
@@ -729,11 +644,12 @@
     "title": "ポケモン不思議のダンジョン 救助隊DX",
     "release": "2020-03-06",
     "format": "카트리지 / 다운로드",
-    "url": "https://img.japanbang.kr/data/mall/362/3/36113620200414153839.thumb.png",
+    "url": "https://img-eshop.cdn.nintendo.net/i/07a74775bd9e37864d703c8f4136c18df3fa50e143988c162b4afac1664af302.jpg",
     "sources": [
       "https://w.atwiki.jp/nitendo/pages/3956.html",
       "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games",
-      "https://japanbang.kr/mall/view/goodsNo/361136"
+      "https://japanbang.kr/mall/view/goodsNo/361136",
+      "https://raw.githubusercontent.com/ch0c01dxyz/nsw-titledb/master/JP.ja.json"
     ]
   },
   {
@@ -780,11 +696,12 @@
     "title": "世界のアソビ大全51",
     "release": "2020-06-05",
     "format": "카트리지 / 다운로드",
-    "url": "https://static.wikia.nocookie.net/nintendo/images/5/59/Clubhouse_Games_51_Worldwide_Classics_(JP).jpg/revision/latest",
+    "url": "https://img-eshop.cdn.nintendo.net/i/894d8ab352c20863f3b015f9cd75526275d5fe0c779d746da30d2b98104eabed.jpg",
     "sources": [
       "https://w.atwiki.jp/nitendo/pages/3956.html",
       "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games",
-      "https://nintendo.fandom.com/wiki/File:Clubhouse_Games_51_Worldwide_Classics_(JP).jpg"
+      "https://nintendo.fandom.com/wiki/File:Clubhouse_Games_51_Worldwide_Classics_(JP).jpg",
+      "https://raw.githubusercontent.com/ch0c01dxyz/nsw-titledb/master/JP.ja.json"
     ]
   },
   {
@@ -904,16 +821,30 @@
     ]
   },
   {
-    "key": "switch-jp-core-0061",
-    "title": "バディミッション BOND",
-    "release": "2021-01-29",
+    "key": "switch-jp-core-002-0034",
+    "title": "ゼルダ無双 厄災の黙示録",
+    "release": "2020-11-20",
     "format": "카트리지 / 다운로드",
-    "url": "https://www.japanzon.com/26669-product_hd/nintendo-buddy-mission-bond-nintendo-switch.jpg",
+    "url": "https://ec.treasure-f.com/images/1983001221058002/1500/1983001221058002_01_8308w.jpeg",
     "sources": [
       "https://www.nintendo.com/kr/software/switch?sftab=nintendo&spage=3",
       "https://w.atwiki.jp/nitendo/pages/3956.html",
       "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games",
-      "https://www.japanzon.com/en/game/6636-nintendo-buddy-mission-bond-nintendo-switch-4902370547498.html"
+      "https://ec.treasure-f.com/item/1983001221058002"
+    ]
+  },
+  {
+    "key": "switch-jp-core-0061",
+    "title": "バディミッション BOND",
+    "release": "2021-01-29",
+    "format": "카트리지 / 다운로드",
+    "url": "https://img-eshop.cdn.nintendo.net/i/b879dfea0492e6a3dbfb807a8b5c3f065fff56731d41e3c65b222595df17c152.jpg",
+    "sources": [
+      "https://www.nintendo.com/kr/software/switch?sftab=nintendo&spage=3",
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games",
+      "https://www.japanzon.com/en/game/6636-nintendo-buddy-mission-bond-nintendo-switch-4902370547498.html",
+      "https://raw.githubusercontent.com/ch0c01dxyz/nsw-titledb/master/JP.ja.json"
     ]
   },
   {
@@ -921,12 +852,13 @@
     "title": "スーパーマリオ 3Dワールド + フューリーワールド",
     "release": "2021-02-12",
     "format": "카트리지 / 다운로드",
-    "url": "https://static.wikia.nocookie.net/nintendo/images/6/6f/Super_Mario_3D_World_Bowser's_Fury_box_art_JP.jpg/revision/latest",
+    "url": "https://img-eshop.cdn.nintendo.net/i/56a5a8fee9d188547b2104c429d8118095ebdf1a977ca10179276605b187d6ee.jpg",
     "sources": [
       "https://www.nintendo.com/kr/software/switch?sftab=nintendo&spage=3",
       "https://w.atwiki.jp/nitendo/pages/3956.html",
       "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games",
-      "https://nintendo.fandom.com/wiki/File:Super_Mario_3D_World_Bowser's_Fury_box_art_JP.jpg"
+      "https://nintendo.fandom.com/wiki/File:Super_Mario_3D_World_Bowser's_Fury_box_art_JP.jpg",
+      "https://raw.githubusercontent.com/ch0c01dxyz/nsw-titledb/master/JP.ja.json"
     ]
   },
   {
@@ -971,12 +903,13 @@
     "title": "ミートピア",
     "release": "2021-05-21",
     "format": "카트리지 / 다운로드",
-    "url": "https://static.wikia.nocookie.net/nintendo/images/8/84/Miitopia_Switch_JP.webp/revision/latest",
+    "url": "https://img-eshop.cdn.nintendo.net/i/84d326867d2a489ec585244aa78f00adb4c8d9d4109d2784f541437ea8005813.jpg",
     "sources": [
       "https://www.nintendo.com/kr/software/switch?sftab=nintendo&spage=3",
       "https://w.atwiki.jp/nitendo/pages/3956.html",
       "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games",
-      "https://nintendo.fandom.com/wiki/File:Miitopia_Switch_JP.webp"
+      "https://nintendo.fandom.com/wiki/File:Miitopia_Switch_JP.webp",
+      "https://raw.githubusercontent.com/ch0c01dxyz/nsw-titledb/master/JP.ja.json"
     ]
   },
   {
@@ -984,11 +917,12 @@
     "title": "DCスーパーヒーローガールズ ティーンパワー",
     "release": "2021-06-04",
     "format": "카트리지 / 다운로드",
-    "url": "https://img.danawa.com/prod_img/500000/184/286/img/15286184_1.jpg?_v=20210923143011&shrink=360%3A360",
+    "url": "https://img-eshop.cdn.nintendo.net/i/a1626af9e9f4b7d80bc60a10bb56b54200b32663ad18c9c511b5da93dcacb46a.jpg",
     "sources": [
       "https://w.atwiki.jp/nitendo/pages/3956.html",
       "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games",
-      "https://prod.danawa.com/info/?pcode=15286184"
+      "https://prod.danawa.com/info/?pcode=15286184",
+      "https://raw.githubusercontent.com/ch0c01dxyz/nsw-titledb/master/JP.ja.json"
     ]
   },
   {
@@ -1022,14 +956,15 @@
     "title": "ゼルダの伝説 スカイウォードソード HD",
     "release": "2021-07-16",
     "format": "카트리지 / 다운로드",
-    "url": "https://www.japanzon.com/33801-product_hd/nintendo-the-legend-of-zelda-skyward-sword-hd-nintendo-switch.jpg",
+    "url": "https://img-eshop.cdn.nintendo.net/i/7e575dbcd62ff138066bd6276afda8770f8c91c80ea99d13ab7480aed91b1ae1.jpg",
     "sources": [
       "https://nintendo.fandom.com/wiki/File:The_Legend_of_Zelda_Skyward_Sword_HD_(JP).jpg",
       "https://www.japanzon.com/fr/jeux/8626-nintendo-the-legend-of-zelda-skyward-sword-hd-nintendo-switch-4902370547955.html",
       "https://www.nintendo.com/kr/software/switch?sftab=nintendo&spage=3",
       "https://static.wikia.nocookie.net/nintendo/images/0/0f/The_Legend_of_Zelda_Skyward_Sword_HD_(JP).jpg/revision/latest",
       "https://w.atwiki.jp/nitendo/pages/3956.html",
-      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games"
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games",
+      "https://raw.githubusercontent.com/ch0c01dxyz/nsw-titledb/master/JP.ja.json"
     ]
   },
   {
@@ -1062,13 +997,14 @@
     "title": "メトロイド ドレッド",
     "release": "2021-10-08",
     "format": "카트리지 / 다운로드",
-    "url": "https://www.japanzon.com/66287-product_large/nintendo-metroid-dread-for-nintendo-switch.jpg",
+    "url": "https://img-eshop.cdn.nintendo.net/i/924b1b82bc75719dba325773795096359df9e6b4be0de77efa90b0e3039c6fff.jpg",
     "sources": [
       "https://www.nintendo.com/kr/software/switch?sftab=nintendo&spage=3",
       "https://w.atwiki.jp/nitendo/pages/3956.html",
       "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games",
       "https://nintendo.fandom.com/wiki/File:Metroid_Dread_JP_box_art.png",
-      "https://www.japanzon.com/fr/jeux/16966-nintendo-metroid-dread-for-nintendo-switch-4902370548440.html"
+      "https://www.japanzon.com/fr/jeux/16966-nintendo-metroid-dread-for-nintendo-switch-4902370548440.html",
+      "https://raw.githubusercontent.com/ch0c01dxyz/nsw-titledb/master/JP.ja.json"
     ]
   },
   {
@@ -1151,12 +1087,13 @@
     "title": "Nintendo Switch Sports",
     "release": "2022-04-29",
     "format": "카트리지 / 다운로드",
-    "url": "https://img.danawa.com/prod_img/500000/905/781/img/68781905_1.jpg?_v=20241015173030&shrink=360%3A360",
+    "url": "https://img-eshop.cdn.nintendo.net/i/48fc209c453b03474e862d5b2f228bc3092cb3375b285ee2b3c417aa1f5be116.jpg",
     "sources": [
       "https://w.atwiki.jp/nitendo/pages/3956.html",
       "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games",
       "https://www.nintendo.com/kr/software/switch",
-      "https://prod.danawa.com/info/?pcode=68781905"
+      "https://prod.danawa.com/info/?pcode=68781905",
+      "https://raw.githubusercontent.com/ch0c01dxyz/nsw-titledb/master/JP.ja.json"
     ]
   },
   {
@@ -1164,12 +1101,25 @@
     "title": "マリオストライカーズ バトルリーグ",
     "release": "2022-06-10",
     "format": "카트리지 / 다운로드",
-    "url": "https://static.wikia.nocookie.net/nintendo/images/2/2c/Mario_Strikers_Battle_League_JP.jpg/revision/latest",
+    "url": "https://img-eshop.cdn.nintendo.net/i/8baef65a0d1b8b5c992c42966561196468b0838b572f77c5f6be407ee034e9dc.jpg",
     "sources": [
       "https://www.nintendo.com/kr/character/mario/lineup/",
       "https://w.atwiki.jp/nitendo/pages/3956.html",
       "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games",
-      "https://nintendo.fandom.com/wiki/File:Mario_Strikers_Battle_League_JP.jpg"
+      "https://nintendo.fandom.com/wiki/File:Mario_Strikers_Battle_League_JP.jpg",
+      "https://raw.githubusercontent.com/ch0c01dxyz/nsw-titledb/master/JP.ja.json"
+    ]
+  },
+  {
+    "key": "switch-jp-core-002-0035",
+    "title": "ファイアーエムブレム無双 風花雪月",
+    "release": "2022-06-24",
+    "format": "카트리지 / 다운로드",
+    "url": "https://item-shopping.c.yimg.jp/i/n/193_74287",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games",
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://store.shopping.yahoo.co.jp/193/74287.html"
     ]
   },
   {
@@ -1214,11 +1164,12 @@
     "title": "ベヨネッタ3",
     "release": "2022-10-28",
     "format": "카트리지 / 다운로드",
-    "url": "https://static.wikia.nocookie.net/nintendo/images/f/fb/Bayonetta_3_(JP).jpg/revision/latest",
+    "url": "https://img-eshop.cdn.nintendo.net/i/b5a7d4be2b3b4ef00ef59658c1289169f8dbd6e8cc3ae20c1405e5dec55a443e.jpg",
     "sources": [
       "https://w.atwiki.jp/nitendo/pages/3956.html",
       "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games",
-      "https://nintendo.fandom.com/wiki/File:Bayonetta_3_(JP).jpg"
+      "https://nintendo.fandom.com/wiki/File:Bayonetta_3_(JP).jpg",
+      "https://raw.githubusercontent.com/ch0c01dxyz/nsw-titledb/master/JP.ja.json"
     ]
   },
   {
@@ -1239,11 +1190,12 @@
     "title": "ポケットモンスター バイオレット",
     "release": "2022-11-18",
     "format": "카트리지 / 다운로드",
-    "url": "https://static.wikia.nocookie.net/nintendo/images/3/31/Pokemon_Violet_(JP).jpg/revision/latest",
+    "url": "https://img-eshop.cdn.nintendo.net/i/edc35683c05b4b8804872b8578f375f11bcb61ad0d862038f6cced5faca2391d.jpg",
     "sources": [
       "https://w.atwiki.jp/nitendo/pages/3956.html",
       "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games",
-      "https://nintendo.fandom.com/wiki/File:Pokemon_Violet_(JP).jpg"
+      "https://nintendo.fandom.com/wiki/File:Pokemon_Violet_(JP).jpg",
+      "https://raw.githubusercontent.com/ch0c01dxyz/nsw-titledb/master/JP.ja.json"
     ]
   },
   {
@@ -1278,11 +1230,12 @@
     "title": "メトロイドプライム リマスタード",
     "release": "2023-02-09",
     "format": "카트리지 / 다운로드",
-    "url": "https://static.wikia.nocookie.net/nintendo/images/5/5a/Metroid_Prime_Remastered_(JP).png/revision/latest",
+    "url": "https://img-eshop.cdn.nintendo.net/i/25259ab4d90f092e66e9509f01f4f9fadf7e648bcd7c901a2b229033abbaeacc.jpg",
     "sources": [
       "https://w.atwiki.jp/nitendo/pages/3956.html",
       "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games",
-      "https://nintendo.fandom.com/wiki/File:Metroid_Prime_Remastered_(JP).png"
+      "https://nintendo.fandom.com/wiki/File:Metroid_Prime_Remastered_(JP).png",
+      "https://raw.githubusercontent.com/ch0c01dxyz/nsw-titledb/master/JP.ja.json"
     ]
   },
   {
@@ -1290,11 +1243,12 @@
     "title": "星のカービィ Wii デラックス",
     "release": "2023-02-24",
     "format": "카트리지 / 다운로드",
-    "url": "https://static.wikia.nocookie.net/nintendo/images/3/38/Kirby_Adventure_Wii_Deluxe_(JP).jpg/revision/latest",
+    "url": "https://img-eshop.cdn.nintendo.net/i/021ef963fd8fdd3ba867b87dbdf0df039925c36bb3c75c5c5070f7bd58b45145.jpg",
     "sources": [
       "https://w.atwiki.jp/nitendo/pages/3956.html",
       "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games",
-      "https://nintendo.fandom.com/wiki/File:Kirby_Adventure_Wii_Deluxe_(JP).jpg"
+      "https://nintendo.fandom.com/wiki/File:Kirby_Adventure_Wii_Deluxe_(JP).jpg",
+      "https://raw.githubusercontent.com/ch0c01dxyz/nsw-titledb/master/JP.ja.json"
     ]
   },
   {
@@ -1352,11 +1306,12 @@
     "title": "エブリバディ 1-2-Switch!",
     "release": "2023-06-30",
     "format": "카트리지 / 다운로드",
-    "url": "https://static.wikia.nocookie.net/nintendo/images/d/da/Everybody_1_2_Switch_(Switch)_(JP).jpg/revision/latest",
+    "url": "https://www.nintendo.com/jp/switch/argta/products/img/soft/img__package.png",
     "sources": [
       "https://w.atwiki.jp/nitendo/pages/3956.html",
       "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games",
-      "https://nintendo.fandom.com/wiki/File:Everybody_1_2_Switch_(Switch)_(JP).jpg"
+      "https://nintendo.fandom.com/wiki/File:Everybody_1_2_Switch_(Switch)_(JP).jpg",
+      "https://www.nintendo.com/jp/switch/argta/products/soft.html"
     ]
   },
   {
@@ -1390,11 +1345,12 @@
     "title": "帰ってきた 名探偵ピカチュウ",
     "release": "2023-10-06",
     "format": "카트리지 / 다운로드",
-    "url": "https://static.wikia.nocookie.net/nintendo/images/a/a6/Detective_Pikachu_Returns_JP_box_art.png/revision/latest",
+    "url": "https://img-eshop.cdn.nintendo.net/i/8d1959b0f303e17fd13c93a658aa091f5708d6aa2616440b27c6874f41850c8a.jpg",
     "sources": [
       "https://w.atwiki.jp/nitendo/pages/3956.html",
       "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games",
-      "https://nintendo.fandom.com/wiki/File:Detective_Pikachu_Returns_JP_box_art.png"
+      "https://nintendo.fandom.com/wiki/File:Detective_Pikachu_Returns_JP_box_art.png",
+      "https://raw.githubusercontent.com/ch0c01dxyz/nsw-titledb/master/JP.ja.json"
     ]
   },
   {
@@ -1444,11 +1400,12 @@
     "title": "アナザーコード リコレクション:2つの記憶 ／ 記憶の扉",
     "release": "2024-01-19",
     "format": "카트리지 / 다운로드",
-    "url": "https://static.wikia.nocookie.net/nintendo/images/3/30/Another_Code_Recollection_JP_box_art.jpg/revision/latest",
+    "url": "https://img-eshop.cdn.nintendo.net/i/6a9b06ec61da7fe22b1f8cc04a2f234bf5e87dab5e56e5d2cc52fde89c572340.jpg",
     "sources": [
       "https://w.atwiki.jp/nitendo/pages/3956.html",
       "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games",
-      "https://nintendo.fandom.com/wiki/File:Another_Code_Recollection_JP_box_art.jpg"
+      "https://nintendo.fandom.com/wiki/File:Another_Code_Recollection_JP_box_art.jpg",
+      "https://raw.githubusercontent.com/ch0c01dxyz/nsw-titledb/master/JP.ja.json"
     ]
   },
   {
@@ -1481,11 +1438,12 @@
     "title": "フォーエバーブルー ルミナス",
     "release": "2024-05-02",
     "format": "카트리지 / 다운로드",
-    "url": "https://static.wikia.nocookie.net/nintendo/images/7/74/Forever_Blue_Luminous_(JP).jpg/revision/latest",
+    "url": "https://www.nintendo.com/jp/switch/a7lka/products/img/soft/img__package.png",
     "sources": [
       "https://w.atwiki.jp/nitendo/pages/3956.html",
       "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games",
-      "https://nintendo.fandom.com/wiki/File:Forever_Blue_Luminous_(JP).jpg"
+      "https://nintendo.fandom.com/wiki/File:Forever_Blue_Luminous_(JP).jpg",
+      "https://www.nintendo.com/jp/switch/a7lka/products/soft.html"
     ]
   },
   {
@@ -1493,12 +1451,13 @@
     "title": "ペーパーマリオRPG",
     "release": "2024-05-23",
     "format": "카트리지 / 다운로드",
-    "url": "https://static.wikia.nocookie.net/nintendo/images/8/88/Paper_Mario_The_Thousand_Year_Door_(Switch)_(JP).jpg/revision/latest",
+    "url": "https://www.nintendo.com/jp/switch/a9qda/products/img/soft/img__package.png",
     "sources": [
       "https://www.nintendo.com/kr/character/mario/lineup/",
       "https://w.atwiki.jp/nitendo/pages/3956.html",
       "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games",
-      "https://nintendo.fandom.com/wiki/File:Paper_Mario_The_Thousand_Year_Door_(Switch)_(JP).jpg"
+      "https://nintendo.fandom.com/wiki/File:Paper_Mario_The_Thousand_Year_Door_(Switch)_(JP).jpg",
+      "https://www.nintendo.com/jp/switch/a9qda/products/soft.html"
     ]
   },
   {
@@ -1518,11 +1477,12 @@
     "title": "Nintendo World Championships ファミコン世界大会",
     "release": "2024-07-18",
     "format": "카트리지 / 다운로드",
-    "url": "https://static.wikia.nocookie.net/nintendo/images/8/84/Nintendo_World_Championships_NES_Edition_Switch_JP.webp/revision/latest",
+    "url": "https://www.nintendo.com/jp/switch/a82ca/products/img/soft/img__package.png",
     "sources": [
       "https://w.atwiki.jp/nitendo/pages/3956.html",
       "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games",
-      "https://nintendo.fandom.com/wiki/File:Nintendo_World_Championships_NES_Edition_Switch_JP.webp"
+      "https://nintendo.fandom.com/wiki/File:Nintendo_World_Championships_NES_Edition_Switch_JP.webp",
+      "https://www.nintendo.com/jp/switch/a82ca/products/soft.html"
     ]
   },
   {
@@ -1542,11 +1502,12 @@
     "title": "ゼルダの伝説 知恵のかりもの",
     "release": "2024-09-26",
     "format": "카트리지 / 다운로드",
-    "url": "https://static.wikia.nocookie.net/nintendo/images/7/77/The-legend-of-zelda-echoes-of-wisdom-jp.webp/revision/latest",
+    "url": "https://www.nintendo.com/jp/switch/bdgea/products/img/soft/img__package.png",
     "sources": [
       "https://w.atwiki.jp/nitendo/pages/3956.html",
       "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games",
-      "https://nintendo.fandom.com/wiki/File:The-legend-of-zelda-echoes-of-wisdom-jp.webp"
+      "https://nintendo.fandom.com/wiki/File:The-legend-of-zelda-echoes-of-wisdom-jp.webp",
+      "https://www.nintendo.com/jp/switch/bdgea/products/soft.html"
     ]
   },
   {
@@ -1554,12 +1515,13 @@
     "title": "スーパー マリオパーティ ジャンボリー",
     "release": "2024-10-17",
     "format": "카트리지 / 다운로드",
-    "url": "https://static.wikia.nocookie.net/nintendo/images/2/20/Super_Mario_Party_Jamboree_JP_box_art.jpg/revision/latest",
+    "url": "https://www.nintendo.com/jp/switch/a7hla/products/img/soft/img__package.png",
     "sources": [
       "https://w.atwiki.jp/nitendo/pages/3956.html",
       "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games",
       "https://www.nintendo.com/kr/software/switch",
-      "https://nintendo.fandom.com/wiki/File:Super_Mario_Party_Jamboree_JP_box_art.jpg"
+      "https://nintendo.fandom.com/wiki/File:Super_Mario_Party_Jamboree_JP_box_art.jpg",
+      "https://www.nintendo.com/jp/switch/a7hla/products/soft.html"
     ]
   },
   {
@@ -1567,12 +1529,13 @@
     "title": "マリオ&ルイージRPG ブラザーシップ!",
     "release": "2024-11-07",
     "format": "카트리지 / 다운로드",
-    "url": "https://static.wikia.nocookie.net/nintendo/images/2/21/Mario_%26_Luigi_Brothership_JP_box_art.jpg/revision/latest",
+    "url": "https://www.nintendo.com/jp/switch/a8e6a/products/img/soft/img__package.png",
     "sources": [
       "https://www.nintendo.com/kr/character/mario/lineup/",
       "https://w.atwiki.jp/nitendo/pages/3956.html",
       "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games",
-      "https://nintendo.fandom.com/wiki/File:Mario_%26_Luigi_Brothership_JP_box_art.jpg"
+      "https://nintendo.fandom.com/wiki/File:Mario_%26_Luigi_Brothership_JP_box_art.jpg",
+      "https://www.nintendo.com/jp/switch/a8e6a/products/soft.html"
     ]
   },
   {
@@ -1602,6 +1565,18 @@
     ]
   },
   {
+    "key": "switch-jp-pokemon-friends",
+    "title": "ポケモンフレンズ",
+    "release": "2025-07-22",
+    "format": "다운로드",
+    "url": "https://assets.nintendo.com/image/upload/f_auto/q_auto/dpr_1.5/store/software/switch/70010000102052/73b5119303dffdc9b041a208359ae5965985a835bfc230a912cb48287bd29da0",
+    "sources": [
+      "https://www.pokemon-friends.jp/",
+      "https://www.nintendo.com/jp/topics/article/cd2cbac7-ce91-4a85-becf-f5c1f5b6b838",
+      "https://www.nintendo.com/us/store/products/pokemon-friends-switch/"
+    ]
+  },
+  {
     "key": "switch-jp-core-0116",
     "title": "スーパーマリオギャラクシー",
     "release": "2025-10-02",
@@ -1619,12 +1594,13 @@
     "title": "スーパーマリオギャラクシー 2",
     "release": "2025-10-02",
     "format": "다운로드",
-    "url": "https://image.biccamera.com/img/00000014472782_A01.jpg?sr.dh=600&sr.dw=600&sr.jqh=60&sr.mat=1",
+    "url": "https://www.nintendo.com/jp/switch/bpdla/assets/img/product_pict02.webp",
     "sources": [
       "https://www.nintendo.com/kr/character/mario/lineup/",
       "https://w.atwiki.jp/nitendo/pages/3956.html",
       "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games",
-      "https://www.biccamera.com/bc/item/14472782/"
+      "https://www.biccamera.com/bc/item/14472782/",
+      "https://www.nintendo.com/jp/switch/bpdla/index.html"
     ]
   },
   {
@@ -1640,15 +1616,79 @@
     ]
   },
   {
-    "key": "switch-jp-pokemon-friends",
-    "title": "ポケモンフレンズ",
-    "release": "2025-07-22",
-    "format": "다운로드",
-    "url": "https://assets.nintendo.com/image/upload/f_auto/q_auto/dpr_1.5/store/software/switch/70010000102052/73b5119303dffdc9b041a208359ae5965985a835bfc230a912cb48287bd29da0",
+    "key": "switch-jp-core-002-0026",
+    "title": "メトロイドプライム4 ビヨンド",
+    "release": "2025-12-04",
+    "format": "카트리지 / 다운로드",
+    "url": "https://shop.r10s.jp/mediaworldkaitoriworld/cabinet/1046/2/cg10462242.jpg",
     "sources": [
-      "https://www.pokemon-friends.jp/",
-      "https://www.nintendo.com/jp/topics/article/cd2cbac7-ce91-4a85-becf-f5c1f5b6b838",
-      "https://www.nintendo.com/us/store/products/pokemon-friends-switch/"
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games",
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://item.rakuten.co.jp/mediaworldkaitoriworld/10462242000/"
+    ]
+  },
+  {
+    "key": "switch-jp-core-002-0027",
+    "title": "ポケットモンスター ファイアレッド",
+    "release": "2026-02-27",
+    "format": "다운로드",
+    "url": "https://www.pokemoncenter-online.com/a/img/item/4571625080211/L/2d97424e6a8ba9daf76b1ffb1e02a0ed0b103ceef92d0203b3e95e02323b2b7b.jpg",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games",
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://www.pokemoncenter-online.com/4571625080211.html"
+    ]
+  },
+  {
+    "key": "switch-jp-core-002-0028",
+    "title": "ポケットモンスター リーフグリーン",
+    "release": "2026-02-27",
+    "format": "다운로드",
+    "url": "https://i0.wp.com/uploads.saigacdn.com/2026/02/nintendo-switch-pokemon-firered-leafgreen-announcement-06.jpg",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games",
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://saiganak.com/news/nintendo-switch-pokemon-firered-leafgreen-announcement/"
+    ]
+  },
+  {
+    "key": "switch-jp-core-002-0029",
+    "title": "Pokémon Champions",
+    "release": "2026-04-08",
+    "format": "다운로드",
+    "url": "https://cimg.kgl-systems.io/camion/files/71269/ogp_arai.jpg?x=1280",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games",
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://dengekionline.com/article/202604/71269"
+    ]
+  },
+  {
+    "key": "switch-jp-core-002-0030",
+    "title": "トモダチコレクション わくわく生活",
+    "release": "2026-04-16",
+    "format": "카트리지 / 다운로드",
+    "url": "https://ec.treasure-f.com/images/1045010334744064/1500/1045010334744064_01_5354w.jpeg",
+    "sources": [
+      "https://www.nintendo.com/jp/switch/blfga/products/soft.html",
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games",
+      "https://www.nintendo.com/kr/software/switch",
+      "https://ec.treasure-f.com/item/1045010334744064"
+    ]
+  },
+  {
+    "key": "switch-jp-core-002-0031",
+    "title": "リズム天国 ミラクルスターズ",
+    "release": "2026-07-02",
+    "format": "카트리지 / 다운로드",
+    "url": "https://www.nintendo.com/jp/switch/bflta/products/img/soft/img__package.png",
+    "sources": [
+      "https://w.atwiki.jp/nitendo/pages/3956.html",
+      "https://en.wikipedia.org/wiki/List_of_Nintendo_hybrid_console_video_games",
+      "https://www.nintendo.com/kr/software/switch",
+      "https://www.yamada-denkiweb.com/2821537017/",
+      "https://www.nintendo.com/jp/switch/bflta/products/soft.html"
     ]
   }
 ]
