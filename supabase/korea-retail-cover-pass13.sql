@@ -1,0 +1,7 @@
+with v(k,u,s) as(values ('kr-existing-switch-jp-core-0010','https://i.ebayimg.com/images/g/aZYAAOSwXvZfJX6a/s-l1200.jpg','https://www.ebay.com/itm/392893883123'),
+('kr-bulk4-switch-jp-core-002-0035','https://gamewoori.com/web/product/big/shop1_4296e0d59a4d5dfcc397f3c854966fe0.jpg','https://gamewoori.com/product/닌텐도-스위치-파이어-엠블렘-무쌍-풍화설월/14141/'),
+('kr-bulk3-switch-jp-core-0096','https://m.sj-game.com/web/product/big/202306/c68f003f448ef17c72ff7a70ec5c9899.jpg','https://m.sj-game.com/product/switch-에브리바디-1-2-스위치-한글판/3775/'),
+('kr-switch2-jp-core-002-0006','https://image.coupangcdn.com/image/vendor_inventory/8e43/2996af992fc1928e756ab26ad8fb731bcf71a3f57383f1d82e00fea78ccf.jpg','https://www.coupang.com/vp/products/8935809790'),
+('kr-bulk4b-switch2-jp-core-002-0018','https://image.yes24.com/goods/186936225/L','https://www.nintendo.com/kr/games/switch2/aakga/products/soft.html'),
+('kr-existing-switch2-jp-core-002-0004','https://gamewoori.com/web/product/extra/big/shop1_89d843a04dcf8d0ebc823a28a3437055.jpg','https://gamewoori.com/product/닌텐도-스위치-2-젤다의전설-티어스-오브-더-킹덤/17314/'),
+('kr-existing-switch2-jp-core-002-0003','https://img.danuri.io/catalog-image/516/205/088/b3582b67de954ac29b3781a029e90d97.jpg?_v=20260418100143&shrink=360%3A360','https://prod.danawa.com/info/?pcode=88205516')) update game_editions e set cover_url=v.u,source_urls=array(select distinct x from unnest(coalesce(e.source_urls,array[]::text[])||array[v.s]) x) from v where e.source_key=v.k and e.region='KR' and nullif(e.cover_url,'') is null returning e.source_key;
