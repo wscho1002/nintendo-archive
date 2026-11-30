@@ -1,0 +1,12 @@
+-- Japanese Wii packaging confirmed in indexed image results; preserve existing covers.
+WITH p(catalog_key,url,source) AS (VALUES
+('wii-curated-0004','https://www.japanzon.com/140885-product_large/nintendo-odoru-made-in-wario-for-nintendo-wii.jpg','https://www.japanzon.com/en/nintendo/35967-nintendo-odoru-made-in-wario-for-nintendo-wii-4902370515619.html'),
+('wii-curated-0017','https://ilarge.lisimg.com/image/253049/740full-bleach-wii%3A-hakujin-kirameku-rondo-%5Bjp-import%5D-cover.jpg','https://www.listal.com/viewimage/253049'),
+('wii-curated-0023','https://www.gavas.jp/upload/save_image/10904.jpg','https://www.gavas.jp/products/detail.php?product_id=10904'),
+('wii-curated-0026','https://japanyoukoso.com/cdn/shop/files/IMG_5905-Photoroom.jpg?v=1753685573','https://japanyoukoso.com/products/naruto-shippuden-ex-wii-game-japan-ver-anime-fighting-game'),
+('wii-curated-0027','https://s.pacn.ws/1/p/4o/densha-de-go-shinkansen-ex-sanyou-shinkansen-hen-84390.2.jpg?v=rs9mmn','https://www.play-asia.com/densha-de-go-shinkansen-ex-sanyou-shinkansen-hen/13/701t46'),
+('wii-curated-0066','https://www.gavas.jp/upload/save_image/10557.jpg','https://www.gavas.jp/products/detail.php?product_id=10557'),
+('wii-jp-2008-0001','https://s.pacn.ws/1/p/68/pa.112386.1.png?v=jt15nc','https://www.play-asia.com/en/kateikyoushi-hitman-reborn-dream-hyper-battle-wii/13/702epu'),
+('wii-jp-2008-0015','https://eccdn.geo-online.co.jp/ec_media_images/5081108-01.jpg','https://ec.geo-online.co.jp/shop/g/g508110802/'),
+('wii-jp-2008-0016','https://www.gavas.jp/upload/save_image/10989.jpg','https://www.gavas.jp/products/list.php?category_id=16')
+), changed AS (UPDATE public.games g SET cover_url=p.url,source_urls=CASE WHEN p.source=ANY(coalesce(g.source_urls,'{}')) THEN g.source_urls ELSE array_append(coalesce(g.source_urls,'{}'),p.source) END FROM p WHERE g.catalog_key=p.catalog_key AND g.platform_id='wii' AND nullif(trim(g.cover_url),'') IS NULL AND NOT EXISTS(SELECT 1 FROM public.games x WHERE x.cover_url=p.url AND x.id<>g.id) RETURNING g.id,g.catalog_key,g.cover_url), matched AS (UPDATE public.libretro_cover_matches m SET status='matched',matched_url=c.cover_url,reason='Japanese packaging verified from source image; browser rendering not tested',updated_at=now() FROM changed c WHERE m.game_id=c.id RETURNING m.game_id) SELECT (SELECT count(*) FROM changed) updated,(SELECT count(*) FROM matched) match_records,(SELECT json_agg(catalog_key) FROM changed) keys;
