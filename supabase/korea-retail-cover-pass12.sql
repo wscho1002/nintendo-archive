@@ -1,0 +1,5 @@
+with v(k,u,s) as(values ('kr-3ds-0032-selects','https://gamewoori.com/web/product/big/shop1_5fda50d417fbe53e8b1e389b30082929.jpg','https://gamewoori.com/product/3ds-%ED%99%94%EC%84%9D%ED%8C%8C%EC%9D%B4%ED%84%B0/13332/'),
+('kr-wii-0005-selects','https://photo3.enuri.info/data/images/service/middle/8084000/8084714.jpg','https://www.enuri.com/detail.jsp?modelno=8084714'),
+('kr-wii-0014-selects','https://img.danuri.io/catalog-image/019/744/002/6cc70347865343d6ad2b56ff29e9b20d.jpg?_v=20260404062110','https://prod.danawa.com/info/?pcode=2744019'),
+('kr-wii-0016-selects','https://i.ebayimg.com/images/g/x4MAAeSw7u5oePrC/s-l1200.jpg','https://www.ebay.com/itm/317091017441'),
+('kr-wii-0015-selects','https://mario.wiki.gallery/images/4/48/Mario_Power_Soccer_Korean_Selects.png','https://www.mariowiki.com/File:Mario_Power_Soccer_Korean_Selects.png')) update game_editions e set cover_url=v.u,source_urls=array(select distinct x from unnest(coalesce(e.source_urls,array[]::text[])||array[v.s]) x) from v where e.source_key=v.k and e.region='KR' and nullif(e.cover_url,'') is null returning e.source_key;
