@@ -11,7 +11,7 @@ await new Promise(r=>server.listen(0,'127.0.0.1',r));
 const origin='http://127.0.0.1:'+server.address().port;
 const mock=String.raw`
 const uid='10000000-0000-4000-8000-000000000001', gid='20000000-0000-4000-8000-000000000001', cid='30000000-0000-4000-8000-000000000001';
-const fixture={platforms:[{id:'n64',name:'Nintendo 64',sort_order:1,launch_year:1996}],games:[{id:cid,platform_id:'n64',title_ko:'테스트 젤다',title_ja:'ゼルダ',release_jp:'1998-11-21',nintendo_published:true,cover_url:'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+X39sAAAAASUVORK5CYII='}],user_games:[{id:gid,user_id:uid,catalog_id:cid,status:'클리어',first_played_on:'2026-11-01',cleared_on:'2026-11-02',next_task:'',manual_minutes:0,tags:[]}],achievements:[{id:'40000000-0000-4000-8000-000000000001',user_id:uid,user_game_id:gid,title:'테스트 업적',category:'던전',difficulty:'보통',completed:false,is_hidden:false,sort_order:0,image_url:null,image_path:null}],play_sessions:[{id:'50000000-0000-4000-8000-000000000001',user_id:uid,user_game_id:gid,played_on:'2026-11-02',duration_minutes:60}],journal_entries:[],reviews:[],collection_items:[],series:[],game_series:[],game_relations:[],game_editions:[],user_preferences:[]};
+const fixture={platforms:[{id:'n64',name:'Nintendo 64',sort_order:1,launch_year:1996}],games:[{id:cid,platform_id:'n64',title_ko:'테스트 젤다',title_ja:'ゼルダ',release_jp:'1998-11-21',nintendo_published:true,cover_url:'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+X39sAAAAASUVORK5CYII='}],user_games:[{id:gid,user_id:uid,catalog_id:cid,status:'클리어',first_played_on:'2026-11-01',cleared_on:'2026-11-02',next_task:'',manual_minutes:0,tags:[]}],achievements:[{id:'40000000-0000-4000-8000-000000000001',user_id:uid,user_game_id:gid,title:'테스트 업적',category:'던전',difficulty:'보통',completed:false,is_hidden:false,sort_order:0,image_url:null,image_path:null}],play_sessions:[{id:'50000000-0000-4000-8000-000000000001',user_id:uid,user_game_id:gid,played_on:'2026-11-02',duration_minutes:60}],journal_entries:[],reviews:[],collection_items:[],series:[],game_series:[],game_relations:[],game_editions:[],hardware_catalog:[{id:'n64-console-fixture',platform_id:'n64',category:'console',model_family:'Nintendo 64',name_ko:'닌텐도 64 기본형',name_ja:'NINTENDO64',variant_kind:'base',region:'JP',model_code:'NUS-001',release_date:'1996-06-23',release_precision:'day',source_urls:['https://www.nintendo.co.jp/corporate/history/index.html']}],user_preferences:[]};
 const ok=(data,count=null)=>({data,error:null,count});let stamp=0;
 function query(t){let filters=[],op='read',values=null,wantCount=false;const matches=x=>filters.every(([k,v])=>x[k]===v);function result(){const rows=fixture[t]||(fixture[t]=[]);if(op==='insert'){const xs=(Array.isArray(values)?values:[values]).map(x=>({...x,...(['collection_items','user_games'].includes(t)&&!x.id?{id:'60000000-0000-4000-8000-'+String(stamp+1).padStart(12,'0')}:{ }),updated_at:'2026-11-29T00:00:'+String(++stamp).padStart(2,'0')+'Z'}));rows.push(...xs);return ok(xs)}if(op==='update'){const xs=rows.filter(matches);for(const x of xs)Object.assign(x,values,{updated_at:'2026-11-29T00:00:'+String(++stamp).padStart(2,'0')+'Z'});return ok(xs)}const xs=rows.filter(matches);return ok(xs,wantCount?xs.length:null)}
 const q={select:(cols,opts)=>{wantCount=Boolean(opts?.count);return q},order:()=>q,eq:(k,v)=>{filters.push([k,v]);return q},is:(k,v)=>{filters.push([k,v]);return q},insert:v=>{op='insert';values=v;return q},update:v=>{op='update';values=v;return q},range:async(a,b)=>{const r=result();return ok(structuredClone(r.data.slice(a,b+1)),r.count)},single:async()=>ok(structuredClone(result().data[0])),then:(resolve,reject)=>Promise.resolve(structuredClone(result())).then(resolve,reject)};return q}
@@ -76,11 +76,16 @@ try{
  await page.locator('#modal select[name="region"]').selectOption('한국판');
  await page.locator('#modal select[name="package"]').selectOption('풀박스');
  await page.locator('#modal input[name="part-설명서"]').check();
+ await page.locator('#modal input[name="part-찌라시"]').check();
+ assert.equal(await page.locator('#modal input[name="part-특전"]').count(),0);
+ await page.locator('#modal input[name="components"]').fill('특전');
  await page.locator('#modal input[name="price"]').fill('25000');
  await page.locator('#modal button[type="submit"]').click();
  await page.locator('.shelf-card').filter({hasText:'테스트 젤다'}).waitFor();
  assert.match(await page.locator('.shelf-card').innerText(),/한국판/);
  assert.match(await page.locator('.shelf-card').innerText(),/설명서/);
+ assert.match(await page.locator('.shelf-card').innerText(),/찌라시/);
+ assert.match(await page.locator('.shelf-card').innerText(),/특전/);
  await page.locator('[data-collection-completeness]').selectOption('complete');
  assert.equal(await page.locator('.shelf-card').count(),1);
  const csvPromise=page.waitForEvent('download');
@@ -107,6 +112,15 @@ try{
    await page.locator('#nav [data-id="'+name+'"]').click();
    assert.ok((await page.locator('#content').innerText()).trim().length>0,'Empty route '+name);
  }
+ await page.locator('#nav [data-id="hardware"]').click();
+ await page.getByRole('heading',{name:'게임기 도감'}).waitFor();
+ await page.locator('#hardware-search').fill('NUS-001');
+ await page.locator('.hardware-card').first().click();
+ await page.getByRole('heading',{name:'닌텐도 64 기본형'}).waitFor();
+ assert.match(await page.locator('#content').innerText(),/1996-06-23/);
+ await page.setViewportSize({width:390,height:844});
+ await page.getByRole('button',{name:'← 게임기 도감'}).click();
+ assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth+2),'Hardware mobile overflow');
  assert.deepEqual(errors,[],'Browser runtime errors');
  console.log('Browser smoke passed: desktop home, chronology, goal save, achievement search, image preview and save, mobile navigation, collection creation, CSV and read-only backup check.');
 }finally{await browser?.close();await new Promise(r=>server.close(r))}
