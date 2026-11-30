@@ -1,0 +1,7 @@
+with v(k,u,s) as (values
+('kr-bulk4b-switch-bundle-galaxy-1-2','https://img.danawa.com/prod_img/500000/659/085/img/98085659_1.jpg?shrink=360%3A360','https://dpg.danawa.com/mobile/news/view?boardSeq=62&listSeq=5912033'),
+('kr-bulk4-wii-sports-bundle','https://img.danuri.io/catalog-image/644/854/002/903d59b11a244ae294dd67fd477960c4.jpg?_v=20220404152533','https://prod.danawa.com/info/?pcode=2854644'))
+update game_editions e set cover_url=v.u,source_urls=array(select distinct x from unnest(coalesce(e.source_urls,array[]::text[])||array[v.s]) x) from v where e.source_key=v.k and e.region='KR' and nullif(e.cover_url,'') is null;
+update game_editions set local_title='삐요다마리 DS',local_publisher='삼지게임즈',source_urls=array(select distinct x from unnest(coalesce(source_urls,array[]::text[])||array['https://game.donga.com/53330/','https://m.etnews.com/201009080052']) x) where source_key='kr-ds-bulk2-080' and local_title='삐요다미리 DS';
+update games set title_ko='삐요다마리 DS',title_ko_kind='official',source_urls=array(select distinct x from unnest(coalesce(source_urls,array[]::text[])||array['https://game.donga.com/53330/']) x) where catalog_key='kr-original-kr-ds-bulk2-080' and title_ko='삐요다미리 DS';
+update korea_release_candidates set title_ko='삐요다마리 DS',publisher='삼지게임즈',source_url='https://game.donga.com/53330/' where id='kr-ds-bulk2-080' and title_ko='삐요다미리 DS';
