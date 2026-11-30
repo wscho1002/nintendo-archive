@@ -436,3 +436,61 @@ button:focus-visible,a:focus-visible,summary:focus-visible{outline:2px solid var
 
 /* A remote image must never mask the title until the browser has decoded it. */
 .cover[data-cover-state="pending"] img,.cover[data-cover-state="missing"] img,.cover[data-cover-state="failed"] img{opacity:0;pointer-events:none}.cover[data-cover-state="loaded"] img{opacity:1}
+
+/* 1.1.0: curated collection and mobile-first visual system */
+:root{--radius:16px;--sidebar:242px;--section-gap:18px;--surface-shadow:0 8px 24px #0000000d}
+html[data-theme=light]{--surface-shadow:0 8px 24px #17352b0b}
+#content{max-width:1440px;padding-bottom:36px}
+.panel,.game-card,.shelf-card{box-shadow:var(--surface-shadow)}
+.section-hero{padding:clamp(20px,3vw,36px);border:1px solid var(--border);background:radial-gradient(ellipse at 100% 0%,color-mix(in srgb,var(--accent) 13%,var(--surface)),transparent 66%),var(--surface)}
+.collection-hero{display:flex;align-items:flex-end;justify-content:space-between;gap:18px;flex-wrap:wrap;min-height:160px}
+.collection-hero h1{margin:6px 0 8px}
+.collection-hero .row{flex-shrink:0}
+.collection-add-panel{border-top:3px solid var(--accent)}
+.collection-pick-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px}
+.collection-pick{display:grid;grid-template-columns:64px minmax(0,1fr);gap:12px;text-align:left;min-width:0;align-items:center;background:var(--bg);padding:9px}
+.collection-pick .cover{aspect-ratio:3/4;padding:5px;border-radius:7px;min-height:0}
+.collection-pick .cover strong{font-size:9px;overflow-wrap:anywhere}
+.collection-pick .cover-platform,.collection-pick .cover-state{display:none}
+.collection-pick>div:last-child{display:grid;gap:5px;min-width:0}
+.collection-pick b{font-size:14px;line-height:1.35;overflow-wrap:anywhere}
+.collection-pick .pill{justify-self:start}
+.collection-tools{grid-template-columns:repeat(auto-fit,minmax(140px,1fr))}
+.collection-tools input{grid-column:1/-1}
+.collection-shelf{grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:16px}
+.collection-shelf.shelf-list{grid-template-columns:1fr}
+.shelf-card{border-radius:16px;overflow:hidden;min-width:0}
+.shelf-art .cover{aspect-ratio:3/4;min-height:0;background:var(--bg)}
+.shelf-card>.stack{min-width:0;overflow-wrap:anywhere}
+.shelf-card h3{font-size:16px;line-height:1.4;letter-spacing:-.02em}
+.shelf-card .row:last-child button{flex:1;min-height:40px}
+.component-checks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px 12px;padding:12px;border:1px solid var(--border);border-radius:12px;background:var(--bg)}
+.component-checks>small{grid-column:1/-1}
+.component-checks label{margin:0;min-height:38px;font-size:14px}
+.component-checks input[type=checkbox]{flex:0 0 20px}
+.backup-choice{border-left:3px solid var(--accent)}
+#modal .form-footer{gap:8px}
+.game-card .body{min-width:0}
+.game-card .body>b{overflow-wrap:anywhere}
+@media(max-width:800px){
+ #content{padding-bottom:calc(78px + env(safe-area-inset-bottom,0px))}
+ .section-hero{padding:18px}
+ .collection-hero{min-height:0;align-items:stretch}
+ .collection-hero .row{width:100%}
+ .collection-hero .row button{flex:1;min-height:44px}
+ .collection-tools{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+ .collection-pick-grid{grid-template-columns:1fr}
+ .collection-pick{grid-template-columns:56px minmax(0,1fr);min-height:78px}
+ .collection-shelf{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+ .collection-shelf.shelf-list{grid-template-columns:1fr}
+ .shelf-card{padding:8px;gap:9px}
+ .shelf-card h3{font-size:14px}
+ .shelf-card .row:last-child button{min-height:44px;padding:6px}
+ .shelf-list .shelf-card{grid-template-columns:minmax(78px,100px) minmax(0,1fr)}
+ .collection-tools select{min-width:0;font-size:16px}
+ .component-checks{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .form-footer{padding-bottom:env(safe-area-inset-bottom,0px)}
+ #mobile-nav{padding-bottom:env(safe-area-inset-bottom,0px)}
+}
+@media(max-width:360px){.collection-hero .row button{font-size:13px}.shelf-card .row:last-child{flex-direction:column;align-items:stretch}.shelf-card .row:last-child button{width:100%}}
+@media(prefers-reduced-motion:reduce){.game-card,.shelf-card,button{transition:none!important}}
