@@ -62,5 +62,17 @@ function csvCell(value){let s=String(value??'');if(/^[\s\uFEFF]*[=+\-@]/.test(s)
 function collectionCsv(items,gameTitle){const header=['게임','지역','소장 유형','소장 형태','판본','상태','구성품','가격','통화','구매일','구매처','보관 위치','비고'];return [header,...items.map(x=>[gameTitle(x.user_game_id),collectionRegion(x.region),x.ownership_type,x.package_type,x.edition_name,x.condition,(x.components||[]).join(' / '),x.price,x.currency,x.purchased_on,x.purchased_from,x.location_note,x.note])].map(row=>row.map(csvCell).join(',')).join('\r\n')}
 function backupCounts(snapshot,keys){return Object.fromEntries(keys.map(k=>[k,Array.isArray(snapshot[k])?snapshot[k].length:0]))}
 function backupManifestIssue(snapshot,keys){if(!snapshot.manifest)return '';const counts=snapshot.manifest.counts;if(!counts||keys.some(k=>!Array.isArray(snapshot[k])||counts[k]!==snapshot[k].length))return '백업 기록 수가 검증 정보와 일치하지 않습니다.';return ''}
-return Object.freeze({collectionRegion,collectionSummary,collectionEditionIssue,collectionCsv,backupCounts,backupManifestIssue,date,timeline,annual,validGoal,goals,mergeGoal,goalProgress,scopeCoverage,legacyImageList,legacyPlan,legacyExportGames,mergeMissingGoals,completionDate,imageValue,validateLegacyImages,snapshotAudit,imageSources});
+// Crop rectangle in the rotated image coordinate system. Never upscale saved photos.
+function photoCropGeometry(width,height,turn=0,ratio=0,zoom=1,panX=0,panY=0,maxEdge=2400){
+ if(!Number.isFinite(width)||!Number.isFinite(height)||width<1||height<1)throw Error('잘못된 사진 크기');
+ turn=((Math.round(Number(turn)||0)%4)+4)%4;
+ const w=turn%2?height:width,h=turn%2?width:height;
+ const clamp=(n,min,max)=>Math.min(max,Math.max(min,Number.isFinite(Number(n))?Number(n):0));
+ const r=Number(ratio)>0&&Number.isFinite(Number(ratio))?clamp(ratio,0.1,10):w/h;
+ const z=clamp(zoom,1,5),cw=Math.min(w,h*r)/z,ch=cw/r;
+ const x=(w-cw)*(clamp(panX,-1,1)+1)/2,y=(h-ch)*(clamp(panY,-1,1)+1)/2;
+ const scale=Math.min(1,clamp(maxEdge,1,4096)/Math.max(cw,ch));
+ return {turn,w,h,x,y,cw,ch,outW:Math.max(1,Math.round(cw*scale)),outH:Math.max(1,Math.round(ch*scale))};
+}
+return Object.freeze({photoCropGeometry,collectionRegion,collectionSummary,collectionEditionIssue,collectionCsv,backupCounts,backupManifestIssue,date,timeline,annual,validGoal,goals,mergeGoal,goalProgress,scopeCoverage,legacyImageList,legacyPlan,legacyExportGames,mergeMissingGoals,completionDate,imageValue,validateLegacyImages,snapshotAudit,imageSources});
 })();
