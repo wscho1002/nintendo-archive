@@ -1,0 +1,2 @@
+-- Remove redundant Japanese gloss from already translated GBA title.
+UPDATE public.games SET title_ko='신의 기술 ILLUSION OF THE EVIL EYES' WHERE catalog_key='gba-list-0164' AND title_ko='신의 기술(記述) ILLUSION OF THE EVIL EYES' RETURNING catalog_key;
