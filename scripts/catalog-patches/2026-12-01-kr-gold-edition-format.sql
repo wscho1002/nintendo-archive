@@ -1,0 +1,2 @@
+-- Korean Gold Edition was preinstalled on the console SD card, not a separate cartridge.
+update public.game_editions set format='다운로드',edition_name='골드 에디션 (3DS XL 본체 SD 카드 동봉)',source_urls=array(select distinct s from unnest(coalesce(source_urls,'{}'::text[])||array['https://www.etnews.com/20140818000161','https://game.donga.com/75081/']) s) where id='f3e7aad1-0563-4ecd-aca5-6038ed049fa5'::uuid and region='KR' and format='카트리지' returning local_title,format,edition_name;
