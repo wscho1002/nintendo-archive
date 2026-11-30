@@ -1,0 +1,10 @@
+-- Images visually matched to exact Korean edition; Nintendo Selects distinct from base release.
+with v(k,u,s) as(values ('kr-3ds-0036-selects','https://m.hashtech.co.kr/web/product/big/201807/1244_shop1_15319703083936.jpg','https://m.hashtech.co.kr/product/3ds-%EB%A3%A8%EC%9D%B4%EC%A7%80%EB%A7%A8%EC%85%98-%EB%8B%A4%ED%81%AC%EB%AC%B8-%EB%8B%8C%ED%85%90%EB%8F%84-%EC%85%80%EB%A0%89%EC%B8%A0-%ED%95%9C%EA%B8%80%ED%8C%90/1244/'),
+('kr-3ds-0010-selects','https://thumbnail.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/2018/07/23/15/1/c3de329f-aabd-4b3f-a447-1ef2d4eeb532.jpg','https://www.coupang.com/vp/products/112838194'),
+('kr-bulk3-final-3ds-jp-2016-0050-selects','https://i.ebayimg.com/images/g/x7kAAOSw1NNiBbn6/s-l400.jpg','https://www.ebay.com/itm/393926915780'),
+('kr-3ds-0028-selects','https://cdn.miiwiki.org/thumb/5/59/TL_Cover_artwork_Korea_Nintendo_Select.png/600px-TL_Cover_artwork_Korea_Nintendo_Select.png','https://miiwiki.org/wiki/Tomodachi_Life'),
+('kr-3ds-0025-selects','https://i.ebayimg.com/images/g/C5EAAOSwXtdiEFge/s-l400.jpg','https://www.ebay.com/itm/393945527186'),
+('kr-3ds-0006-selects','https://i.ebayimg.com/images/g/Xg4AAOSwRkpiEZkX/s-l1200.jpg','https://www.ebay.com/itm/393947469504'),
+('kr-bulk3-switch-jp-core-0013','https://img.danawa.com/prod_img/500000/669/780/img/17780669_1.jpg?_v=20240520150023&shrink=360%3A360','https://prod.danawa.com/info/?pcode=17780669'),
+('kr-bulk3-switch-jp-core-0014','https://img.danuri.io/catalog-image/672/780/017/241f64036a044027a0eeb62c80fb0359.jpg?_v=20260426082458&shrink=360%3A360','https://prod.danawa.com/info/?pcode=17780672'),
+('kr-bulk3-switch-jp-core-0092','https://www.nintendo.com/kr/front_images/news/1208/6e142f732452dc2fcfa3d562fde93de2.jpg','https://www.nintendo.com/kr/news/article/d2lZTmpXRFNKUkFCVW5JODJ6dklIZz09')) update game_editions e set cover_url=v.u,source_urls=array(select distinct x from unnest(coalesce(e.source_urls,array[]::text[])||array[v.s]) x) from v where e.source_key=v.k and e.region='KR' and nullif(e.cover_url,'') is null returning e.source_key;
