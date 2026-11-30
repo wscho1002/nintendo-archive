@@ -1,0 +1,26 @@
+-- Manually matched Japanese Wii U retail boxart filenames; exclude ambiguous bundles and digital-only products.
+WITH p(catalog_key,url) AS (VALUES
+('wiiu-curated-0020','https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii_U/master/Named_Boxarts/Dragon%20Quest%20X%20-%20Mezameshi%20Itsutsu%20no%20Shuzoku%20Online%20(Japan)%20(Rev%201).png'),
+('wiiu-curated-0019','https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii_U/master/Named_Boxarts/Game%20%26%20Wario%20(Japan)%20(Rev%201).png'),
+('wiiu-curated-0021','https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii_U/master/Named_Boxarts/Biohazard%20-%20Revelations%20-%20Unveiled%20Edition%20(Japan)%20(Rev%201).png'),
+('wiiu-curated-0024','https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii_U/master/Named_Boxarts/F1%20Race%20Stars%20-%20Powered%20Up%20Edition%20(Japan)%20(Rev%201).png'),
+('wiiu-curated-0031','https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii_U/master/Named_Boxarts/Wonderful%20101%2C%20The%20(Japan).png'),
+('wiiu-curated-0033','https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii_U/master/Named_Boxarts/Zelda%20no%20Densetsu%20-%20Kaze%20no%20Takuto%20HD%20(Japan).png'),
+('wiiu-curated-0039','https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii_U/master/Named_Boxarts/Wii%20Party%20U%20(Japan)%20(Rev%202).png'),
+('wiiu-curated-0045','https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii_U/master/Named_Boxarts/Mario%20%26%20Sonic%20at%20the%20Sochi%20Olympic%20(Japan)%20(Rev%201).png'),
+('wiiu-curated-0046','https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii_U/master/Named_Boxarts/Dragon%20Quest%20X%20-%20Nemureru%20Yuusha%20to%20Michibiki%20no%20Meiyuu%20Online%20(Japan)%20(Rev%2010).png'),
+('wiiu-curated-0049','https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii_U/master/Named_Boxarts/Wii%20Fit%20U%20(Japan)%20(Rev%203).png'),
+('wiiu-curated-0051','https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii_U/master/Named_Boxarts/Donkey%20Kong%20-%20Tropical%20Freeze%20(Japan)%20(Rev%203).png'),
+('wiiu-curated-0052','https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii_U/master/Named_Boxarts/Just%20Dance%20Wii%20U%20(Japan)%20(Rev%201).png'),
+('wiiu-curated-0055','https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii_U/master/Named_Boxarts/Mario%20Kart%208%20(Japan)%20(Rev%203).png'),
+('wiiu-curated-0057','https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii_U/master/Named_Boxarts/Kamen%20Rider%20-%20Battride%20War%20II%20(Japan).png'),
+('wiiu-curated-0058','https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii_U/master/Named_Boxarts/Dragon%20Quest%20X%20-%20All%20in%20One%20Package%20(Japan)%20(BTPJ).png'),
+('wiiu-curated-0059','https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii_U/master/Named_Boxarts/Zelda%20Musou%20(Japan)%20(Rev%201).png'),
+('wiiu-curated-0080','https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii_U/master/Named_Boxarts/Splatoon%20(Japan)%20(Rev%202).png'),
+('wiiu-curated-0081','https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii_U/master/Named_Boxarts/Yoshi%20Wool%20World%20(Japan)%20(Rev%201).png'),
+('wiiu-curated-0085','https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii_U/master/Named_Boxarts/Jikkuri%20Egokoro%20Kyoushitsu%20(Japan)%20(Rev%201).png'),
+('wiiu-curated-0090','https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii_U/master/Named_Boxarts/Minecraft%20-%20Wii%20U%20Edition%20(Japan)%20(Rev%201).png'),
+('wiiu-curated-0092','https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii_U/master/Named_Boxarts/Mario%20Tennis%20-%20Ultra%20Smash%20(Japan)%20(Rev%201).png'),
+('wiiu-curated-0094','https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii_U/master/Named_Boxarts/Zelda%20no%20Densetsu%20-%20Twilight%20Princess%20HD%20(Japan)%20(Rev%201).png'),
+('wiiu-curated-0098','https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii_U/master/Named_Boxarts/Mario%20%26%20Sonic%20at%20Rio%20Olympic%20(Japan)%20(Rev%201).png')
+), changed AS (UPDATE public.games g SET cover_url=p.url,source_urls=CASE WHEN 'https://github.com/KeithTheGuy/coverdeck/blob/main/data/wiiu.json'=ANY(coalesce(g.source_urls,'{}')) THEN g.source_urls ELSE array_append(coalesce(g.source_urls,'{}'),'https://github.com/KeithTheGuy/coverdeck/blob/main/data/wiiu.json') END FROM p WHERE g.catalog_key=p.catalog_key AND g.platform_id='wiiu' AND coalesce(g.cover_url,'')='' AND NOT EXISTS(SELECT 1 FROM games x WHERE x.cover_url=p.url AND x.id<>g.id) RETURNING g.id,g.cover_url), matched AS (UPDATE libretro_cover_matches m SET status='matched',matched_url=c.cover_url,reason='Manually matched Japanese retail title and exact indexed filename',updated_at=now() FROM changed c WHERE m.game_id=c.id RETURNING m.game_id) SELECT (SELECT count(*) FROM changed) updated,(SELECT count(*) FROM matched) match_records;
