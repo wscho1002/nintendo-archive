@@ -1,0 +1,20 @@
+-- Elite Beat Agents is a distinct Korean release, not a Japanese Ouendan game.
+insert into public.games(catalog_key,platform_id,title_ko,title_ja,title_en,title_ko_kind,japan_released,korea_released,release_precision,publisher,developer,nintendo_published,release_format,source_urls)
+select 'kr-original-elite-beat-agents','ds','도와줘! 리듬 히어로','','Elite Beat Agents','official',false,true,'unknown','Nintendo','iNiS',true,'카트리지',array['https://tcatmon.com/wiki/응원단_시리즈','https://www.gcrb.or.kr/Mobile/MobileReasonInfo.aspx?app=5oyoWdQ4AtY%3D&type=xl%2FkTOU3dYU%3D'] where exists(select 1 from public.korea_release_candidates where id='kr-ds-0076' and game_id is null) on conflict(catalog_key) do nothing;
+update public.korea_release_candidates c set suggested_catalog_key=g.catalog_key,game_id=g.id,match_status='linked',source_url='https://tcatmon.com/wiki/응원단_시리즈' from public.games g where c.id='kr-ds-0076' and g.catalog_key='kr-original-elite-beat-agents' and c.game_id is null;
+-- Preserve incorrect earlier candidates in review, not in the released catalog.
+update public.korea_release_candidates set match_status='review',source_url='https://seore.org/w/메이드_인_와리오_고져스' where id='kr-3ds-0046' and game_id is null;
+update public.korea_release_candidates set match_status='review',source_url='https://www.namu.moe/w/Nintendo%20Switch/대한민국' where id='kr-3ds-0045' and game_id is null;
+-- Additional verified release from Nintendo's 2023 announcement.
+insert into public.korea_release_candidates(id,platform_id,title_ko,release_date,suggested_catalog_key,publisher,source_url) values ('kr-switch-jp-core-0097','switch','피크민 4','2023-07-21','switch-jp-core-0097','한국닌텐도','https://www.nintendo.com/kr/news/article/yH5AqBMPhiG5kJWcCxje4') on conflict(id) do nothing;
+update public.korea_release_candidates c set game_id=g.id,match_status='linked' from public.games g where c.id='kr-switch-jp-core-0097' and c.suggested_catalog_key=g.catalog_key and c.game_id is null;
+insert into public.game_editions(game_id,region,edition_name,release_date,product_code,format,source_urls,local_title,local_publisher,source_key)
+select c.game_id,'KR','한국 정발판',c.release_date,c.product_code,case when c.platform_id='ds' then '카트리지' else '패키지' end,array[c.source_url],c.title_ko,c.publisher,c.id from public.korea_release_candidates c where c.id in ('kr-ds-0076','kr-switch-jp-core-0097') and c.game_id is not null on conflict(source_key) do nothing;
+update public.games g set korea_released=true,title_ko=c.title_ko,title_ko_kind='official' from public.korea_release_candidates c where c.id in ('kr-ds-0076','kr-switch-jp-core-0097') and g.id=c.game_id;
+-- Carry forward already-marked Korean physical releases, without inventing a Korean launch date.
+insert into public.korea_release_candidates(id,platform_id,title_ko,suggested_catalog_key,source_url,game_id,match_status)
+select 'kr-existing-'||g.catalog_key,g.platform_id,g.title_ko,g.catalog_key,coalesce((select x from unnest(g.source_urls) x where x like '%nintendo.com/kr/%' limit 1),'https://www.nintendo.com/kr/software/switch'),g.id,'linked'
+from public.games g where g.platform_id in ('switch','switch2') and g.korea_released is true and g.release_format not in ('다운로드','다운로드 전용') and not exists(select 1 from public.game_editions e where e.region='KR' and e.game_id=g.id) and not exists(select 1 from public.korea_release_candidates c where c.game_id=g.id or c.suggested_catalog_key=g.catalog_key)
+on conflict(id) do nothing;
+insert into public.game_editions(game_id,region,edition_name,format,source_urls,local_title,source_key)
+select c.game_id,'KR','한국판 · 기존 DB 정발 표시 / 발매일 검토','패키지',array[c.source_url],c.title_ko,c.id from public.korea_release_candidates c where c.id like 'kr-existing-%' and c.game_id is not null on conflict(source_key) do nothing;
