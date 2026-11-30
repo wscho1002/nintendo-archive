@@ -74,5 +74,14 @@ function photoCropGeometry(width,height,turn=0,ratio=0,zoom=1,panX=0,panY=0,maxE
  const scale=Math.min(1,clamp(maxEdge,1,4096)/Math.max(cw,ch));
  return {turn,w,h,x,y,cw,ch,outW:Math.max(1,Math.round(cw*scale)),outH:Math.max(1,Math.round(ch*scale))};
 }
-return Object.freeze({photoCropGeometry,collectionRegion,collectionSummary,collectionEditionIssue,collectionCsv,backupCounts,backupManifestIssue,date,timeline,annual,validGoal,goals,mergeGoal,goalProgress,scopeCoverage,legacyImageList,legacyPlan,legacyExportGames,mergeMissingGoals,completionDate,imageValue,validateLegacyImages,snapshotAudit,imageSources});
+
+// Count unique game titles independently of the number of physical copies.
+function ownedEditionSummary(items,region='ALL'){
+ const all=items||[],physical=all.filter(x=>x.ownership_type==='실물'),digital=all.filter(x=>x.ownership_type==='디지털');
+ const matching=region==='ALL'?physical:physical.filter(x=>collectionRegion(x.region)===collectionRegion(region));
+ const regions=[...new Set(physical.map(x=>collectionRegion(x.region)))];
+ return {physical:physical.length,digital:digital.length,matching:matching.length,complete:matching.filter(x=>['풀박스','미개봉'].includes(x.package_type)).length,regions,photos:physical.reduce((n,x)=>n+(x.photo_paths?.length||0),0)};
+}
+function collectionProgress(games,summary,eligible){const scope=games.filter(eligible),n=scope.filter(g=>summary(g).matching>0).length,complete=scope.filter(g=>summary(g).complete>0).length;return {total:scope.length,owned:n,complete,missing:scope.length-n,percent:scope.length?Math.round(n/scope.length*10000)/100:0}}
+return Object.freeze({ownedEditionSummary,collectionProgress,photoCropGeometry,collectionRegion,collectionSummary,collectionEditionIssue,collectionCsv,backupCounts,backupManifestIssue,date,timeline,annual,validGoal,goals,mergeGoal,goalProgress,scopeCoverage,legacyImageList,legacyPlan,legacyExportGames,mergeMissingGoals,completionDate,imageValue,validateLegacyImages,snapshotAudit,imageSources});
 })();
