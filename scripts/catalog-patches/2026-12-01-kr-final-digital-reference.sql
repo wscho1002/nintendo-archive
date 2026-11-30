@@ -1,0 +1,6 @@
+-- Digital-only title: CFK's official Korean logo, not a physical box cover.
+-- GameMeca article captions identify the image as CFK-provided logo; image loading remains unverified.
+update public.games set cover_url='https://cdn.gamemeca.com/gmdata/0000/908/397/ljm-20150930-018.jpg' where id='f28fc074-ce90-4e2e-be2e-77da88e9e56e'::uuid and nullif(cover_url,'') is null;
+update public.game_editions set source_urls=array(select distinct s from unnest(coalesce(source_urls,'{}'::text[])||array['https://www.gamemeca.com/view.php?gid=908397','https://www.inven.co.kr/webzine/news/?news=143858']) s) where id='e21cd93a-cdfa-48f5-99e4-1a6465bd0d4a'::uuid and region='KR' and format='다운로드';
+-- Preserve the launch source for the final Wii candidates; no fabricated cover URLs.
+update public.game_editions set source_urls=array(select distinct s from unnest(coalesce(source_urls,'{}'::text[])||array['https://www.inven.co.kr/webzine/news/?news=20871','https://www.gamemeca.com/view.php?gid=77355']) s) where id='64cef32a-d8e0-4900-ad8e-de5daf991e1d'::uuid and region='KR';
