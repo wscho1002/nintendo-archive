@@ -1,0 +1,14 @@
+-- Source images visually inspected; digital artwork used where no standalone retail package exists.
+with v(catalog_key,url,source) as (values
+('switch-jp-core-0053','https://tw.portal-pokemon.com/special/pokemon_cafe_mix/img/top-banner%402x.jpg','https://tw.portal-pokemon.com/special/pokemon_cafe_mix/'),
+('switch-jp-core-002-0029','https://cimg.kgl-systems.io/camion/files/71269/ogp_arai.jpg?x=1280','https://dengekionline.com/article/202604/71269'),
+('switch-jp-core-0116','https://www.family.co.jp/content/dam/family/services/posa/hc0g7400000tj3ke-img/2602_supermario_g.jpg','https://www.family.co.jp/services/posa/posa/downloadcard.html'),
+('switch-jp-core-0117','https://image.biccamera.com/img/00000014472782_A01.jpg?sr.dh=600&sr.dw=600&sr.jqh=60&sr.mat=1','https://www.biccamera.com/bc/item/14472782/'),
+('switch-jp-core-0057','https://fs-prod-cdn.nintendo-europe.com/media/images/10_share_images/games_15/nintendo_switch_download_software_1/H2x1_NSwitchDS_SuperMarioBros35_image1600w.jpg','https://www.nintendo.co.za/Games/Nintendo-Switch-download-software/Super-Mario-Bros-35-1832227.html'),
+('switch-jp-core-0094','https://i5.walmartimages.com/seo/Pikmin-1-Nintendo-Switch-Digital_cb9fcdae-029c-42f9-881f-135aeb78c77b.7c1d7e3b5fc854f2605143e3abd621d2.jpeg?odnBg=FFFFFF&odnHeight=768&odnWidth=768','https://www.walmart.com/ip/3181856664'),
+('switch-jp-core-0095','https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/171/17162/17162533.jpg','https://www.bestbuy.ca/en-ca/product/pikmin-2-switch-digital-download/17162533'),
+('switch-jp-core-002-0027','https://www.pokemoncenter-online.com/a/img/item/4571625080211/L/2d97424e6a8ba9daf76b1ffb1e02a0ed0b103ceef92d0203b3e95e02323b2b7b.jpg','https://www.pokemoncenter-online.com/4571625080211.html'),
+('switch-jp-core-002-0028','https://i0.wp.com/uploads.saigacdn.com/2026/02/nintendo-switch-pokemon-firered-leafgreen-announcement-06.jpg','https://saiganak.com/news/nintendo-switch-pokemon-firered-leafgreen-announcement/'),
+('switch-jp-pokemon-friends','https://assets.nintendo.com/image/upload/f_auto/q_auto/dpr_1.5/store/software/switch/70010000102052/73b5119303dffdc9b041a208359ae5965985a835bfc230a912cb48287bd29da0','https://www.nintendo.com/us/store/products/pokemon-friends-switch/'),
+('switch-jp-core-002-0031','https://cache.ymall.jp/webcom/item/multiimage/500/2821537017_001.jpg','https://www.yamada-denkiweb.com/2821537017/')
+) update public.games g set cover_url=v.url,source_urls=case when v.source=any(coalesce(g.source_urls,array[]::text[])) then g.source_urls else array_append(coalesce(g.source_urls,array[]::text[]),v.source) end,updated_at=now() from v where g.catalog_key=v.catalog_key and g.platform_id='switch' and nullif(trim(g.cover_url),'') is null returning g.catalog_key,g.title_ja;
