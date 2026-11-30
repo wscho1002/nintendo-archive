@@ -1,0 +1,10 @@
+-- Retail images checked for exact game, platform and Korean rating/region markings. Two Danawa Wii images are indexed under unrelated catalog pages; image itself is the evidence.
+with v(k,u,s) as(values ('kr-switch-jp-core-0039','https://i.ebayimg.com/images/g/ei4AAOSw14Nkugz4/s-l1200.jpg','https://www.ebay.com/itm/392729858717'),
+('kr-switch-jp-core-0114','https://m.sj-game.com/web/product/big/202412/8d39144a0f3c8b6c2102871e3cf1d108.jpg','https://sj-game.com/product/detail.html?product_no=4250'),
+('kr-switch-jp-core-0034','https://img.danuri.io/catalog-image/064/236/007/a686ff7449af4431ab5ec03f7670509c.jpg?_v=20260405202755&shrink=360%3A360','https://prod.danawa.com/info/?pcode=7236064'),
+('kr-switch-jp-core-0113','https://thumbnail.coupangcdn.com/thumbnails/remote/492x492ex/image/vendor_inventory/285d/1d368ef9e9f59f1029dfff01de15c389a7bd79f2201bb1c93871d6307603.jpeg','https://www.coupang.com/vp/products/8390005972'),
+('kr-3ds-0040','https://www.mariowiki.com/images/a/a3/Rhythm_Heaven_Megamix_Korean_Boxart.png','https://www.mariowiki.com/File:Rhythm_Heaven_Megamix_Korean_Boxart.png'),
+('kr-3ds-bulk2-030','https://img.danawa.com/prod_img/500000/420/324/img/5324420_1.jpg?_v=20171013193957','https://prod.danawa.com/info/?pcode=5324420'),
+('kr-wii-0030','https://img.danuri.io/catalog-image/945/101/002/f7e13751545349869ea5b1eea5ff7e21.jpg?_v=20260408220814&shrink=360%3A360','https://prod.danawa.com/info/?pcode=2778336'),
+('kr-wii-0022','https://img.danawa.com/prod_img/500000/806/050/img/2050806_1.jpg?_v=20190207150412&shrink=360%3A360','https://prod.danawa.com/info/?pcode=395729'))
+update game_editions e set cover_url=v.u,source_urls=array(select distinct x from unnest(coalesce(e.source_urls,array[]::text[])||array[v.s]) x) from v where e.source_key=v.k and e.region='KR' and nullif(e.cover_url,'') is null returning e.source_key,e.local_title;
