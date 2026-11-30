@@ -1,0 +1,32 @@
+[
+  {
+    "key": "ds-list-1293",
+    "url": "https://cdn.suruga-ya.jp/database/pics_webp/game/176001598.jpg.webp",
+    "source": "https://www.suruga-ya.jp/kaitori/kaitori_detail/176001598",
+    "kind": "Japanese 2980 edition package",
+    "w": 384,
+    "h": 343,
+    "sha": "093d1a23f1bfe00b955a0f2bd38032965a60af45042c98f913aad62e43be0d58",
+    "status": "added"
+  },
+  {
+    "key": "gc-list-0040",
+    "url": "https://images.launchbox-app.com//1035c83d-9529-47f9-a78b-5080d450012b.jpg",
+    "source": "https://gamesdb.launchbox-app.com/games/details/9459-ufc-throwdown",
+    "kind": "Japanese box front",
+    "w": 199,
+    "h": 281,
+    "sha": "e43933619293e3fe2499174e06b7f1dd0e5db65aa2f0995abbebc1507c2a714c",
+    "status": "added"
+  },
+  {
+    "key": "wiiu-jp-bayonetta-bundled",
+    "url": "https://images.launchbox-app.com/6f45182f-9584-44e2-9b22-0fc9c01b4fdd.png",
+    "source": "https://gamesdb.launchbox-app.com/games/images/23563-bayonetta",
+    "kind": "Wii U original game title screen",
+    "w": 400,
+    "h": 225,
+    "sha": "afd05821bae81af0e0935b85c832fc04df239226256417144629ddb3a7a6b50c",
+    "status": "added"
+  }
+]
