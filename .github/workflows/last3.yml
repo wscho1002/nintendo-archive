@@ -1,0 +1,24 @@
+name: Last three covers
+on:
+  push:
+    paths:
+      - '.github/workflows/last3.yml'
+      - 'scripts/audit_last3.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install Pillow==11.3.0 beautifulsoup4==4.13.4
+      - run: python scripts/audit_last3.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: last3-results
+          path: last3-results.json
