@@ -1,0 +1,19 @@
+-- Official Nintendo Japan images. Prefer retail package art; fallback only to verified edition-specific official key art.
+WITH p(catalog_key,url,source,reason) AS (VALUES
+('switch2-jp-core-002-0003','https://www.nintendo.com/jp/games/zelda/botw/edition/products/assets/img/software_img_package.png','https://www.nintendo.com/jp/games/zelda/botw/edition/products/soft.html','Official Japanese package image, visually verified'),
+('switch2-jp-core-002-0004','https://www.nintendo.com/jp/games/zelda/totk/edition/products/assets/img/software_img_package.png','https://www.nintendo.com/jp/games/zelda/totk/edition/products/soft.html','Official Japanese package image, visually verified'),
+('switch2-jp-core-002-0008','https://www.nintendo.com/jp/games/switch2/arzga/products/assets/img/software_img_package.png','https://www.nintendo.com/jp/games/switch2/arzga/products/soft.html','Official Japanese package image, visually verified'),
+('switch2-jp-core-002-0011','https://www.nintendo.com/jp/games/switch2/aaaba/products/assets/img/software_img_package.png','https://www.nintendo.com/jp/games/switch2/aaaba/products/soft.html','Official Japanese package image, visually verified'),
+('switch2-jp-core-002-0013','https://www.nintendo.com/jp/games/switch2/acbaa/products/assets/img/software_img_package.png','https://www.nintendo.com/jp/games/switch2/acbaa/products/soft.html','Official Japanese package image, visually verified'),
+('switch2-jp-core-002-0015','https://www.nintendo.com/jp/games/switch2/bas6a/products/assets/img/software_img_package.png','https://www.nintendo.com/jp/games/switch2/bas6a/products/soft.html','Official Japanese package image, visually verified'),
+('switch2-jp-core-002-0017','https://www.nintendo.com/jp/games/switch2/aqmxa/products/assets/img/software_img_package.png','https://www.nintendo.com/jp/games/switch2/aqmxa/products/soft.html','Official Japanese package image, visually verified'),
+('switch2-jp-core-002-0020','https://www.nintendo.com/jp/games/switch2/abgwa/products/assets/img/software_img_package.png','https://www.nintendo.com/jp/games/switch2/abgwa/products/soft.html','Official Japanese package image, visually verified'),
+('switch2-jp-core-002-0021','https://www.nintendo.com/jp/games/switch2/aadla/products/assets/img/software_img_package.png','https://www.nintendo.com/jp/games/switch2/aadla/products/soft.html','Official Japanese package image, visually verified'),
+('switch2-jp-core-002-0022','https://www.nintendo.com/jp/games/switch2/adeng/products/assets/img/software_img_package.webp','https://www.nintendo.com/jp/games/switch2/adeng/products/soft.html','Official Japanese package image, visually verified'),
+('switch2-jp-core-002-0019','https://www.nintendo.com/jp/games/switch2-edition/assets/img/edition_software10_thum.webp','https://www.nintendo.com/jp/games/switch2-edition/index.html','Official Japanese edition key art, visually verified; package image unavailable'),
+('switch2-jp-core-002-0018','https://www.nintendo.com/jp/games/switch2/aakga/products/assets/img/software_img_download.png','https://www.nintendo.com/jp/games/switch2/aakga/products/soft.html','Official Japanese digital key art, visually verified; package image unavailable')
+), changed AS (
+UPDATE public.games g SET cover_url=p.url, source_urls=CASE WHEN p.source=ANY(coalesce(g.source_urls,'{}')) THEN g.source_urls ELSE array_append(coalesce(g.source_urls,'{}'),p.source) END
+FROM p WHERE g.catalog_key=p.catalog_key AND g.platform_id='switch2' AND nullif(trim(g.cover_url),'') IS NULL AND NOT EXISTS(SELECT 1 FROM games x WHERE x.cover_url=p.url AND x.id<>g.id) RETURNING g.id,g.catalog_key,g.cover_url
+), matched AS (UPDATE public.libretro_cover_matches m SET status='matched', matched_url=c.cover_url, reason=p.reason, updated_at=now() FROM changed c JOIN p ON c.catalog_key=p.catalog_key WHERE m.game_id=c.id RETURNING m.game_id)
+SELECT (SELECT count(*) FROM changed) updated,(SELECT count(*) FROM matched) match_records;
