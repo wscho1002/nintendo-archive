@@ -494,3 +494,19 @@ html[data-theme=light]{--surface-shadow:0 8px 24px #17352b0b}
 }
 @media(max-width:360px){.collection-hero .row button{font-size:13px}.shelf-card .row:last-child{flex-direction:column;align-items:stretch}.shelf-card .row:last-child button{width:100%}}
 @media(prefers-reduced-motion:reduce){.game-card,.shelf-card,button{transition:none!important}}
+
+/* 1.2.0 — hardware gallery: photographs are distinct from color references. */
+.hardware-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:14px}
+.hardware-card{display:grid;gap:10px;min-width:0;text-align:left;align-content:start;padding:10px}
+.hardware-card>.stack{min-width:0;overflow-wrap:anywhere}
+.hardware-card b{font-size:15px;line-height:1.4}
+.hardware-art{position:relative;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:8px;aspect-ratio:4/3;overflow:hidden;padding:12px;border:1px solid var(--border);border-radius:10px;background:var(--bg);text-align:center}
+.hardware-art .hardware-mark{font-weight:800;font-size:clamp(18px,4vw,36px);letter-spacing:-.04em;color:var(--muted)}
+.hardware-art>b{font-size:13px;max-width:100%;overflow-wrap:anywhere}
+.hardware-art img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:var(--bg)}
+.hardware-swatch{display:flex;align-items:center;gap:7px;color:var(--muted);font-size:12px}
+.hardware-swatch:before{content:"";width:16px;height:16px;border-radius:50%;background:var(--swatch);border:1px solid var(--border)}
+.hardware-detail{display:grid;grid-template-columns:minmax(220px,360px) minmax(0,1fr);align-items:start;gap:22px}
+.hardware-detail h1{overflow-wrap:anywhere}
+.hardware-detail .detail-facts{grid-template-columns:repeat(auto-fit,minmax(120px,1fr))}
+@media(max-width:800px){.hardware-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.hardware-card{padding:8px}.hardware-card b{font-size:14px}.hardware-art{padding:7px}.hardware-detail{grid-template-columns:1fr;gap:16px}.hardware-detail>.hardware-art{max-height:330px}}
