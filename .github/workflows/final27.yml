@@ -1,0 +1,25 @@
+name: Final 27 image verification
+on:
+  push:
+    paths:
+      - '.github/workflows/final27.yml'
+      - 'scripts/audit_final_27.py'
+      - 'data/last-27-cover-candidates.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install Pillow==11.3.0 beautifulsoup4==4.13.4
+      - run: python scripts/audit_final_27.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: final27-results
+          path: final27-results.json
