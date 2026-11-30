@@ -1,0 +1,9 @@
+-- Korean retail images manually checked.
+with v(k,u,s) as(values ('kr-existing-switch-jp-core-0063','https://ecimg.cafe24img.com/pg208b54419181075/tlktw/web/product/extra/big/20230317/3e58c1fe820a9daf4ce5d72ed3b8216f.jpg','https://m.gametechmall.com/product/닌텐도-스위치-new-포켓몬-스냅/105/'),
+('kr-bulk4-switch-jp-core-0051','https://image.coupangcdn.com/image/vendor_inventory/9b95/c8ac6ffb5d92237a62e322f88521e1ea2bb05b82803f657c70ad59845ac4.jpg','https://www.coupang.com/vp/products/8959251661'),
+('kr-existing-switch-jp-core-0082','https://img.danawa.com/prod_img/500000/787/366/img/16366787_1.jpg?_v=20240424165214&shrink=360%3A360','https://prod.danawa.com/info/?pcode=16366787'),
+('kr-existing-switch-jp-core-0055','https://i.ebayimg.com/images/g/t-MAAOSwsqRkBetp/s-l1200.jpg','https://www.ebay.com/itm/392940726426'),
+('kr-switch-jp-core-0081','https://i5.walmartimages.com/asr/ef463e44-552e-49e5-8c60-2eb167a88924.af53c2e5f40d6464d538c86d5da98534.png','https://www.walmart.com/ip/Mario-Strikers-Battle-League-Nintendo-Switch/5090927595'),
+('kr-switch-jp-core-0062','https://www.costco.co.kr/medias/sys_master/images/h2c/had/61932409356318.jpg','https://www.costco.co.kr/ElectronicsComputers/Game/Nintendo/Nintendo-Switch-Super-Mario-3D-World-Fury-World/p/641957'),
+('kr-existing-switch-jp-core-0068','https://i.ebayimg.com/images/g/FyIAAOSwgA1kDAWX/s-l1200.jpg','https://www.ebay.de/itm/393394446785'))
+update game_editions e set cover_url=v.u,source_urls=array(select distinct x from unnest(coalesce(e.source_urls,array[]::text[])||array[v.s]) x) from v where e.source_key=v.k and e.region='KR' and nullif(e.cover_url,'') is null returning e.source_key;
