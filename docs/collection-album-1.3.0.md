@@ -1,0 +1,8 @@
+# 1.3.0 Collection Album
+
+- Catalog: actual physical ownership highlighted by accent border and collection stamp; other-region, digital and wishlist stamps are distinct. Collection mode visually subdues unowned covers without changing the source art. Region-aware filters: physical owned, unowned physical release, boxed/sealed, digital, wishlist.
+- Collection progress uses distinct eligible registered game titles, not physical copy count. JP/KR use matching ownership regions; ALL uses any region on titles with a registered Japanese or Korean physical release. Unknown and digital-only release formats are excluded from the denominator. Counts respect current search, platform, series, publisher, format and other filters except the collection-state filter.
+- Game detail: individual exhibit cards, private photos and enlarged view, condition, components, price and purchase information, edition-linked ownership checklist; direct registration from untracked catalog game, prefilled edition registration. A wishlist entry is explicit and does not create a physical copy.
+- Collection home: recent additions and platform progress, plus links to unowned catalog titles. Home platform gallery and series gallery include ownership progress.
+- No schema changes or production personal data writes. Uses existing collection_items, user_games and game_editions; photo studio unchanged. Full-box/sealed classification is the user's recorded package type, not inferred from universal components. Unchecked components are unrecorded, not guaranteed missing.
+- Verification: unit and mock-browser tests extended. Full device-specific visual inspection on iPhone is outside the test scope.
