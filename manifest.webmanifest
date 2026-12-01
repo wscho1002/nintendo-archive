@@ -8,11 +8,13 @@
   "theme_color": "#18191b",
   "icons": [
     {
-      "src": "icon.svg?v=2.0.0",
+      "src": "icon.svg?v=2.0.3",
       "sizes": "any",
       "type": "image/svg+xml",
       "purpose": "any"
     }
   ],
-  "description": "개인 게임 기록, 도전과제, 수집 및 닌텐도 디지털 박물관"
+  "description": "개인 게임 기록, 도전과제, 수집 및 닌텐도 디지털 박물관",
+  "id": "./",
+  "orientation": "any"
 }
