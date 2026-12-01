@@ -655,3 +655,42 @@ html[data-theme=light]{--surface-shadow:0 8px 24px #17352b0b}
  #mobile-nav button{font-size:11px;min-height:52px}
 }
 @media(max-width:360px){.menu-tile{grid-template-columns:1fr;gap:5px}.menu-tile-icon{width:26px;height:26px}.detail-v15{grid-template-columns:83px minmax(0,1fr)}.detail-v15 h1{font-size:20px}.detail-v15-actions{gap:5px}.market-links{gap:7px}}
+
+
+/* 1.6.0 collection museum */
+.collection-section-tabs{display:flex;gap:6px;overflow-x:auto;flex-wrap:nowrap;scrollbar-width:thin}
+.collection-section-tabs button{white-space:nowrap;min-height:44px;flex:0 0 auto}
+.collection-acquired{display:grid;grid-template-columns:52px minmax(0,1fr) auto;gap:14px;align-items:center;border-color:var(--accent);background:linear-gradient(110deg,var(--raised),var(--surface));animation:acquired-in .4s ease-out}
+.acquired-seal{width:52px;height:52px;border:2px solid var(--accent);color:var(--accent);border-radius:50%;display:grid;place-items:center;font-size:28px;font-weight:800}
+.collection-acquired h3{margin:3px 0;font-size:18px}.collection-acquired small{display:block;color:var(--muted)}
+@keyframes acquired-in{from{opacity:.4;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
+.display-shelf-v16{gap:14px;align-items:stretch}
+.display-shelf-v16 .shelf-card{padding:10px;border-radius:12px;box-shadow:0 5px 0 var(--border);position:relative}
+.display-shelf-v16 .shelf-art{position:relative;overflow:hidden;background:var(--raised);border-bottom:3px solid var(--border);border-radius:9px 9px 3px 3px}
+.display-shelf-v16 .shelf-art .cover{aspect-ratio:3/4;min-height:0}
+.shelf-photo-label{position:absolute;z-index:2;bottom:6px;right:6px;border-radius:5px;padding:3px 6px;font-size:10px;color:#fff;background:#152321dc;pointer-events:none}
+.display-shelf-v16 .shelf-complete{border-color:var(--gold);box-shadow:0 5px 0 var(--gold)}
+.collection-progress-grid,.shopping-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.collection-progress-card,.shopping-card{min-width:0}
+.shopping-card-head{display:grid;grid-template-columns:88px minmax(0,1fr);align-items:start;gap:12px}
+.shopping-art{background:none;border:0;padding:0;min-width:0;overflow:hidden;border-radius:8px}
+.shopping-art .cover,.shopping-art .hardware-art{aspect-ratio:3/4;min-height:0}
+.shopping-card h3{margin:0;font-size:17px;overflow-wrap:anywhere}
+.shopping-card small{overflow-wrap:anywhere}
+.shopping-links{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.shopping-links a{display:flex;align-items:center;justify-content:center;text-align:center;text-decoration:none;color:var(--accent);background:var(--raised);border:1px solid var(--border);border-radius:8px;min-height:44px;padding:6px;font-size:12px}
+.shopping-links a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.shopping-card .row button,.shopping-panel .row button{min-height:44px}
+.collection-v16 summary{cursor:pointer;font-weight:650;padding:8px 0}
+.collection-v16 details[open]>summary{margin-bottom:10px}
+@media(max-width:800px){
+ .shopping-grid,.collection-progress-grid{grid-template-columns:minmax(0,1fr)}
+ .collection-acquired{grid-template-columns:42px minmax(0,1fr);gap:10px}
+ .collection-acquired>.subtle{grid-column:2;justify-self:end}
+ .acquired-seal{width:42px;height:42px;font-size:23px}
+ .shopping-card-head{grid-template-columns:75px minmax(0,1fr)}
+ .display-shelf-v16{gap:10px 8px}
+ .display-shelf-v16 .shelf-card{padding:7px}
+ .shelf-photo-label{font-size:9px}
+}
+@media(prefers-reduced-motion:reduce){.collection-acquired{animation:none}}
