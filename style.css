@@ -992,3 +992,45 @@ html[data-theme=light]{--surface-shadow:0 8px 24px #17352b0b}
 .milestone-card .meter{margin-top:4px}
 @media(max-width:800px){#celebration{top:calc(62px + env(safe-area-inset-top,0px));right:8px;width:calc(100% - 16px)}.celebrate-card{gap:9px;grid-template-columns:45px minmax(0,1fr) 44px;padding:10px 5px 10px 10px}.celebrate-mark{width:45px;height:45px;font-size:27px}.milestone-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.milestone-card{padding:10px}.milestone-card>strong{font-size:16px}}
 @media(prefers-reduced-motion:no-preference){.celebrate-card{animation:celebrate-arrive .26s cubic-bezier(.2,.7,.3,1)}.celebrate-mark{animation:celebrate-medal .42s cubic-bezier(.2,.7,.3,1)}@keyframes celebrate-arrive{from{opacity:0;transform:translateY(-12px) scale(.98)}to{opacity:1;transform:none}}@keyframes celebrate-medal{0%{transform:scale(.85)}65%{transform:scale(1.1)}100%{transform:scale(1)}}}
+
+/* 2.0.7 — personal museum, curator's exhibition */
+[data-personal-theme]{--exhibit-color:#e6c887;--exhibit-deep:#352a1e}
+[data-personal-theme=blue]{--exhibit-color:#b2ccff;--exhibit-deep:#202d45}
+[data-personal-theme=red]{--exhibit-color:#ff9a92;--exhibit-deep:#482328}
+[data-personal-theme=green]{--exhibit-color:#b5ddbb;--exhibit-deep:#253d30}
+.personal-museum-link{display:grid;grid-template-columns:54px minmax(0,1fr) 20px;align-items:center;gap:14px;text-align:left;padding:16px;background:linear-gradient(125deg,var(--exhibit-deep),#1a1c20);color:#fff;border-color:var(--exhibit-color);border-radius:18px}
+.personal-museum-link>span:nth-child(2){display:grid;gap:4px}
+.personal-museum-link small,.personal-museum-kicker{color:var(--exhibit-color);font-size:10px;letter-spacing:.12em;font-weight:800}
+.personal-museum-link strong{font-size:19px;overflow-wrap:anywhere}
+.personal-museum-link>span:nth-child(2)>span{color:#c7c5c1;font-size:12px}
+.personal-museum-emblem{display:grid;place-items:center;background:var(--exhibit-color);color:#211f20;font-size:24px;letter-spacing:-.12em;font-weight:900;width:54px;height:54px;border-radius:14px}
+.personal-museum-hero{display:grid;gap:20px;position:relative;overflow:hidden;border:1px solid var(--exhibit-color);border-radius:22px;padding:clamp(20px,4vw,40px);background:radial-gradient(ellipse at 100% 0%,var(--exhibit-deep),transparent 72%),#17191d;color:#f7f3eb}
+.personal-museum-kicker{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.personal-museum-identity{display:flex;align-items:center;gap:18px;min-width:0}
+.personal-museum-identity .personal-museum-emblem{width:82px;height:82px;flex:none;font-size:34px}
+.personal-museum-identity h1{font-size:clamp(24px,5vw,46px);letter-spacing:-.05em;overflow-wrap:anywhere}
+.personal-museum-identity p,.personal-museum-bio{color:#c8c7c5;white-space:pre-wrap;overflow-wrap:anywhere}
+.personal-museum-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid #ffffff24;border-bottom:1px solid #ffffff24;padding:15px 0;gap:8px}
+.personal-museum-stats>div{display:grid;gap:4px;min-width:0}
+.personal-museum-stats strong{font-size:clamp(22px,4vw,34px);color:var(--exhibit-color);letter-spacing:-.05em}
+.personal-museum-stats small,.personal-museum-hero>small{color:#c3c5c4}
+.personal-museum-hero .release-primary{background:var(--exhibit-color);color:#17191d}
+.personal-exhibit-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.personal-exhibit{min-width:0;border-radius:16px;background:var(--surface);border:1px solid var(--border);overflow:hidden}
+.personal-exhibit-open{display:grid;grid-template-rows:auto 1fr;text-align:left;width:100%;padding:0;border:0;background:none;gap:0}
+.personal-exhibit-art{position:relative;display:grid;place-items:center;aspect-ratio:4/3;background:var(--raised);overflow:hidden;width:100%;min-width:0}
+.personal-exhibit-art>img{display:block;width:100%;height:100%;object-fit:contain}
+.personal-exhibit-art .cover,.personal-exhibit-art .hardware-art{width:100%;height:100%;aspect-ratio:auto;min-height:0}
+.personal-exhibit-caption{display:grid;gap:5px;padding:12px;min-width:0}
+.personal-exhibit-caption>small:first-child,.hall-medal{font-size:9px;letter-spacing:.09em;color:var(--gold);font-weight:800}
+.personal-exhibit-caption b,.personal-hall-card b{overflow-wrap:anywhere}
+.personal-hall-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,160px),1fr));gap:10px}
+.personal-hall-card{display:grid;gap:0;text-align:left;padding:0;overflow:hidden;min-width:0;border-radius:12px}
+.personal-hall-card .cover{aspect-ratio:4/3}
+.personal-hall-card>div:last-child{display:grid;gap:5px;padding:10px}
+.personal-hall-card .pill{justify-self:start}
+.museum-pin-list{display:grid;gap:5px;max-height:45dvh;overflow:auto}
+.museum-pin-row{display:grid;grid-template-columns:28px minmax(0,1fr) auto;align-items:center;gap:10px;padding:10px;min-height:58px;border:1px solid var(--border);border-radius:10px}
+.museum-pin-row>span{display:grid;gap:3px;min-width:0;overflow-wrap:anywhere}
+.museum-pin-row input{width:24px;height:24px}
+@media(max-width:800px){.personal-museum-hero{gap:14px;padding:18px}.personal-museum-identity{gap:12px}.personal-museum-identity .personal-museum-emblem{width:62px;height:62px;font-size:27px}.personal-museum-stats small{font-size:10px}.personal-museum-hero .row button{flex:1;min-height:44px;font-size:12px}.personal-exhibit-grid,.personal-hall-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.personal-exhibit-caption{padding:9px}.personal-exhibit-caption b{font-size:14px}.personal-museum-link{padding:12px;gap:10px}.museum-pin-list{max-height:52dvh}}
