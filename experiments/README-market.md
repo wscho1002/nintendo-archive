@@ -1,0 +1,7 @@
+# Free market-price experiment
+
+Production remains 1.4.4. This branch contains no production imports, DB migrations, schedules or deployed functions. Run `node experiments/market-engine.test.mjs` with Node 20+.
+
+Official APIs: Yahoo Shopping v3 (YAHOO_SHOPPING_APP_ID) and Rakuten Ichiba 20260701 (RAKUTEN_APP_ID and RAKUTEN_ACCESS_KEY). Use own issued credentials, server only, with provider approval; never use sample/test keys. https://developer.yahoo.co.jp/webapi/shopping/v3/itemsearch.html and https://webservice.rakuten.co.jp/documentation/ichiba-item-search . Mercari automatic harvesting is not included. No paid providers.
+
+25 assertions passed in a JS isolate with URL/timeout shims and mocked provider responses. No live credentials or verified live prices. The classifier is intentionally conservative, and can reject valid listings. Explicit box AND manual evidence required; unknown is separate. Only asking prices; not sold prices. At least 3 unique URLs per condition before displaying a representative median. Never save synthetic or failed results. Before merging: verify actual authorized responses and usage/attribution/cache permissions, compare at least 20 known Japanese releases and variants manually, implement server-side rate limits and bounded cache only as permitted, account isolation, actual mobile test. No bulk catalog crawl until this passes. If unsuccessful, leave branch unmerged; main and production database remain unchanged.
