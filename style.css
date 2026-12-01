@@ -584,3 +584,5 @@ html[data-theme=light]{--surface-shadow:0 8px 24px #17352b0b}
 .collect-edition.is-owned .collect-edition-state{color:var(--accent);font-weight:700}
 @media(max-width:800px){.collect-stamp{font-size:10px;top:6px;left:6px;padding:4px 5px;max-width:calc(100% - 12px)}.collection-toggles button{min-height:44px}.collect-object{grid-template-columns:1fr;gap:14px}.collect-object-info h3{font-size:19px}.collect-object-frame{max-height:310px}.collect-object-thumbs img{max-height:100px}.collect-edition-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.collect-edition{padding:8px}.collect-edition button{min-height:44px}.collect-recent{grid-template-columns:repeat(3,minmax(0,1fr))}.collect-recent-card{padding:6px}.collect-count span{font-size:12px}}
 @media(max-width:360px){.collect-edition-grid{grid-template-columns:1fr}.collect-component-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+.hardware-card{position:relative}.hardware-card.collected{border:2px solid var(--accent)}.hardware-card.collected .collect-stamp{z-index:3}.collect-object .collect-component-grid{grid-template-columns:repeat(auto-fit,minmax(90px,1fr))}
