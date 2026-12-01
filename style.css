@@ -1045,3 +1045,18 @@ html[data-theme=light]{--surface-shadow:0 8px 24px #17352b0b}
 .play-memory-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.play-memory-card{border:1px solid var(--border);border-radius:12px;overflow:hidden;min-width:0}.play-memory-card>button{display:grid;gap:0;padding:0;border:0;background:var(--surface);width:100%;text-align:left}.play-memory-art{aspect-ratio:4/3;overflow:hidden;display:grid;place-items:center;background:var(--raised)}.play-memory-art .cover{width:100%;height:100%;min-height:0;aspect-ratio:auto}.play-memory-art>img{width:100%;height:100%;object-fit:contain}.play-memory-card>button>div:last-child{padding:10px;display:grid;gap:5px;min-width:0}.play-memory-card p{font-size:12px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:anywhere}.play-memory-card b,.play-memory-card small{overflow-wrap:anywhere}
 .play-game-results{display:grid;gap:6px;max-height:52dvh;overflow:auto}.play-game-results button{display:grid;gap:4px;text-align:left;min-height:52px}.queue-v208{min-width:0}.queue-v208 .row button{min-height:42px}
 @media(max-width:800px){.play-hub-hero{padding:18px}.play-calendar-grid{gap:3px}.play-day{min-height:53px;padding:5px 1px;gap:3px}.play-day small{font-size:8px}.play-day b{font-size:13px}.play-day-dots{gap:2px}.play-day-dots i{width:5px;height:5px}.play-review-stats>div{padding:9px 6px}.play-review-stats small{font-size:10px}.play-memory-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}.play-memory-card>button>div:last-child{padding:8px}.play-calendar-filters button{flex:1;min-height:42px;font-size:12px}.queue-v208 .row button{flex:1}.play-day-detail>.row button{min-height:44px}}
+
+/* 2.0.9 — release usability pass */
+.mobile-menu-feature{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.mobile-menu-feature button{min-height:46px;text-align:center}
+.mobile-library-links{overflow-x:auto;scrollbar-width:none}
+.mobile-library-links button{white-space:nowrap;flex:0 0 auto}
+@media(max-width:800px){
+ .mobile-library-links{display:flex;gap:6px;padding-bottom:4px}
+ .mobile-library-links button{min-height:44px}
+ .quick-actions-list button{min-height:56px}
+ .play-calendar-grid .play-day{overflow:hidden}
+ .play-day small{max-width:100%;text-overflow:ellipsis;overflow:hidden}
+ .personal-hall-card,.play-memory-card,.monthly-top-game{min-width:0}
+}
+button:disabled{cursor:default}
