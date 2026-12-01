@@ -8,7 +8,7 @@
   "theme_color": "#18191b",
   "icons": [
     {
-      "src": "icon.svg?v=2.0.7",
+      "src": "icon.svg?v=2.0.8",
       "sizes": "any",
       "type": "image/svg+xml",
       "purpose": "any"
