@@ -9,7 +9,7 @@ function installMode(nav=typeof navigator==='undefined'?{}:navigator,mq=typeof m
  return 'manual';
 }
 function installMarkup(mode){
- const head='<div class="install-app-head"><img class="install-app-icon" src="icon-180.png?v=2.1.0" alt=""><div><small class="eyebrow">MOBILE EDITION / 2.1.0</small><h3>Nintendo Archive</h3><small>나의 개인 게임 아카이브</small></div></div>';
+ const head='<div class="install-app-head"><img class="install-app-icon" src="icon-180.png?v=2.1.1" alt=""><div><small class="eyebrow">MOBILE EDITION / 2.1.1</small><h3>Nintendo Archive</h3><small>나의 개인 게임 아카이브</small></div></div>';
  const steps=(xs)=>'<ol class="install-steps">'+xs.map((s,i)=>'<li><span>'+(i+1)+'</span><b>'+s+'</b></li>').join('')+'</ol>';
  let body=mode==='installed'?'<p>이미 홈 화면 앱 모드로 실행 중입니다.</p>':mode==='native'?'<p>브라우저의 앱 설치 창을 열어 홈 화면 또는 앱 목록에 추가할 수 있습니다.</p><button type="button" class="primary" data-install-action="prompt">앱 설치</button>':mode==='ios'?steps(['Safari에서 이 페이지를 엽니다.','공유 메뉴를 누릅니다.','홈 화면에 추가를 선택합니다.','추가한 Nintendo Archive 아이콘으로 실행합니다.']):steps(['브라우저 메뉴를 엽니다.','앱 설치 또는 홈 화면에 추가를 선택합니다.','해당 메뉴가 없다면 북마크로 이용할 수 있습니다.']);
  return head+body+'<p class="muted">개인 기록 조회·저장에는 인터넷 연결이 필요합니다. 설치는 별도 회원가입이나 데이터 이전을 요구하지 않습니다.</p><button type="button" data-install-action="close">닫기</button>'
