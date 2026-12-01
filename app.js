@@ -775,7 +775,7 @@ document.addEventListener('click',e=>{const el=e.target.closest?.('img.achieveme
 function closePreview(){const dialog=$('#image-preview');if(dialog?.open)dialog.close();$('#preview-image')?.removeAttribute('src')}
 $('#preview-close')?.addEventListener('click',closePreview);
 $('#image-preview')?.addEventListener('close',()=>$('#preview-image')?.removeAttribute('src'));
-document.addEventListener('click',async e=>{const b=e.target.closest('[data-action]');if(!b||b.disabled||!user||busy)return;const a=b.dataset.action;if(!loadedSnapshot&&syncState==='loading'&&a!=='logout')return;if(!loadedSnapshot&&syncState==='error'&&!['refresh','logout','theme'].includes(a))return;if(['track','flag','refresh','logout','export','collect-wish'].includes(a))b.disabled=true;try{await action(a,b.dataset.id||'')}catch(err){error(err)}finally{b.disabled=false}});
+document.addEventListener('click',async e=>{const b=e.target.closest('[data-action]');if(!b||b.disabled||!user||busy)return;const a=b.dataset.action;if(!loadedSnapshot&&syncState==='loading'&&a!=='logout')return;if(!loadedSnapshot&&syncState==='error'&&!['refresh','logout','theme'].includes(a))return;if(['track','flag','refresh','logout','export','collect-wish','quick-complete-ach'].includes(a))b.disabled=true;try{await action(a,b.dataset.id||'')}catch(err){error(err)}finally{b.disabled=false}});
 $('#command-search')?.addEventListener('input',e=>{if(e.isComposing)return;clearTimeout(commandTimer);commandTimer=setTimeout(renderCommand,130)});
 $('#command-search')?.addEventListener('compositionend',()=>renderCommand());
 $('#command-scope')?.addEventListener('change',e=>{commandScope=e.target.value;renderCommand()});
