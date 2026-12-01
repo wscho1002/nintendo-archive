@@ -1,4 +1,4 @@
-# Nintendo Archive V2 — 2.0.9 (release candidate preparation)
+# Nintendo Archive V2 — 2.1.0 (Mobile Edition)
 
 Personal Nintendo game archive, achievement tracker, physical collection and digital museum.
 
@@ -16,6 +16,8 @@ Personal Nintendo game archive, achievement tracker, physical collection and dig
 - 2.0.5: short-lived IndexedDB catalog-only cache; personal records are fetched from the server.
 - 2.0.6–2.0.8: celebration receipts, derived milestones, private curator profile and featured exhibits, play calendar, monthly review and photo journal.
 - 2.0.9: snapshot ownership validation, serialized interactive operations, navigation restoration, guest request isolation and faster mobile access to play logging.
+
+- 2.1.0: dedicated home-screen PNG icons, contextual installation instructions, network-only personal data and offline connection page, improved modal cleanup and release verification.
 
 ## Data protection
 The existing Supabase schema and backup format remain unchanged. Personal JSON backups are separate from private photo files. Restore adds missing records rather than overwriting existing IDs. Same-account ownership and link checks apply. Retro Log compatibility is limited to fields supported by its format.
