@@ -807,3 +807,5 @@ html[data-theme=light]{--surface-shadow:0 8px 24px #17352b0b}
 .settings-v20 .backup-choice{padding:12px;border:1px solid var(--border);border-radius:12px}
 @media(max-width:800px){.release-hero-main{grid-template-columns:minmax(0,1fr) 66px;gap:9px;padding:26px 0}.release-hero h1{font-size:clamp(32px,8.7vw,65px)}.release-mark{font-size:26px;border-radius:10px}.release-hero-kicker,.release-hero-footer{font-size:8px;letter-spacing:.05em}.release-hero p{font-size:12px}.release-status-grid>div{padding:9px}.release-status-grid small{font-size:10px}.settings-v20 .backup-choice .row button{flex:1 1 135px;min-height:44px}}
 @media(max-width:355px){.release-hero-main{grid-template-columns:1fr}.release-mark{display:none}}
+
+.backup-inspection-table{display:grid;gap:5px;margin:12px 0}.backup-inspection-table>div{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px;padding:8px 10px;border:1px solid var(--border);border-radius:8px}.backup-inspection-table b{font-size:13px}#backup-inspection-result{display:grid;gap:9px}
