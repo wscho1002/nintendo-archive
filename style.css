@@ -966,3 +966,29 @@ html[data-theme=light]{--surface-shadow:0 8px 24px #17352b0b}
 .catalog-cache-info button{justify-self:start;min-height:44px}
 @media(max-width:800px){.startup-v205{margin:18px auto;min-height:320px}.startup-placeholders span{height:54px}.catalog-cache-info button{width:100%}}
 @media(prefers-reduced-motion:reduce){.startup-progress i{transition:none}}
+
+/* 2.0.6 — celebration receipts and earned milestone gallery */
+#celebration{position:fixed;z-index:31;top:calc(74px + env(safe-area-inset-top,0px));right:20px;width:min(420px,calc(100% - 32px));pointer-events:none}
+.celebrate-card{--celebrate-accent:#b9f5c2;display:grid;grid-template-columns:54px minmax(0,1fr) 44px;align-items:center;gap:12px;padding:14px 8px 14px 14px;background:linear-gradient(130deg,#252d2b,#14191c);color:#f6f5ef;border:1px solid var(--celebrate-accent);border-radius:18px;box-shadow:0 10px 36px #0006;pointer-events:auto}
+#celebration[data-tone=gold] .celebrate-card{--celebrate-accent:#f5d27a;background:linear-gradient(135deg,#3d301c,#181b20)}
+#celebration[data-tone=violet] .celebrate-card{--celebrate-accent:#d3b2ff;background:linear-gradient(135deg,#30233f,#171a22)}
+#celebration[data-tone=amber] .celebrate-card{--celebrate-accent:#e6ba83;background:linear-gradient(135deg,#392c20,#161b1c)}
+#celebration[data-tone=blue] .celebrate-card{--celebrate-accent:#9acdf9;background:linear-gradient(135deg,#20394d,#181a20)}
+.celebrate-mark{display:grid;place-items:center;width:54px;height:54px;border-radius:14px;color:#171b1c;background:var(--celebrate-accent);font-size:32px;font-weight:900}
+.celebrate-text{display:grid;gap:3px;min-width:0}
+.celebrate-text>small:first-child{font-size:9px;font-weight:850;letter-spacing:.11em;color:var(--celebrate-accent)}
+.celebrate-text b{font-size:17px;line-height:1.3}
+.celebrate-text p{font-size:13px;overflow-wrap:anywhere}
+.celebrate-detail{font-size:11px;color:#c5c9c9;overflow-wrap:anywhere}
+.celebrate-card button{color:#fff;background:transparent;border:0;font-size:24px;width:44px;height:44px;padding:0}
+.milestone-shelf{min-width:0}
+.milestone-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:9px}
+.milestone-card{display:grid;align-content:start;gap:7px;min-width:0;padding:13px;border:1px solid var(--border);border-radius:14px;background:var(--raised)}
+.milestone-card[data-earned=true]{border-color:color-mix(in srgb,var(--gold) 62%,var(--border))}
+.milestone-medal{display:grid;place-items:center;width:44px;height:44px;border-radius:13px;background:var(--surface);color:var(--muted);font-size:27px;font-weight:800}
+.milestone-card[data-earned=true] .milestone-medal{color:#2c2518;background:linear-gradient(140deg,#f9e8bb,#d7a65a);box-shadow:inset 0 0 0 2px #ffffff50}
+.milestone-card>strong{color:var(--gold);font-size:17px}
+.milestone-card[data-earned=false]>strong{color:var(--muted)}
+.milestone-card .meter{margin-top:4px}
+@media(max-width:800px){#celebration{top:calc(62px + env(safe-area-inset-top,0px));right:8px;width:calc(100% - 16px)}.celebrate-card{gap:9px;grid-template-columns:45px minmax(0,1fr) 44px;padding:10px 5px 10px 10px}.celebrate-mark{width:45px;height:45px;font-size:27px}.milestone-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.milestone-card{padding:10px}.milestone-card>strong{font-size:16px}}
+@media(prefers-reduced-motion:no-preference){.celebrate-card{animation:celebrate-arrive .26s cubic-bezier(.2,.7,.3,1)}.celebrate-mark{animation:celebrate-medal .42s cubic-bezier(.2,.7,.3,1)}@keyframes celebrate-arrive{from{opacity:0;transform:translateY(-12px) scale(.98)}to{opacity:1;transform:none}}@keyframes celebrate-medal{0%{transform:scale(.85)}65%{transform:scale(1.1)}100%{transform:scale(1)}}}
