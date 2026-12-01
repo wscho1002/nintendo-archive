@@ -11,4 +11,9 @@ const missing=await lookup(game,{},()=>{throw Error('must not request')});assert
 const mock=async u=>{assert.equal(u.hostname,'shopping.yahooapis.jp');assert.equal(u.searchParams.get('condition'),'used');return {ok:true,json:async()=>({hits:a.map(x=>({...x,name:x.title,condition:'used',inStock:true}))})}};
 const result=await lookup(game,{YAHOO_SHOPPING_APP_ID:'test-only'},mock);assert.equal(result.yahoo.summary.groups.loose.median,1000);
 const failed=await lookup(game,{YAHOO_SHOPPING_APP_ID:'test-only'},async()=>({ok:false,status:403}));assert.equal(failed.yahoo.status,'upstream_error');assert.equal(failed.yahoo.summary,null);
+
+const rakutenMock=async (u,opts)=>{assert.equal(u.hostname,'openapi.rakuten.co.jp');assert.equal(opts.headers.accessKey,'test-only');return {ok:true,json:async()=>({items:a.map((x,i)=>({itemName:'中古 '+x.title,itemPrice:x.price,itemUrl:'https://item.rakuten.co.jp/test/'+i+'/',availability:1}))})}};
+const rakutenResult=await lookup(game,{RAKUTEN_APP_ID:'test-only',RAKUTEN_ACCESS_KEY:'test-only'},rakutenMock);
+assert.equal(rakutenResult.rakuten.summary.groups.loose.median,1000);
+
 console.log('All assertions passed; synthetic fixtures only.');
