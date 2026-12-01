@@ -357,12 +357,12 @@ function open(id,personal=true,replaceCurrent=false){if(imageManagerGame!==id&&i
 
 const mainMobilePages=['home','catalog','library','collection'];
 function captureMainView(p=page,scroll=window.scrollY){return {scroll:Math.max(0,Number(scroll)||0),filters:{...filters},limit:listLimit,filtersOpen:mobileFiltersOpen,collectionOpen:mobileCollectionOpen,section:collectionSection}}
-function rememberMainScroll(){if(!mainMobilePages.includes(page))return;const last=mobileViews.get(page)||captureMainView();mobileViews.set(page,{...last,scroll:Math.max(0,Number(window.scrollY)||0),section:collectionSection})}
+function rememberMainScroll(){if(!mainMobilePages.includes(page))return;const last=mobileViews.get(page)||captureMainView();mobileViews.set(page,{...last,scroll:Math.max(0,Number(window.scrollY)||0),filtersOpen:mobileFiltersOpen,collectionOpen:mobileCollectionOpen,section:collectionSection})}
 function rememberMainView(){if(mainMobilePages.includes(page))mobileViews.set(page,captureMainView());else if(page==='detail'){const root=detailTrail.find(x=>mainMobilePages.includes(x.page));if(root)mobileViews.set(root.page,{scroll:root.scroll,filters:{...root.filters},limit:root.listLimit,filtersOpen:!!root.mobileFiltersOpen,collectionOpen:!!root.mobileCollectionOpen,section:collectionSection})}}
 function switchMobileTab(p){
  if(!mainMobilePages.includes(p))return;
  if(page===p){window.scrollTo(0,0);return}
- rememberMainView();clearTimeout(searchTimer);const saved=mobileViews.get(p);detailTrail=[];page=p;selected=null;tab='info';
+ rememberMainView();if(document.activeElement?.matches?.('input,textarea,select'))document.activeElement.blur();clearTimeout(searchTimer);const saved=mobileViews.get(p);detailTrail=[];page=p;selected=null;tab='info';
  if(p==='catalog'||p==='library'){if(saved){filters={...saved.filters};listLimit=saved.limit;mobileFiltersOpen=saved.filtersOpen;mobileCollectionOpen=saved.collectionOpen}else{resetFilters();listLimit=60;mobileFiltersOpen=false;mobileCollectionOpen=false}}
  if(p==='collection'&&saved)collectionSection=saved.section||'games';
  render();window.scrollTo(0,saved?.scroll||0);animateMobilePage();
@@ -370,8 +370,8 @@ function switchMobileTab(p){
 function standaloneMobile(){return typeof matchMedia==='function'&&matchMedia('(max-width:800px)').matches&&(matchMedia('(display-mode: standalone)').matches||(typeof navigator!=='undefined'&&navigator.standalone===true))}
 function swipeBackCandidate(start,end){if(!start||!end)return false;const dx=end.clientX-start.x,dy=Math.abs(end.clientY-start.y);return dx>=85&&dy<=42&&dx>dy*2.2&&end.time-start.time<=650}
 function canSwipeBack(){return !!user&&!busy&&loadedSnapshot&&page==='detail'&&standaloneMobile()&&!$('dialog[open]')}
-function startEdgeSwipe(e){edgeSwipe=null;if(!canSwipeBack()||e.touches.length!==1)return;const t=e.touches[0];if(t.clientX<12||t.clientX>42||e.target.closest?.('input,textarea,select,button,a,canvas,dialog,.tabs,.year-strip,.series-neighbors,[contenteditable]'))return;edgeSwipe={x:t.clientX,y:t.clientY,time:Date.now(),id:t.identifier}}
-function finishEdgeSwipe(e){const start=edgeSwipe;edgeSwipe=null;if(!start||!canSwipeBack())return;const t=[...e.changedTouches].find(x=>x.identifier===start.id);if(t&&swipeBackCandidate(start,{clientX:t.clientX,clientY:t.clientY,time:Date.now()}))backDetail()}
+function startEdgeSwipe(e){edgeSwipe=null;if(!canSwipeBack()||e.touches.length!==1)return;const t=e.touches[0];if(t.clientX<12||t.clientX>42||e.target.closest?.('input,textarea,select,button,a,canvas,dialog,.tabs,.year-strip,.series-neighbors,[contenteditable]'))return;edgeSwipe={x:t.clientX,y:t.clientY,time:Date.now(),id:t.identifier,game:selected?.id}}
+function finishEdgeSwipe(e){const start=edgeSwipe;edgeSwipe=null;if(!start||!canSwipeBack()||start.game!==selected?.id)return;const t=[...e.changedTouches].find(x=>x.identifier===start.id);if(t&&swipeBackCandidate(start,{clientX:t.clientX,clientY:t.clientY,time:Date.now()}))backDetail()}
 function cancelEdgeSwipe(e){if(!edgeSwipe)return;if(e.touches.length!==1||Math.abs(e.touches[0].clientY-edgeSwipe.y)>42)edgeSwipe=null}
 function openQuickActions(){const d=$('#quick-actions-dialog');if(d&&!d.open){d.showModal();d.scrollTop=0}}
 function closeQuickActions(){const d=$('#quick-actions-dialog');if(d?.open)d.close()}
