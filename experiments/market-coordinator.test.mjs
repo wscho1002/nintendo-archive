@@ -1,0 +1,15 @@
+import {createMarketCoordinator} from './market-coordinator.mjs';
+import assert from 'node:assert/strict';
+let t=0,calls=0;const good={yahoo:{status:'ok',summary:{groups:{loose:{sufficient:true,count:3,median:1000}}}},rakuten:{status:'permission_required',summary:null}};
+const g={title_ja:'星のカービィ',platform_id:'gb'},g2={title_ja:'星のカービィ2',platform_id:'gb'};
+const make=(cachePermitted,lookup=async()=>{calls++;return good})=>createMarketCoordinator({lookup,now:()=>t,sleep:async ms=>{t+=ms},cachePermitted,ttlMs:5000,minInterval:1200});
+let c=make(false);
+await Promise.all([c.get(g),c.get(g),c.get(g)]);assert.equal(calls,1);
+await c.get(g);assert.equal(calls,2);assert.equal(t,1200);
+c=make(true);await c.get(g);assert.equal((await c.get(g)).source,'cache');assert.equal(calls,3);
+await c.get(g2);assert.equal(calls,4);t+=5001;assert.equal((await c.get(g)).source,'live');assert.equal(calls,5);
+let failures=0;c=make(true,async()=>{failures++;return {yahoo:{status:'rate_limited',summary:null}}});
+await c.get(g);await c.get(g);assert.equal(failures,2);
+let empty=0;c=make(true,async()=>{empty++;return {yahoo:{status:'ok',summary:{groups:{loose:null}}}}});
+await c.get(g);await c.get(g);assert.equal(empty,2);
+console.log('Coordinator checks passed.');
