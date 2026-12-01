@@ -781,3 +781,29 @@ html[data-theme=light]{--surface-shadow:0 8px 24px #17352b0b}
 .museum-wing .series-grid{grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:12px}.museum-wing .series-card{display:grid;grid-template-columns:1fr;align-content:start;padding:13px;border-radius:14px;gap:12px;overflow:hidden}.museum-wing .series-card>.series-art{height:145px;width:100%;max-width:none;object-fit:contain;background:#1b1b1d;border-radius:9px}.museum-wing .series-card>.series-mark{height:145px;display:grid;place-items:center;background:var(--raised);border-radius:9px;font-size:45px}.museum-wing .series-card h3{font-size:20px;line-height:1.2}
 .museum-event{border-left:3px solid var(--gold);padding:20px;position:relative}.museum-event-year{font-size:clamp(32px,6vw,56px);line-height:1;letter-spacing:-.075em;font-weight:900;color:var(--gold);font-variant-numeric:tabular-nums}.museum-event h2{font-size:clamp(20px,3vw,28px)}
 @media(max-width:600px){.museum-wing .series-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.museum-wing .series-card{padding:8px;gap:7px}.museum-wing .series-card>.series-art,.museum-wing .series-card>.series-mark{height:100px}.museum-wing .series-card h3{font-size:16px}.museum-wing .series-card .meter b{font-size:10px}.museum-wing .series-card .meter .row{flex-wrap:wrap;gap:2px}}
+
+/* 2.0.0 — unified archive identity */
+.release-hero,.release-settings-hero{background:#18191b;color:#f9f4e8;border:1px solid #45443e;border-radius:22px;padding:clamp(18px,3.8vw,40px);overflow:hidden}
+.release-hero-kicker,.release-hero-footer{display:flex;justify-content:space-between;gap:12px;font-size:10px;font-weight:800;letter-spacing:.12em;color:#c6c4b8}
+.release-hero-kicker span:last-child{color:#f6c64e}
+.release-hero-main{display:grid;grid-template-columns:minmax(0,1fr) minmax(100px,.4fr);gap:20px;align-items:center;padding:clamp(24px,4vw,46px) 0}
+.release-hero h1{font-size:clamp(35px,6.4vw,98px);line-height:.87;letter-spacing:-.09em;font-weight:900;margin:0 0 18px}
+.release-hero h1 span{color:#f6c64e}.release-hero p,.release-settings-hero p{color:#d2cfc4;font-size:14px;margin-bottom:18px}
+.release-mark{display:flex;align-items:center;justify-content:center;gap:8%;font-size:clamp(27px,6.2vw,88px);font-weight:900;letter-spacing:-.09em;color:#f6c64e;border:1px solid #706747;border-radius:18px;aspect-ratio:1;transform:rotate(-8deg);background:radial-gradient(ellipse at center,#49402a,#252321 75%)}
+.release-mark i{height:53%;width:5%;background:#f6c64e;transform:skew(-20deg);border-radius:2px}
+.release-hero-footer{padding-top:15px;border-top:1px solid #494740}
+.release-primary{color:#18191b;background:#f6c64e;border-color:#f6c64e;font-weight:850;min-height:44px}
+.release-secondary{color:#f9f4e8;background:transparent;border-color:#73706a;min-height:44px}
+.release-settings-hero{display:grid;gap:10px}.release-settings-hero .eyebrow{color:#f6c64e}
+.release-settings-hero h1{font-size:clamp(32px,5vw,58px);line-height:1.1;letter-spacing:-.065em}
+.release-status-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.release-status-grid>div{background:var(--raised);border:1px solid var(--border);padding:12px;border-radius:12px;display:grid;gap:5px}
+.release-status-grid strong{font-size:clamp(22px,4vw,36px);font-variant-numeric:tabular-nums;line-height:1;letter-spacing:-.05em}
+.release-status-grid small{font-size:11px;overflow-wrap:anywhere}
+.form-feedback{padding:10px 12px;border:1px solid var(--border);border-radius:9px;background:var(--raised);font-size:13px;overflow-wrap:anywhere}
+.form-feedback[data-state=error]{border-color:var(--danger);color:var(--danger)}
+#modal-form .form-footer{padding-bottom:max(10px,env(safe-area-inset-bottom))}
+.home-v20 .home-metric{border-radius:13px}
+.settings-v20 .backup-choice{padding:12px;border:1px solid var(--border);border-radius:12px}
+@media(max-width:800px){.release-hero-main{grid-template-columns:minmax(0,1fr) 66px;gap:9px;padding:26px 0}.release-hero h1{font-size:clamp(32px,8.7vw,65px)}.release-mark{font-size:26px;border-radius:10px}.release-hero-kicker,.release-hero-footer{font-size:8px;letter-spacing:.05em}.release-hero p{font-size:12px}.release-status-grid>div{padding:9px}.release-status-grid small{font-size:10px}.settings-v20 .backup-choice .row button{flex:1 1 135px;min-height:44px}}
+@media(max-width:355px){.release-hero-main{grid-template-columns:1fr}.release-mark{display:none}}
