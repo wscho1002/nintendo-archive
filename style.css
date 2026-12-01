@@ -586,3 +586,72 @@ html[data-theme=light]{--surface-shadow:0 8px 24px #17352b0b}
 @media(max-width:360px){.collect-edition-grid{grid-template-columns:1fr}.collect-component-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 
 .hardware-card{position:relative}.hardware-card.collected{border:2px solid var(--accent)}.hardware-card.collected .collect-stamp{z-index:3}.collect-object .collect-component-grid{grid-template-columns:repeat(auto-fit,minmax(90px,1fr))}
+
+
+/* 1.5.0: focused mobile-first dashboard and detail design. Scoped to new layouts. */
+.home-v15,.detail-page-v15{gap:18px}
+.home-intro{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:24px;background:linear-gradient(125deg,var(--raised),var(--surface));border:1px solid var(--border)}
+.home-intro h1{font-size:clamp(24px,3vw,38px);line-height:1.18;letter-spacing:-.04em;margin:6px 0}
+.home-intro p{margin:6px 0 0}
+.home-metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.home-metric{display:flex;flex-direction:column;align-items:flex-start;text-align:left;gap:5px;background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:15px;min-width:0}
+.home-metric b{font-size:clamp(19px,2.8vw,28px);font-variant-numeric:tabular-nums;line-height:1.2;overflow-wrap:anywhere}
+.home-metric small{color:var(--muted)}
+.home-quick-grid,.more-menu{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.menu-tile{display:grid;grid-template-columns:38px minmax(0,1fr) 14px;align-items:center;text-align:left;gap:10px;padding:12px;min-width:0;min-height:62px;border:1px solid var(--border);border-radius:13px;background:var(--surface)}
+.menu-tile-icon{width:38px;height:38px;display:grid;place-items:center;border-radius:10px;background:var(--raised);color:var(--accent);font-size:21px}
+.menu-tile b,.menu-tile small{display:block;overflow-wrap:anywhere}
+.menu-tile b{line-height:1.25;font-size:14px}
+.menu-tile small{font-size:11px;margin-top:3px;color:var(--muted)}
+.menu-tile-arrow{color:var(--muted);font-size:22px;justify-self:end}
+.section-heading{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.section-heading h2{margin:2px 0;font-size:20px;letter-spacing:-.025em}
+.home-primary-grid,.home-secondary-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px;align-items:start}
+.home-primary-grid>.panel{min-width:0}
+.home-primary-grid>.panel .game-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+.home-resume-card{display:grid;grid-template-columns:90px minmax(0,1fr);gap:12px;align-items:start;padding:12px 0;border-top:1px solid var(--border)}
+.home-resume-art{display:block;padding:0;overflow:hidden;border:0;background:none;border-radius:9px;min-width:0}
+.home-resume-art .cover{min-height:0;aspect-ratio:3/4}
+.home-resume-card b{overflow-wrap:anywhere}
+.home-next-task{font-size:13px;color:var(--muted);margin:2px 0;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
+.home-discovery[open]>summary{margin-bottom:14px}
+.home-discovery>summary,.detail-meta>summary,.market-notes>summary{cursor:pointer;font-weight:650;min-height:44px;display:list-item;padding:10px 0}
+.detail-v15{display:grid;grid-template-columns:150px minmax(0,1fr);gap:18px;align-items:start;padding:20px}
+.detail-v15-art{min-width:0}.detail-v15-art .cover{min-height:0;aspect-ratio:3/4}
+.detail-v15 h1{font-size:clamp(21px,3.4vw,33px);line-height:1.2;margin:3px 0;overflow-wrap:anywhere;letter-spacing:-.035em}
+.detail-ja{margin:0;overflow-wrap:anywhere}
+.detail-status{font-size:12px;max-width:260px}
+.detail-v15-actions,.detail-meta{grid-column:1/-1}
+.detail-v15-actions{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.detail-v15-actions button{min-height:44px;white-space:normal;padding:8px 5px}
+.detail-meta{border-top:1px solid var(--border);padding-top:4px}
+.detail-meta[open] .detail-facts{margin-bottom:12px}
+.detail-tabs{display:flex;flex-wrap:nowrap;overflow-x:auto;overscroll-behavior-inline:contain;scrollbar-width:thin;gap:6px}
+.detail-tabs button{flex:0 0 auto;min-height:44px;white-space:nowrap}
+.market-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.market-destination{display:flex;flex-direction:column;justify-content:center;gap:4px;padding:14px;min-height:68px;border:1px solid var(--border);background:var(--raised);border-radius:12px;color:var(--text);text-decoration:none}
+.market-destination span{color:var(--accent);font-size:12px}
+.market-notes .row{padding:8px 0;border-top:1px solid var(--border)}
+.market-notes .row small{display:block}
+.market-modes button{min-height:44px}
+.home-v15 button:focus-visible,.detail-page-v15 button:focus-visible,.menu-tile:focus-visible,.market-destination:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+@media(max-width:800px){
+ .home-v15,.detail-page-v15{gap:12px}
+ .home-intro{padding:16px;flex-direction:column;align-items:stretch;gap:12px}
+ .home-intro>.row>button{flex:1;min-height:44px}
+ .home-metrics{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+ .home-metric{padding:12px;min-height:74px}
+ .home-quick-grid,.more-menu{gap:8px}
+ .menu-tile{grid-template-columns:30px minmax(0,1fr);gap:7px;padding:9px;min-height:64px}
+ .menu-tile-icon{width:30px;height:30px;font-size:18px}
+ .menu-tile-arrow{display:none}
+ .home-primary-grid,.home-secondary-grid{grid-template-columns:minmax(0,1fr);gap:12px}
+ .home-resume-card{grid-template-columns:76px minmax(0,1fr)}
+ .home-resume-card button{min-height:44px}
+ .detail-v15{grid-template-columns:100px minmax(0,1fr);gap:12px;padding:14px}
+ .detail-v15-actions button{font-size:12px}
+ .detail-tabs{scroll-padding-inline:8px}
+ .market-destination{padding:12px;min-height:66px}
+ #mobile-nav button{font-size:11px;min-height:52px}
+}
+@media(max-width:360px){.menu-tile{grid-template-columns:1fr;gap:5px}.menu-tile-icon{width:26px;height:26px}.detail-v15{grid-template-columns:83px minmax(0,1fr)}.detail-v15 h1{font-size:20px}.detail-v15-actions{gap:5px}.market-links{gap:7px}}
