@@ -1072,3 +1072,12 @@ button:disabled{cursor:default}
 .install-steps li span{display:grid;place-items:center;background:var(--surface);border-radius:50%;width:28px;height:28px;color:var(--accent);font-weight:800}
 #connection-notice{position:fixed;z-index:30;top:env(safe-area-inset-top,0px);left:0;right:0;padding:9px 14px;background:#49391c;color:#fff3d0;text-align:center;font-size:12px;box-shadow:0 2px 12px #0004}
 @media(max-width:800px){#install-dialog{position:fixed;inset:auto 0 0;margin:0;width:100%;max-width:none;max-height:85dvh;border-radius:24px 24px 0 0;padding:16px 14px calc(18px + env(safe-area-inset-bottom,0px))}#install-dialog::backdrop{background:#0008;backdrop-filter:blur(3px)}#install-dialog button,.install-settings button{min-height:44px}#install-dialog .dialog-head button{min-width:44px}.auth-card{max-width:100%;min-width:0}}
+
+/* 2.1.2 — explicit library removal */
+.library-remove-btn{color:var(--danger);font-size:12px}
+.detail-record-actions{justify-content:flex-end;gap:6px;flex-wrap:wrap}
+.library-removal-counts{display:grid;gap:8px;padding:12px;border:1px solid var(--border);border-radius:12px;background:var(--raised)}
+.library-removal-warning{padding:12px;border-left:3px solid var(--danger);color:var(--danger);overflow-wrap:anywhere}
+.library-removal .checkline{min-height:44px;align-items:center;line-height:1.5}
+.library-remove-edit{display:grid;gap:8px;padding:12px;border:1px solid var(--border);border-radius:12px}
+@media(max-width:800px){.detail-record-actions button{min-height:44px}.library-remove-edit button{min-height:44px}}
