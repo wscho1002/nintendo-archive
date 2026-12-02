@@ -1,6 +1,6 @@
 /* Static offline notice only. Never cache user records, requests or API responses. */
 'use strict';
-const CACHE='nintendo-archive-offline-2.1.1';
+const CACHE='nintendo-archive-offline-2.1.2';
 const PREFIX='nintendo-archive-offline-';
 const offlineURL=new URL('offline.html',self.registration.scope).href;
 function eligibleNavigation(request,scope){
