@@ -1081,3 +1081,8 @@ button:disabled{cursor:default}
 .library-removal .checkline{min-height:44px;align-items:center;line-height:1.5}
 .library-remove-edit{display:grid;gap:8px;padding:12px;border:1px solid var(--border);border-radius:12px}
 @media(max-width:800px){.detail-record-actions button{min-height:44px}.library-remove-edit button{min-height:44px}}
+
+/* Korean fan translation badge — shown only on matched catalog entries. */
+.pill.korean-patch-pill{color:var(--accent);border-color:var(--accent);font-weight:650;white-space:nowrap;justify-self:start;width:max-content;max-width:100%;font-size:10px;padding:2px 6px}
+.guest-detail-head .korean-patch-pill{display:inline-flex;margin-top:5px}
+.guest-selects:has(#guest-korean-patch){grid-template-columns:repeat(auto-fit,minmax(min(100%,130px),1fr))}
