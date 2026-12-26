@@ -813,6 +813,40 @@ function marketSelected(){return selected?.personal?mine(selected.id)&&model(min
 function updateMarketLinks(g){const q=marketKeyword(g);for(const el of $('[data-market-link]')){const s=marketSites.find(x=>x[0]===el.dataset.marketLink);if(s)el.href=marketLink(s,q)}const label=$('#market-query-label');if(label)label.textContent='검색어: '+q}
 function marketPanel(g){const id=g.catalog?.id||g.id;if(marketGame!==id){marketGame=id;marketQuery='';marketMode='all'}const q=marketKeyword(g);return '<section class="panel stack market-panel"><span class="eyebrow">JAPAN / USED MARKET</span><h2>일본 중고 매물 검색</h2><p class="muted">일본어 원제와 기종으로 각 판매처의 검색 결과를 바로 엽니다.</p><label>검색어<input data-market-query maxlength="150" value="'+esc(marketQuery||marketBase(g))+'"></label><div class="row market-modes">'+marketConditions.map(([k,n])=>btn(n,'market-mode',k,marketMode===k?'primary':'')).join('')+btn('초기화','market-reset')+'</div><small id="market-query-label">검색어: '+esc(q)+'</small><div class="market-links">'+marketSites.map(s=>'<a class="market-destination" data-market-link="'+s[0]+'" href="'+esc(marketLink(s,q))+'" target="_blank" rel="noopener noreferrer"><b>'+esc(s[1])+'</b><span>검색 결과 ↗</span></a>').join('')+'</div><details class="market-notes"><summary>이전에 저장한 가격 기록</summary>'+marketSites.map(s=>{const o=archivePrefs().marketObservations?.[marketRecordKey(g,s[0])],v=marketSummary(Array.isArray(o?.prices)?o.prices:[]);return '<div class="row between"><div><b>'+esc(s[1])+'</b><small>'+ (v?marketYen(v.median)+' · '+v.count+'건 · '+esc(String(o.updatedAt||'').slice(0,10)):'기록 없음')+'</small></div>'+btn(v?'기록 수정':'기록 추가','market-record',s[0])+'</div>'}).join('')+'</details><small>실시간 시세는 판매처에서 확인하세요. 단품·풀박스·미개봉은 검색 키워드이며 상품 구성의 보증이 아닙니다.</small></section>'}
 
+// Only the signed-in library entry can open this bridge. Keep auth in the host.
+window.archiveChecklist=function(frame,scope){
+ const uid=user?.id,gid=selected?.id;
+ function guard(){
+  if(!uid||uid!==user?.id||!gid||!mine(gid)||scope!==uid+':'+gid)throw Error('계정 변경');
+ }
+ guard();
+ if(!selected.personal||tab!=='checklist'||!frame||frame!==document.querySelector('iframe[title="게임별 완전 공략"]')||frame.src.split('#')[1]!==encodeURIComponent(scope))throw Error('잘못된 경로');
+ const owner={user_id:uid,user_game_id:gid,checklist:'black2'};
+ return {
+ async read(rev){
+  guard();
+  const load=cols=>db.from('game_checklists').select(cols).match(owner).maybeSingle();
+  if(rev&&check(await load('revision'))?.revision===rev){guard();return false}
+  const row=check(await load('revision,progress'));guard();return row;
+ },
+ async save(rev,progress){
+  guard();
+  const table=db.from('game_checklists');
+  const res=await (rev?table.update({progress,revision:crypto.randomUUID(),updated_at:new Date().toISOString()}).match(owner).eq('revision',rev):table.insert({...owner,progress})).select('revision').maybeSingle();
+  guard();if(res.error?.code==='23505')return null;
+  return check(res)?.revision||null;
+ },
+ async achievements(){
+  guard();const list=check(await db.from('achievements').select('id,title,completed,updated_at').eq('user_id',uid).eq('user_game_id',gid));guard();return list;
+ },
+ async complete(list){
+  guard();const patches=bulkAchievementPatch(list,{completion:'done'});
+  const n=await applyAchievementPatches(patches,gid,uid);guard();
+  await refresh(false);return n;
+ }
+ };
+};
+
 // Add future game checklists here. A separate file keeps large datasets out of the main bundle.
 function gameChecklistId(g){
  const titles=[g.title,g.ja,g.catalog?.title_ko,g.catalog?.title_ja,g.catalog?.title_en];
@@ -826,7 +860,7 @@ function renderDetail(){const base=selected?.personal?mine(selected.id)&&model(m
  const p=isPersonal?progress(g.id):null,r=isPersonal?related('reviews',g.id)[0]:null;
  const summary='<section class="panel detail-v15"><div class="detail-v15-art">'+cover(g)+'</div><div class="stack compact"><small class="eyebrow">'+esc(g.system)+' · '+esc(detailRegion(g))+'</small><h1>'+esc(g.title)+'</h1><p class="muted detail-ja">'+esc(g.ja||'')+'</p><small>'+esc(g.date||'발매일 미확인')+'</small>'+(hasKoreanPatch(g)?'<div class="row">'+koreanPatchBadge(g)+'</div>':'')+(isPersonal?'<div class="row"><span class="pill '+(g.status==='올클 완료'?'master':'')+'">'+esc(g.status)+'</span>'+(r?.rating?'<span class="stars">★ '+esc(r.rating)+'</span>':'')+'</div><label class="detail-status">플레이 상태<select id="quick-status" data-quick-status aria-label="플레이 상태 변경">'+options(statuses,g.status)+'</select></label>'+(p.total?'<div class="bar"><i style="width:'+p.p+'%"></i></div>':'')+'<small>업적 '+p.n+'/'+p.total+' · '+hours(minutes(g.id))+'</small>':'')+'</div><div class="detail-v15-actions">'+(isPersonal?btn('도전과제','tab','ach','primary')+btn('소장품 '+related('collection_items',g.id).length,'tab','owned')+btn('중고 검색','tab','market'):btn('라이브러리 추가','track',g.id,'primary')+btn('소장품 등록','collection-add-catalog',g.catalog.id)+btn('중고 검색','tab','market'))+'</div>'+detailOverview(g)+'</section>';
  let content;
- if(tab==='checklist'&&isPersonal&&checklistId){const src='checklists/'+checklistId+'.html#'+encodeURIComponent(user.id+':'+g.id);content='<iframe title="게임별 완전 공략" style="display:block;width:100%;height:78dvh;min-height:480px;border:0;border-radius:14px" src="'+esc(src)+'"></iframe>'}else if(tab==='market')content=marketPanel(g);else if(tab==='owned')content=isPersonal?ownedPanel(g):collectionDetailPanel(g);else if(isPersonal)content=tab==='ach'?achievementPanel(g):tab==='images'?imageManagerPanel(g):tab==='play'?playPanel(g):tab==='journal'?journalPanel(g):tab==='review'?reviewPanel(g):infoPanel(g);else content=collectionDetailPanel(g)+'<section class="panel"><h2>게임 정보</h2><p class="pre">'+esc(g.synopsis||'아직 상세 정보가 없습니다.')+'</p></section>'+catalogGallery(g.catalog)+metadataPanel(g.catalog)+linkedSeriesPanel(g.catalog)+editionPanel(g.catalog?.id)+relations(g.catalog?.id);
+ if(tab==='checklist'&&isPersonal&&checklistId){const src='checklists/'+checklistId+'.html?v=cloud2#'+encodeURIComponent(user.id+':'+g.id);content='<iframe title="게임별 완전 공략" style="display:block;width:100%;height:78dvh;min-height:480px;border:0;border-radius:14px" src="'+esc(src)+'"></iframe>'}else if(tab==='market')content=marketPanel(g);else if(tab==='owned')content=isPersonal?ownedPanel(g):collectionDetailPanel(g);else if(isPersonal)content=tab==='ach'?achievementPanel(g):tab==='images'?imageManagerPanel(g):tab==='play'?playPanel(g):tab==='journal'?journalPanel(g):tab==='review'?reviewPanel(g):infoPanel(g);else content=collectionDetailPanel(g)+'<section class="panel"><h2>게임 정보</h2><p class="pre">'+esc(g.synopsis||'아직 상세 정보가 없습니다.')+'</p></section>'+catalogGallery(g.catalog)+metadataPanel(g.catalog)+linkedSeriesPanel(g.catalog)+editionPanel(g.catalog?.id)+relations(g.catalog?.id);
  setContent('<div class="stack detail-page-v15"><div class="row between">'+btn('← 이전 화면','back-detail')+(isPersonal?'<div class="row detail-record-actions">'+btn('기록 수정','edit-game',g.id)+btn('라이브러리에서 제외','library-remove',g.id,'subtle library-remove-btn')+'</div>':'')+'</div>'+summary+detailTabs(items)+'<div id="detail-body">'+content+'</div></div>');
 }
 // Official Korean eShop reference banners, not physical box art. Source: https://github.com/hax0kartik/3dsdb/blob/master/xmls/titlelist_KR.xml
